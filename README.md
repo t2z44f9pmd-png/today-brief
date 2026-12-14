@@ -1,0 +1,75 @@
+# 오늘의 팩트체크 (Today's Fact Check)
+
+매일 아침, **원문 출처를 확인한 뉴스 3건**과 **기간·조건까지 확인한 공식 할인**만 모아
+스마트폰 세로 화면에 맞춰 보여주는 정적 사이트입니다. GitHub Pages로 0원에 돌아갑니다.
+
+- 사이트: https://t2z44f9pmd-png.github.io/today-brief/
+- RSS: https://t2z44f9pmd-png.github.io/today-brief/feed.xml
+- 만든 방식: 바닐라 HTML/CSS/JS + JSON 데이터. 빌드 도구·프레임워크·외부 CDN 없음.
+
+## 왜 이렇게 만들었나
+
+| 원칙 | 구현 |
+| --- | --- |
+| 가짜·추측 금지 | 원문 URL이 없는 뉴스는 빌드 단계에서 제외됩니다 (`build_site_data.py`) |
+| 할인은 확인한 것만 | `data/deals/<날짜>.json`에 사람이 확인해 적은 것만 게시. 없으면 "확인된 할인 없음"으로 비웁니다 |
+| 출처 투명 | 모든 뉴스 카드에 매체·게시 시각·원문 링크 표기 |
+| 수익화는 나중에 | 광고·제휴 자리는 코드에 준비돼 있지만 지금은 꺼져 있습니다 (아래 설명) |
+| 모바일 우선 | 390px 기준으로 설계, 360px까지 넘침 없음 확인 |
+
+## 폴더 구조
+
+```
+index.html                 화면 뼈대 (헤더·탭·본문·푸터)
+assets/css/style.css       모바일 우선 매거진 UI
+assets/js/app.js           data/posts.json을 읽어 카드 렌더링, 탭, 광고 자리
+data/posts.json            사이트가 실제로 읽는 데이터 (뉴스+할인+설정)
+data/deals/<날짜>.json      그날 검증한 할인 원본 (사람이 작성)
+data/overrides/<날짜>.json  카드뉴스 문장을 웹용 문장으로 다듬은 것 (선택)
+images/<날짜>/*.jpg        카드 사진 (1000px JPEG로 자동 축소)
+images/og.jpg              공유 미리보기 이미지
+scripts/build_site_data.py 카드뉴스 데이터 + 할인 JSON → posts.json + feed.xml + sitemap.xml
+scripts/daily_update.sh    매일 06:30 자동 게시용 원커맨드
+tools/screenshot.py        로컬 미리보기 + 모바일/데스크톱 캡처 + 넘침 점검
+feed.xml, sitemap.xml, robots.txt, favicon.svg
+```
+
+## 매일 아침 갱신하는 방법
+
+```bash
+# 1) 그날 뉴스 카드뉴스 데이터가 있어야 합니다
+#    projects/insta-cardnews/data/2026-12-16-v2.json
+# 2) 할인을 직접 확인해 적습니다 (선택, 없으면 할인 탭은 비워 둡니다)
+#    data/deals/2026-12-16.json
+# 3) 빌드 + 커밋 + 푸시
+./scripts/daily_update.sh 2026-12-16
+```
+
+`daily_update.sh`는 날짜를 생략하면 오늘(KST)로 돌고, 바뀐 게 없으면 푸시하지 않습니다.
+06:30 자동 실행은 Pickle 예약 작업에서 이 스크립트를 부르면 됩니다.
+
+## 수익화 붙이는 곳
+
+`data/posts.json`의 `site.monetization`만 고치면 코드는 건드릴 필요가 없습니다.
+
+```json
+"adsense": {
+  "enabled": true,
+  "client": "ca-pub-0000000000000000",
+  "slots": { "in_feed_1": "1234567890", "in_feed_2": "1234567890", "footer": "1234567890" }
+}
+```
+
+- `enabled`가 `false`이거나 슬롯 ID가 비어 있으면 **광고 자리 자체를 만들지 않습니다** (빈 박스가 보이지 않음).
+- 제휴 링크(쿠팡파트너스·토스 쉐어링크)는 그날 할인 JSON의 `affiliate.url`만 채우면 됩니다.
+  버튼이 그 링크로 바뀌고, 문구가 "제휴 링크로 이동합니다 · ○○ 수수료가 발생할 수 있습니다"로
+  자동 교체되며 `rel="sponsored"`가 붙습니다. 어느 링크가 제휴인지 숨기지 않습니다.
+
+## 확인한 것
+
+- 모바일 390×844, 360×780, 데스크톱 1280×900에서 가로 넘침 없음, 이미지 깨짐 없음, 콘솔 오류 없음
+- 라이브 URL HTTP 200, GitHub Pages 배포 완료
+
+## 라이선스
+
+이 저장소의 글·이미지 구성은 자유롭게 참고해도 되지만, 뉴스 원문의 저작권은 각 매체에 있습니다.

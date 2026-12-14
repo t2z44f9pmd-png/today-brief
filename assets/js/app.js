@@ -1,0 +1,465 @@
+/* 오늘의 팩트체크 — data/posts.json 하나로 화면을 그립니다.
+   뉴스·할인 모두 JSON만 고치면 반영되고, 광고·제휴 자리는 설정을 켜면 자동으로 열립니다. */
+
+(function () {
+  "use strict";
+
+  var DATA_URL = "data/posts.json";
+  var state = { data: null, date: null, tab: "news" };
+
+  var ICON_CHECK =
+    '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.2 11.7 13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_OUT =
+    '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5h6.5V10M12.5 3.5 5.5 10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 9.5v3H3.5v-7H7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+
+  function svg(span, markup) {
+    var holder = el("span");
+    holder.innerHTML = markup;
+    span.appendChild(holder.firstChild);
+    return span;
+  }
+
+  function $(id) {
+    return document.getElementById(id);
+  }
+
+  function fmtDate(iso) {
+    if (!iso) return "";
+    var parts = iso.split("-");
+    if (parts.length !== 3) return iso;
+    return (
+      Number(parts[0]) + "년 " + Number(parts[1]) + "월 " + Number(parts[2]) + "일"
+    );
+  }
+
+  function shortDate(iso) {
+    if (!iso) return "";
+    var parts = iso.split("-");
+    if (parts.length !== 3) return iso;
+    return Number(parts[1]) + "." + Number(parts[2]);
+  }
+
+  function dayOf(date) {
+    var days = (state.data && state.data.days) || [];
+    for (var i = 0; i < days.length; i += 1) {
+      if (days[i].date === date) return days[i];
+    }
+    return null;
+  }
+
+  function currentDay() {
+    return dayOf(state.date);
+  }
+
+  /* ── 광고 자리 ─────────────────────────────────────── */
+  function adConfig() {
+    var site = (state.data && state.data.site) || {};
+    return (site.monetization && site.monetization.adsense) || {};
+  }
+
+  function ensureAdsenseScript(client) {
+    if (document.querySelector("script[data-adsense]")) return;
+    var s = document.createElement("script");
+    s.async = true;
+    s.setAttribute("data-adsense", "1");
+    s.src =
+      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
+      encodeURIComponent(client);
+    s.crossOrigin = "anonymous";
+    document.head.appendChild(s);
+  }
+
+  function mountAd(containerId, slotKey) {
+    var box = $(containerId);
+    if (!box) return;
+    box.textContent = "";
+    var cfg = adConfig();
+    var slot = cfg.slots && cfg.slots[slotKey];
+    if (!cfg.enabled || !cfg.client || !slot) return; // 아직 광고 없음 → 자리도 만들지 않음
+    ensureAdsenseScript(cfg.client);
+    var wrap = el("div", "ad-slot");
+    var ins = document.createElement("ins");
+    ins.className = "adsbygoogle";
+    ins.style.display = "block";
+    ins.setAttribute("data-ad-client", cfg.client);
+    ins.setAttribute("data-ad-slot", slot);
+    ins.setAttribute("data-ad-format", "auto");
+    ins.setAttribute("data-full-width-responsive", "true");
+    wrap.appendChild(ins);
+    box.appendChild(wrap);
+    try {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    } catch (e) {
+      /* 광고 스크립트가 막혀도 본문은 그대로 보입니다 */
+    }
+  }
+
+  /* ── 뉴스 카드 ─────────────────────────────────────── */
+  function newsCard(item) {
+    var card = el("article", "card");
+    card.id = "news-" + item.id;
+
+    if (item.image) {
+      var media = el("div", "card-media");
+      var img = document.createElement("img");
+      img.src = item.image;
+      img.alt = item.image_alt || "";
+      img.loading = "lazy";
+      img.decoding = "async";
+      media.appendChild(img);
+      card.appendChild(media);
+    }
+
+    var body = el("div", "card-body");
+
+    var chiprow = el("div", "chiprow");
+    var chip = el("span", "chip");
+    var dot = el("i");
+    if (item.accent) dot.style.background = item.accent;
+    chip.appendChild(dot);
+    chip.appendChild(document.createTextNode(item.category || "뉴스"));
+    chiprow.appendChild(chip);
+    var verified = svg(el("span", "verified"), ICON_CHECK);
+    verified.appendChild(document.createTextNode("원문 확인"));
+    chiprow.appendChild(verified);
+    body.appendChild(chiprow);
+
+    body.appendChild(el("h2", "headline", item.headline || ""));
+    if (item.sub) body.appendChild(el("p", "subhead", item.sub));
+    if (item.lead) body.appendChild(el("p", "lead", item.lead));
+
+    if (item.points && item.points.length) {
+      var ul = el("ul", "points");
+      item.points.forEach(function (p) {
+        var li = el("li", "point");
+        li.appendChild(el("span", "point-label", p.label || ""));
+        var right = el("div");
+        right.appendChild(el("p", "point-title", p.title || ""));
+        if (p.text) right.appendChild(el("p", "point-text", p.text));
+        li.appendChild(right);
+        ul.appendChild(li);
+      });
+      body.appendChild(ul);
+    }
+
+    if (item.tips && item.tips.length) {
+      var tips = el("div", "tips");
+      tips.appendChild(el("h3", null, "오늘 챙길 것"));
+      var tul = el("ul");
+      item.tips.forEach(function (t) {
+        tul.appendChild(el("li", null, t));
+      });
+      tips.appendChild(tul);
+      body.appendChild(tips);
+    }
+
+    if (item.source && item.source.url) {
+      var src = el("p", "source");
+      src.appendChild(el("span", "media", item.source.media || "출처"));
+      if (item.source.published) {
+        src.appendChild(el("span", "time", item.source.published));
+      }
+      var link = document.createElement("a");
+      link.href = item.source.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.appendChild(document.createTextNode("원문 보기"));
+      svg(link, ICON_OUT);
+      src.appendChild(link);
+      if (item.source.extra) {
+        src.appendChild(el("span", "extra", item.source.extra));
+      }
+      body.appendChild(src);
+    }
+
+    card.appendChild(body);
+    return card;
+  }
+
+  /* ── 할인 카드 ─────────────────────────────────────── */
+  function dealCard(deal) {
+    var card = el("article", "card");
+    var body = el("div", "card-body");
+
+    var head = el("div", "deal-head");
+    var left = el("div");
+    var rate = el("div", "deal-rate", deal.benefit || "할인");
+    rate.appendChild(el("small", null, deal.benefit_kind || ""));
+    left.appendChild(rate);
+    left.appendChild(el("p", "deal-store", deal.store || ""));
+    if (deal.brand_line) left.appendChild(el("p", "deal-brand", deal.brand_line));
+    head.appendChild(left);
+    if (deal.period_short) {
+      head.appendChild(el("span", "period", deal.period_short));
+    }
+    body.appendChild(head);
+
+    body.appendChild(el("h2", "deal-title", deal.title || ""));
+
+    if (deal.price_now) {
+      var price = el("p", "price");
+      if (deal.price_before) {
+        price.appendChild(el("span", "before", deal.price_before));
+        price.appendChild(el("span", "arrow", "→"));
+      }
+      price.appendChild(el("span", "now", deal.price_now));
+      body.appendChild(price);
+      if (deal.price_note) body.appendChild(el("p", "price-note", deal.price_note));
+    } else if (deal.price_note) {
+      body.appendChild(el("p", "price-note", deal.price_note));
+    }
+
+    if (deal.why) body.appendChild(el("p", "why", deal.why));
+
+    if (deal.conditions && deal.conditions.length) {
+      var cond = el("ul", "cond");
+      deal.conditions.forEach(function (c) {
+        cond.appendChild(el("li", null, c));
+      });
+      body.appendChild(cond);
+    }
+
+    var aff = deal.affiliate || {};
+    var href = aff.url || deal.link;
+    var isAffiliate = Boolean(aff.url);
+    var cta = document.createElement("a");
+    cta.className = "cta" + (isAffiliate ? " is-affiliate" : "");
+    cta.href = href;
+    cta.target = "_blank";
+    cta.rel = isAffiliate ? "sponsored noopener noreferrer" : "noopener noreferrer";
+    cta.appendChild(
+      document.createTextNode(isAffiliate ? aff.cta_label || "할인 혜택 바로가기" : deal.link_label || "할인 혜택 바로가기")
+    );
+    svg(cta, ICON_OUT);
+    body.appendChild(cta);
+
+    var note = el("p", "cta-note");
+    if (isAffiliate) {
+      note.appendChild(document.createTextNode("제휴 링크로 이동합니다 · "));
+      note.appendChild(el("span", "ok", aff.provider ? String(aff.provider) : "제휴"));
+      note.appendChild(document.createTextNode(" 수수료가 발생할 수 있습니다"));
+    } else {
+      note.appendChild(document.createTextNode((deal.link_note || "공식 페이지로 이동") + " · "));
+      note.appendChild(el("span", "ok", "공식 페이지"));
+    }
+    body.appendChild(note);
+
+    if (deal.period) {
+      var src = el("p", "source");
+      src.appendChild(el("span", "media", "행사 기간"));
+      src.appendChild(el("span", "time", deal.period));
+      if (deal.verified && deal.verified.at) {
+        src.appendChild(el("span", "extra", "확인 " + deal.verified.at));
+      }
+      body.appendChild(src);
+    }
+
+    card.appendChild(body);
+    return card;
+  }
+
+  /* ── 하루 그리기 ───────────────────────────────────── */
+  function renderDay() {
+    var day = currentDay();
+    var list = $("news-list");
+    var dealList = $("deal-list");
+    var glance = $("glance");
+
+    $("datechip").textContent = day ? fmtDate(day.date) : "";
+
+    if (!day) {
+      list.textContent = "";
+      list.appendChild(el("p", "error", "브리핑 데이터를 찾지 못했습니다."));
+      return;
+    }
+
+    $("day-title").textContent = day.date_label || fmtDate(day.date);
+    var count = (day.news || []).length;
+    var metaBits = [];
+    if (day.reference_time) metaBits.push("기준 " + day.reference_time);
+    metaBits.push("뉴스 " + count + "건");
+    if ((day.deals || []).length) metaBits.push("할인 " + day.deals.length + "건");
+    $("day-intro").textContent = day.intro || "";
+    $("day-meta").textContent = metaBits.join(" · ");
+
+    // 한눈에 보기
+    glance.textContent = "";
+    if (count > 1) {
+      glance.appendChild(el("h2", null, "한눈에 보기"));
+      var ol = el("ol");
+      day.news.forEach(function (n) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = "#news-" + n.id;
+        a.appendChild(document.createTextNode(n.headline || ""));
+        a.addEventListener("click", function (ev) {
+          ev.preventDefault();
+          var target = document.getElementById("news-" + n.id);
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            target.setAttribute("tabindex", "-1");
+            target.focus({ preventScroll: true });
+          }
+          setTab("news");
+        });
+        li.appendChild(a);
+        ol.appendChild(li);
+      });
+      glance.appendChild(ol);
+      glance.hidden = false;
+    } else {
+      glance.hidden = true;
+    }
+
+    // 뉴스
+    list.textContent = "";
+    (day.news || []).forEach(function (n) {
+      list.appendChild(newsCard(n));
+    });
+
+    // 할인
+    dealList.textContent = "";
+    var deals = day.deals || [];
+    var dmeta = day.deal_meta || {};
+    var meta = [];
+    if (dmeta.checked_at) meta.push("확인 " + dmeta.checked_at);
+    meta.push(deals.length ? "게시 " + deals.length + "건" : "게시 0건");
+    $("deal-meta").textContent = meta.join(" · ");
+    $("deal-policy").textContent =
+      dmeta.policy ||
+      "공식 이벤트 페이지에서 기간·조건을 직접 확인한 건만 올립니다. 확인되지 않은 할인은 싣지 않습니다.";
+    if (deals.length) {
+      deals.forEach(function (d) {
+        dealList.appendChild(dealCard(d));
+      });
+    } else {
+      var empty = el("div", "empty");
+      empty.appendChild(
+        document.createTextNode(
+          dmeta.message ||
+            "오늘은 기간·조건까지 확인된 공식 할인을 찾지 못했습니다. 확인되지 않은 할인은 올리지 않습니다."
+        )
+      );
+      dealList.appendChild(empty);
+    }
+
+    mountAd("ad-feed-1", "in_feed_1");
+    mountAd("ad-feed-2", "in_feed_2");
+    mountAd("ad-footer", "footer");
+
+    // 아카이브
+    var days = (state.data.days || []).filter(function (d) {
+      return d.date !== day.date;
+    });
+    var archive = $("archive");
+    var archiveList = $("archive-list");
+    archiveList.textContent = "";
+    if (days.length) {
+      days.slice(0, 14).forEach(function (d) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "archive-item";
+        btn.appendChild(el("strong", null, fmtDate(d.date)));
+        btn.appendChild(el("span", null, (d.news || []).length + "건"));
+        btn.addEventListener("click", function () {
+          state.date = d.date;
+          renderDay();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+        archiveList.appendChild(btn);
+      });
+      archive.hidden = false;
+    } else {
+      archive.hidden = true;
+    }
+
+    // 최신 날짜일 때만 첫 날짜 표시를 최신으로
+    var latest = state.data.days[0];
+    if (latest && latest.date === day.date) {
+      $("archive-title").textContent = "지난 브리핑";
+    }
+  }
+
+  /* ── 탭 ─────────────────────────────────────────────── */
+  function setTab(tab) {
+    state.tab = tab === "deals" ? "deals" : "news";
+    var isNews = state.tab === "news";
+    $("tab-news").setAttribute("aria-selected", isNews ? "true" : "false");
+    $("tab-deals").setAttribute("aria-selected", isNews ? "false" : "true");
+    $("panel-news").hidden = !isNews;
+    $("panel-deals").hidden = isNews;
+    if (history.replaceState) {
+      history.replaceState(null, "", isNews ? "#news" : "#deals");
+    }
+  }
+
+  function bindTabs() {
+    $("tab-news").addEventListener("click", function () {
+      setTab("news");
+    });
+    $("tab-deals").addEventListener("click", function () {
+      setTab("deals");
+    });
+    document.querySelector(".tabs").addEventListener("keydown", function (ev) {
+      if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
+      ev.preventDefault();
+      setTab(state.tab === "news" ? "deals" : "news");
+      $(state.tab === "news" ? "tab-news" : "tab-deals").focus();
+    });
+  }
+
+  function renderFooter() {
+    var site = (state.data && state.data.site) || {};
+    $("foot-note").textContent = site.footer_note || "";
+    $("foot-affiliate").textContent = site.affiliate_note || "";
+  }
+
+  function fail(message) {
+    var list = $("news-list");
+    list.textContent = "";
+    var p = el("p", "error", message + " ");
+    var a = document.createElement("a");
+    a.href = "./";
+    a.textContent = "다시 불러오기";
+    p.appendChild(a);
+    list.appendChild(p);
+    $("datechip").textContent = "";
+  }
+
+  function boot() {
+    bindTabs();
+    if (location.hash === "#deals") setTab("deals");
+
+    fetch(DATA_URL, { cache: "no-cache" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || !data.days || !data.days.length) {
+          fail("아직 올라온 브리핑이 없습니다.");
+          return;
+        }
+        state.data = data;
+        state.date = data.days[0].date;
+        renderFooter();
+        renderDay();
+      })
+      .catch(function () {
+        fail("브리핑을 불러오지 못했습니다. 연결을 확인한 뒤");
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();

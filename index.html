@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘의 팩트체크 — 매일 아침 원문 확인 뉴스와 할인</title>
+<meta name="description" content="출처를 확인한 오늘의 뉴스 3건과, 기간·조건까지 직접 확인한 공식 할인만 모아 아침에 읽는 모바일 브리핑.">
+<meta name="theme-color" content="#F6F4EF">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://t2z44f9pmd-png.github.io/today-brief/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/og.jpg">
+<link rel="alternate" type="application/rss+xml" title="오늘의 팩트체크" href="feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오늘의 팩트체크">
+<meta property="og:title" content="오늘의 팩트체크 — 매일 아침 원문 확인 뉴스와 할인">
+<meta property="og:description" content="출처를 확인한 오늘의 뉴스와 기간·조건까지 확인한 공식 할인. 매일 아침 6시 30분에 올라갑니다.">
+<meta property="og:url" content="https://t2z44f9pmd-png.github.io/today-brief/">
+<meta property="og:image" content="https://t2z44f9pmd-png.github.io/today-brief/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오늘의 팩트체크">
+<meta name="twitter:description" content="원문 확인한 뉴스와 공식 할인만, 매일 아침.">
+<meta name="twitter:image" content="https://t2z44f9pmd-png.github.io/today-brief/images/og.jpg">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "오늘의 팩트체크",
+  "alternateName": "Today's Fact Check",
+  "url": "https://t2z44f9pmd-png.github.io/today-brief/",
+  "description": "원문 출처를 확인한 오늘의 뉴스와 공식 할인을 모아 아침에 읽는 한국어 모바일 브리핑.",
+  "inLanguage": "ko-KR"
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="./" aria-label="오늘의 팩트체크 — 첫 화면">
+      <span class="wordmark-en">TODAY'S FACT CHECK</span>
+      <strong>오늘의 팩트체크</strong>
+    </a>
+    <span class="datechip" id="datechip">불러오는 중</span>
+  </div>
+  <div class="tabs" role="tablist" aria-label="오늘의 브리핑 구역">
+    <button class="tab" id="tab-news" role="tab" aria-controls="panel-news" aria-selected="true" data-tab="news">오늘의 뉴스</button>
+    <button class="tab" id="tab-deals" role="tab" aria-controls="panel-deals" aria-selected="false" data-tab="deals">검증 할인</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="panel-news" class="panel" role="tabpanel" aria-labelledby="tab-news">
+    <div class="day-head">
+      <p class="eyebrow">MORNING BRIEF</p>
+      <h1 id="day-title">오늘의 브리핑</h1>
+      <p class="day-intro" id="day-intro"></p>
+      <p class="day-meta" id="day-meta"></p>
+    </div>
+    <nav class="glance" id="glance" aria-label="오늘의 헤드라인 한눈에 보기" hidden></nav>
+    <div id="news-list" class="stream" aria-live="polite">
+      <p class="loading">브리핑을 불러오는 중입니다…</p>
+    </div>
+    <div id="ad-feed-1"></div>
+  </section>
+
+  <section id="panel-deals" class="panel" role="tabpanel" aria-labelledby="tab-deals" hidden>
+    <div class="day-head">
+      <p class="eyebrow">VERIFIED DEALS</p>
+      <h1>오늘 검증한 할인</h1>
+      <p class="day-intro" id="deal-policy"></p>
+      <p class="day-meta" id="deal-meta"></p>
+    </div>
+    <div id="deal-list" class="stream"></div>
+    <div id="ad-feed-2"></div>
+  </section>
+
+  <section class="archive" id="archive" hidden aria-labelledby="archive-title">
+    <h2 id="archive-title">지난 브리핑</h2>
+    <div id="archive-list"></div>
+  </section>
+
+  <noscript>
+    <div class="card"><div class="card-body">
+      <p>이 브리핑은 자바스크립트로 표시됩니다. 브라우저에서 자바스크립트를 켜면 오늘의 뉴스와 할인을 볼 수 있습니다.</p>
+      <p><a href="feed.xml">RSS 피드로 보기 →</a></p>
+    </div></div>
+  </noscript>
+
+  <div id="ad-footer"></div>
+</main>
+
+<footer>
+  <p class="foot-brand"><strong>오늘의 팩트체크</strong> · 매일 아침 06:30 업데이트</p>
+  <p id="foot-note"></p>
+  <p id="foot-affiliate"></p>
+  <p class="foot-small">© 2026 오늘의 팩트체크 · <a href="feed.xml">RSS</a></p>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# 개발용 캡처·캐시
+shots/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
