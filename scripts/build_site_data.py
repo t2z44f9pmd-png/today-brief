@@ -182,8 +182,8 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
                 "id": s.get("id"),
                 "category": s.get("category", ""),
                 "accent": (s.get("visual") or {}).get("accent", "#D9492F"),
-                "headline": one_line(hook.get("headline", s.get("topic", ""))),
-                "sub": one_line(hook.get("sub", "")),
+                "headline": one_line(ov.get("headline") or hook.get("headline", s.get("topic", ""))),
+                "sub": one_line(ov.get("sub") or hook.get("sub", "")),
                 "image": image_rel,
                 "image_alt": ov.get("image_alt") or one_line(hook.get("headline", "")),
                 "lead": ov.get("lead") or one_line(hook.get("sub", "")),
@@ -194,7 +194,7 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
                     "title": one_line(source.get("title", "")),
                     "url": source.get("url", ""),
                     "published": source.get("published", ""),
-                    "extra": source.get("extra", ""),
+                    "extra": ov.get("source_extra", source.get("extra", "")),
                 },
             }
         )
