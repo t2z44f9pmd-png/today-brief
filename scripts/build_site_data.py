@@ -28,7 +28,7 @@ from pathlib import Path
 
 SITE_ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = SITE_ROOT.parents[1]
-CARDNEWS = WORKSPACE / "projects" / "insta-cardnews"
+CARDNEWS = Path(os.environ.get("CARDNEWS_DIR", WORKSPACE / "projects" / "insta-cardnews"))
 
 DEFAULT_IMAGES = ["set1-cover.png", "set2-desk.png", "set3-phone.png"]
 KEEP_DAYS = 40

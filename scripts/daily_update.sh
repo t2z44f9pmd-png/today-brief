@@ -2,11 +2,18 @@
 # 오늘의 팩트체크 — 매일 아침 자동 게시용.
 #   1) 그날 카드뉴스 데이터(projects/insta-cardnews/data/<날짜>-v2.json)로 사이트 데이터를 다시 만들고
 #   2) 바뀐 게 있으면 커밋해서 GitHub Pages로 푸시합니다.
+# 카드뉴스 원본이 아직 없는 날은 아무것도 하지 않고 조용히 끝납니다(빈 날을 억지로 채우지 않음).
 # 사용: ./scripts/daily_update.sh [YYYY-MM-DD]
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
 DATE="${1:-$(TZ=Asia/Seoul date +%Y-%m-%d)}"
+CARDNEWS_DIR="${CARDNEWS_DIR:-../../projects/insta-cardnews}"
+
+if [[ ! -f "$CARDNEWS_DIR/data/${DATE}-v2.json" && ! -f "$CARDNEWS_DIR/data/${DATE}.json" ]]; then
+  echo "[$DATE] 카드뉴스 원본이 없습니다 ($CARDNEWS_DIR/data/${DATE}-v2.json) — 게시할 새 소식 없음, 종료"
+  exit 0
+fi
 
 echo "[$(date '+%F %T %Z')] $DATE 브리핑 빌드 시작"
 python3 scripts/build_site_data.py --date "$DATE"
