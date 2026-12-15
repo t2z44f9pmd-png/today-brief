@@ -3,6 +3,7 @@
 #   1) 그날 카드뉴스 데이터(projects/insta-cardnews/data/<날짜>-v2.json)로 사이트 데이터를 다시 만들고
 #   2) 바뀐 게 있으면 커밋해서 GitHub Pages로 푸시합니다.
 # 카드뉴스 원본이 아직 없는 날은 아무것도 하지 않고 조용히 끝납니다(빈 날을 억지로 채우지 않음).
+# 저장소에는 main(작업 원본)과 gh-pages(실제 배포본) 두 브랜치를 같이 밀어 넣습니다.
 # 사용: ./scripts/daily_update.sh [YYYY-MM-DD]
 set -euo pipefail
 
@@ -26,4 +27,5 @@ fi
 git add -A
 git commit -m "chore: $DATE 브리핑 업데이트"
 git push origin main
-echo "[$DATE] 배포 완료 — https://t2z44f9pmd-png.github.io/today-brief/"
+git push origin main:gh-pages   # GitHub Pages는 gh-pages 브랜치에서 배포됩니다
+echo "[$DATE] 배포 완료 — https://t2z44f9pmd-png.github.io/today-brief/ (반영까지 1~2분)"
