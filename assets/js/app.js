@@ -101,21 +101,30 @@
     }
   }
 
+  /* ── 카드 대표 사진 ─────────────────────────────────── */
+  function cardMedia(item, extraClass) {
+    if (!item || !item.image) return null;
+    var media = el("div", "card-media" + (extraClass ? " " + extraClass : ""));
+    var img = document.createElement("img");
+    img.src = item.image;
+    img.alt = item.image_alt || "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    // 사진이 실제로 없으면 깨진 아이콘 대신 사진 영역을 지웁니다(카드 본문은 그대로).
+    img.addEventListener("error", function () {
+      if (media.parentNode) media.parentNode.removeChild(media);
+    });
+    media.appendChild(img);
+    return media;
+  }
+
   /* ── 뉴스 카드 ─────────────────────────────────────── */
   function newsCard(item) {
     var card = el("article", "card");
     card.id = "news-" + item.id;
 
-    if (item.image) {
-      var media = el("div", "card-media");
-      var img = document.createElement("img");
-      img.src = item.image;
-      img.alt = item.image_alt || "";
-      img.loading = "lazy";
-      img.decoding = "async";
-      media.appendChild(img);
-      card.appendChild(media);
-    }
+    var media = cardMedia(item);
+    if (media) card.appendChild(media);
 
     var body = el("div", "card-body");
 
@@ -186,6 +195,10 @@
   /* ── 할인 카드 ─────────────────────────────────────── */
   function dealCard(deal) {
     var card = el("article", "card");
+
+    var media = cardMedia(deal, "deal-media");
+    if (media) card.appendChild(media);
+
     var body = el("div", "card-body");
 
     var head = el("div", "deal-head");

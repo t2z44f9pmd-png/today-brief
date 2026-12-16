@@ -27,12 +27,29 @@ data/posts.json            사이트가 실제로 읽는 데이터 (뉴스+할�
 data/deals/<날짜>.json      그날 검증한 할인 원본 (사람이 작성)
 data/overrides/<날짜>.json  카드뉴스 문장을 웹용 문장으로 다듬은 것 (선택)
 images/<날짜>/*.jpg        카드 사진 (1000px JPEG로 자동 축소)
+assets/images/library/*.jpg 할인 카드용 공용 사진 보관함 (로고·인물 얼굴 없는 AI 생성 배경)
 images/og.jpg              공유 미리보기 이미지
 scripts/build_site_data.py 카드뉴스 데이터 + 할인 JSON → posts.json + feed.xml + sitemap.xml
 scripts/daily_update.sh    매일 06:30 자동 게시용 원커맨드
 tools/screenshot.py        로컬 미리보기 + 모바일/데스크톱 캡처 + 넘침 점검
 feed.xml, sitemap.xml, robots.txt, favicon.svg
 ```
+
+## 카드 사진(썸네일)
+
+모든 뉴스·할인 카드 위에 16:10(데스크톱 16:9, 할인은 더 낮게) 비율의 대표 사진이 붙습니다.
+사진이 없으면 사진 영역 자체를 그리지 않아 카드가 깨지지 않습니다(빌드 때 경고만 남김).
+
+- **뉴스**: 카드뉴스 배경 이미지(`insta-cardnews/assets/<날짜>-v2-bright/set1-cover.png`)를
+  1000px JPEG로 줄여 `images/<날짜>/`에 넣습니다. 날짜 폴더 이름이 `-v2-` 없는 형태여도 찾습니다.
+  다른 사진을 쓰고 싶으면 `data/overrides/<날짜>.json`의 `news.<id>.image_source`에 파일 이름을 적습니다.
+- **할인**: 아래 순서로 고릅니다 (`build_site_data.py`의 `deal_image()`).
+  1. `data/deals/<날짜>.json`의 `image` — 사이트 기준 경로(예: `assets/images/library/burger.jpg`)
+  2. `image_source` — 보관함 파일 이름(그대로 연결) 또는 워크스페이스 경로(사이트로 복사)
+  3. 상호·제목 글자로 보관함 사진 자동 선택 (커피·케이크·버거·놀이공원·화장품·아웃도어 등)
+  4. 없으면 사진 없이 게시
+- 사진은 **로고·글자·실존 인물 얼굴이 없는 AI 생성 배경**만 씁니다. 기사·쇼핑몰 원본 사진은 쓰지 않습니다.
+  새 사진이 필요하면 `images`로 만들고 `assets/images/library/`에 넣으면 다음 날부터 후보가 됩니다.
 
 ## 매일 아침 갱신하는 방법
 

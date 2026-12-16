@@ -35,6 +35,34 @@ KEEP_DAYS = 40
 HERO_WIDTH = 1000
 OG_SIZE = (1200, 630)
 
+# 카드뉴스 배경 이미지가 들어 있는 폴더 이름(날짜별). 예전/새 이름을 모두 봅니다.
+CARDNEWS_IMAGE_DIRS = (
+    "{date}-v2-bright",
+    "{date}-bright",
+    "{date}-v2-dark",
+    "{date}-dark",
+)
+
+# 할인 카드에 쓸 수 있는 공용 이미지 보관함(로고·인물 얼굴 없는 AI 생성 배경만).
+LIBRARY = SITE_ROOT / "assets" / "images" / "library"
+LIBRARY_URL = "assets/images/library/"
+
+# 할인 항목에 image 가 없을 때 상호·제목 글자로 골라 쓰는 기본 이미지(fallback).
+DEAL_IMAGE_KEYWORDS: list[tuple[tuple[str, ...], str]] = [
+    (("케이크", "홀리데이", "생일"), "cake-strawberry.jpg"),
+    (("빵", "베이커리", "파리바게뜨", "뚜레쥬르", "제과"), "bakery-bread.jpg"),
+    (("버거", "햄버거", "와퍼"), "burger.jpg"),
+    (("피자",), "pizza.jpg"),
+    (("커피", "카페", "달달", "아메리카노", "스타벅스", "메가커피", "이디야", "투썸"), "cafe-coffee.jpg"),
+    (("놀이공원", "테마파크", "롯데월드", "에버랜드", "서울랜드", "아쿠아리움", "서울스카이"), "themepark-ferris.jpg"),
+    (("화장품", "뷰티", "코스메틱", "스킨케어", "아모레", "올리브영"), "beauty-cosmetics.jpg"),
+    (("아웃도어", "등산", "패딩", "다운", "재킷", "의류", "패션", "네파", "노스페이스"), "outdoor-jacket.jpg"),
+    (("선물", "기프트", "연말", "크리스마스"), "gift-box.jpg"),
+    (("배달", "포장", "테이크아웃", "takeout"), "takeout-bag.jpg"),
+    (("마트", "쇼핑", "편의점", "이커머스", "온라인몰", "몰"), "shopping-cart.jpg"),
+    (("휴대폰", "요금제", "멤버십", "통신", "앱"), "phone-app.jpg"),
+]
+
 
 def kst_now() -> dt.datetime:
     return dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
@@ -116,6 +144,63 @@ def prepare_og(src: Path, dest: Path) -> bool:
     return True
 
 
+def find_cardnews_image(date: str, image_name: str) -> Path | None:
+    """카드뉴스 배경 이미지 파일을 날짜 폴더 이름이 달라도 찾아냅니다."""
+    for tpl in CARDNEWS_IMAGE_DIRS:
+        src = CARDNEWS / "assets" / tpl.format(date=date) / image_name
+        if src.exists():
+            return src
+    return None
+
+
+def deal_image(deal: dict, date: str, img_dir: Path) -> str | None:
+    """할인 항목의 대표 이미지 경로.
+
+    우선순위
+      1) deal["image"] — 사이트 기준 경로(이미 준비된 파일)
+      2) deal["image_source"] — 보관함 파일 이름 또는 워크스페이스 경로 → 사이트로 복사
+      3) 상호·제목 글자로 보관함 이미지 자동 선택(fallback)
+      4) 없으면 이미지 없이 게시(레이아웃은 그대로)
+    """
+    ready = (deal.get("image") or "").strip()
+    if ready and (SITE_ROOT / ready).exists():
+        return ready
+
+    source = (deal.get("image_source") or "").strip()
+    if source:
+        src = None
+        if "/" in source:
+            for base in (SITE_ROOT, WORKSPACE, CARDNEWS.parent):
+                cand = base / source
+                if cand.exists():
+                    src = cand
+                    break
+        else:
+            cand = LIBRARY / source
+            if cand.exists():
+                # 보관함에 있는 파일은 복사 없이 그대로 연결
+                return LIBRARY_URL + source
+        if src:
+            dest = img_dir / f"deal-{slug(deal.get('id') or deal.get('title') or 'deal')}.jpg"
+            if prepare_hero(src, dest):
+                return str(dest.relative_to(SITE_ROOT))
+
+    haystack = " ".join(
+        str(x)
+        for x in (
+            deal.get("store"),
+            deal.get("brand_line"),
+            deal.get("title"),
+            deal.get("why"),
+        )
+        if x
+    )
+    for words, name in DEAL_IMAGE_KEYWORDS:
+        if any(w in haystack for w in words) and (LIBRARY / name).exists():
+            return LIBRARY_URL + name
+    return None
+
+
 def load_cardnews(date: str) -> dict:
     for name in (f"{date}-v2.json", f"{date}.json"):
         data = read_json(CARDNEWS / "data" / name)
@@ -165,15 +250,24 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
         )
         image_rel = None
         if image_name:
-            src = CARDNEWS / "assets" / f"{date}-v2-bright" / image_name
-            if not src.exists():
-                src = CARDNEWS / "assets" / f"{date}-v2-dark" / image_name
-            stem = slug(Path(image_name).stem)
-            if not stem.startswith(str(s.get("id"))):
-                stem = f"{s.get('id')}-{stem}"
-            dest = img_dir / f"{stem}.jpg"
-            if prepare_hero(src, dest):
-                image_rel = str(dest.relative_to(SITE_ROOT))
+            # 1) 사이트 안에 이미 있는 이미지를 그대로 쓰는 경우(assets/... , images/...)
+            if "/" in image_name and (SITE_ROOT / image_name).exists():
+                image_rel = image_name
+            else:
+                # 2) 카드뉴스 배경 이미지(로고·인물 얼굴 없음) → 사이트용 1000px JPEG로
+                src = find_cardnews_image(date, image_name)
+                if src:
+                    stem = slug(Path(image_name).stem)
+                    if not stem.startswith(str(s.get("id"))):
+                        stem = f"{s.get('id')}-{stem}"
+                    dest = img_dir / f"{stem}.jpg"
+                    if prepare_hero(src, dest):
+                        image_rel = str(dest.relative_to(SITE_ROOT))
+                else:
+                    print(
+                        f"  ! {s.get('id')} 이미지 없음({image_name}) → 이미지 없이 게시",
+                        file=sys.stderr,
+                    )
         if idx == 0 and image_rel:
             prepare_og(SITE_ROOT / image_rel, SITE_ROOT / "images" / "og.jpg")
 
@@ -208,11 +302,16 @@ def build_deals(date: str) -> tuple[list[dict], dict]:
             "status": "empty",
             "message": "오늘은 기간·조건까지 확인된 공식 할인을 찾지 못했습니다. 확인되지 않은 할인은 올리지 않습니다.",
         }
+    img_dir = SITE_ROOT / "images" / date
     deals = []
     for d in data.get("deals", []):
         if not d.get("link"):
             print(f"  ! 할인 {d.get('id')} 공식 링크 없음 → 제외", file=sys.stderr)
             continue
+        d = dict(d)
+        d["image"] = deal_image(d, date, img_dir)
+        if d["image"] and not d.get("image_alt"):
+            d["image_alt"] = one_line(d.get("title") or d.get("store") or "")
         deals.append(d)
     meta = {
         "status": "ok" if deals else "empty",

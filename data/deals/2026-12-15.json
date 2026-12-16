@@ -6,6 +6,8 @@
   "deals": [
     {
       "id": "nepa-4th",
+      "image": "assets/images/library/outdoor-jacket.jpg",
+      "image_alt": "겨울 창가에 걸린 남색 패딩 재킷",
       "store": "네파 공식몰 Nplus",
       "brand_line": "NEPA · 아웃도어",
       "title": "4주년 기념 — 겨울 아우터·상의 특가",
@@ -41,6 +43,8 @@
     },
     {
       "id": "amore-asepe",
+      "image": "assets/images/library/beauty-cosmetics.jpg",
+      "image_alt": "햇살 드는 대리석 선반 위 화장품 병",
       "store": "아모레몰",
       "brand_line": "AMOREPACIFIC 공식몰 · 뷰티",
       "title": "2026 Winter 아모레 세일 페스타 — 매일 4종 쿠폰팩",
@@ -76,6 +80,8 @@
     },
     {
       "id": "bk-whopper-4900",
+      "image": "assets/images/library/burger.jpg",
+      "image_alt": "햄버거 단품 클로즈업",
       "store": "버거킹",
       "brand_line": "BURGER KING · 버거",
       "title": "26년 12월 와퍼 4900원 프로모션",
@@ -112,6 +118,8 @@
     },
     {
       "id": "kt-daldal-dec",
+      "image": "assets/images/library/bakery-bread.jpg",
+      "image_alt": "매장에 진열된 빵과 페이스트리",
       "store": "KT멤버십",
       "brand_line": "KT MEMBERSHIP · 통신사 멤버십",
       "title": "12월 달.달.혜택 — 베이커리 4,000원 · 도미노 50% · 스타벅스 1+1",
@@ -149,6 +157,8 @@
     },
     {
       "id": "pb-holiday-cake",
+      "image": "assets/images/library/cake-strawberry.jpg",
+      "image_alt": "딸기로 장식한 케이크",
       "store": "파리바게뜨",
       "brand_line": "PARIS BAGUETTE · 베이커리",
       "title": "2026 홀리데이 케이크 사전예약 — 최대 30% 혜택",

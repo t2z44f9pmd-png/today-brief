@@ -6,6 +6,8 @@
   "deals": [
     {
       "id": "lotteworld-bc-50",
+      "image": "assets/images/library/themepark-ferris.jpg",
+      "image_alt": "눈 내린 겨울 놀이공원의 관람차",
       "store": "롯데월드 어드벤처 (BC카드·페이북)",
       "brand_line": "롯데월드 · 나들이",
       "title": "겨울 나들이 — 종일권 50% 할인",

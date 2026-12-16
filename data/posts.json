@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-16 06:04 KST",
+  "updated_at": "2026-12-16 09:07 KST",
   "days": [
     {
       "date": "2026-12-16",
       "date_label": "2026년 12월 16일 수요일",
       "reference_time": "2026-12-16 06:00 KST",
-      "checked_at": "2026-12-16 06:04 KST",
+      "checked_at": "2026-12-16 09:07 KST",
       "intro": "오늘 아침 원문으로 확인한 소식과, 기간·조건까지 확인한 할인입니다.",
       "news": [
         {
@@ -43,8 +43,8 @@
           "accent": "#8FD3FF",
           "headline": "내년 단독주택 공시가 2.83% 오른다",
           "sub": "2022년 이후 5년 만에 가장 큰 상승",
-          "image": null,
-          "image_alt": "내년 단독주택 공시가 2.83% 오른다",
+          "image": "images/2026-12-16/set1-cover.jpg",
+          "image_alt": "겨울 아침 햇살이 비치는 단독주택 골목",
           "lead": "2022년 이후 5년 만에 가장 큰 상승",
           "points": [
             {
@@ -77,8 +77,8 @@
           "accent": "#FFC93C",
           "headline": "18세 첫 국민연금 국가가 4만2,000원",
           "sub": "2027년 1월 1일 시행 · 2009년생부터",
-          "image": null,
-          "image_alt": "18세 첫 국민연금 국가가 4만2,000원",
+          "image": "images/2026-12-16/set2-cover.jpg",
+          "image_alt": "햇살 드는 창가에서 휴대폰으로 신청서를 보는 손",
           "lead": "2027년 1월 1일 시행 · 2009년생부터",
           "points": [
             {
@@ -109,6 +109,8 @@
       "deals": [
         {
           "id": "lotteworld-bc-50",
+          "image": "assets/images/library/themepark-ferris.jpg",
+          "image_alt": "눈 내린 겨울 놀이공원의 관람차",
           "store": "롯데월드 어드벤처 (BC카드·페이북)",
           "brand_line": "롯데월드 · 나들이",
           "title": "겨울 나들이 — 종일권 50% 할인",
@@ -280,6 +282,8 @@
       "deals": [
         {
           "id": "nepa-4th",
+          "image": "assets/images/library/outdoor-jacket.jpg",
+          "image_alt": "겨울 창가에 걸린 남색 패딩 재킷",
           "store": "네파 공식몰 Nplus",
           "brand_line": "NEPA · 아웃도어",
           "title": "4주년 기념 — 겨울 아우터·상의 특가",
@@ -315,6 +319,8 @@
         },
         {
           "id": "amore-asepe",
+          "image": "assets/images/library/beauty-cosmetics.jpg",
+          "image_alt": "햇살 드는 대리석 선반 위 화장품 병",
           "store": "아모레몰",
           "brand_line": "AMOREPACIFIC 공식몰 · 뷰티",
           "title": "2026 Winter 아모레 세일 페스타 — 매일 4종 쿠폰팩",
@@ -350,6 +356,8 @@
         },
         {
           "id": "bk-whopper-4900",
+          "image": "assets/images/library/burger.jpg",
+          "image_alt": "햄버거 단품 클로즈업",
           "store": "버거킹",
           "brand_line": "BURGER KING · 버거",
           "title": "26년 12월 와퍼 4900원 프로모션",
@@ -386,6 +394,8 @@
         },
         {
           "id": "kt-daldal-dec",
+          "image": "assets/images/library/bakery-bread.jpg",
+          "image_alt": "매장에 진열된 빵과 페이스트리",
           "store": "KT멤버십",
           "brand_line": "KT MEMBERSHIP · 통신사 멤버십",
           "title": "12월 달.달.혜택 — 베이커리 4,000원 · 도미노 50% · 스타벅스 1+1",
@@ -423,6 +433,8 @@
         },
         {
           "id": "pb-holiday-cake",
+          "image": "assets/images/library/cake-strawberry.jpg",
+          "image_alt": "딸기로 장식한 케이크",
           "store": "파리바게뜨",
           "brand_line": "PARIS BAGUETTE · 베이커리",
           "title": "2026 홀리데이 케이크 사전예약 — 최대 30% 혜택",

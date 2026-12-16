@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "news": {
+    "set1": {
+      "image_source": "set1-cover.png",
+      "image_alt": "겨울 아침 햇살이 비치는 단독주택 골목"
+    },
+    "set2": {
+      "image_source": "set2-cover.png",
+      "image_alt": "햇살 드는 창가에서 휴대폰으로 신청서를 보는 손"
+    }
+  }
+}
