@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-17",
+  "news": {
+    "set1": {
+      "image_source": "set1-cover.png",
+      "image_alt": "햇살 드는 전통시장 골목의 과일·채소 좌판"
+    },
+    "set2": {
+      "image_source": "set2-cover.png",
+      "image_alt": "아침 햇살 드는 창가 책상 위의 스마트폰과 커피"
+    }
+  },
+  "intro": "오늘 원문으로 확인한 소식과, 기간·조건까지 확인한 할인입니다."
+}
