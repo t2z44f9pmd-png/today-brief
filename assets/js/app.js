@@ -288,6 +288,46 @@
     return card;
   }
 
+  /* ── 할인 한눈에 보기 ───────────────────────────────── */
+  function dealBrandName(deal) {
+    // brand_line("롯데월드 · 나들이")의 앞부분을 브랜드명으로 씁니다.
+    var head = String(deal.brand_line || "").split("·")[0].trim();
+    return head || deal.store || "할인";
+  }
+
+  function dealGlanceItem(deal) {
+    var aff = deal.affiliate || {};
+    var href = aff.url || deal.link || "";
+    var li = document.createElement("li");
+    var a = document.createElement("a");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = aff.url ? "sponsored noopener noreferrer" : "noopener noreferrer";
+
+    var body = el("span", "g-deal-body");
+    var line = el("span", "g-deal-line");
+    line.appendChild(el("strong", null, dealBrandName(deal)));
+    if (deal.benefit) line.appendChild(el("span", "g-deal-benefit", deal.benefit));
+    body.appendChild(line);
+
+    var metaBits = [];
+    if (deal.price_now && deal.price_now !== deal.benefit) metaBits.push(deal.price_now);
+    if (deal.period_short) metaBits.push(deal.period_short);
+    if (metaBits.length) body.appendChild(el("span", "g-deal-meta", metaBits.join(" · ")));
+    a.appendChild(body);
+
+    a.appendChild(svg(el("span", "g-deal-out"), ICON_OUT));
+
+    a.setAttribute(
+      "aria-label",
+      [dealBrandName(deal), deal.benefit, metaBits.join(" ")].filter(Boolean).join(" ") +
+        " — 공식 할인 페이지 새 창에서 열기"
+    );
+
+    li.appendChild(a);
+    return li;
+  }
+
   /* ── 하루 그리기 ───────────────────────────────────── */
   function renderDay() {
     var day = currentDay();
@@ -358,6 +398,22 @@
     $("deal-policy").textContent =
       dmeta.policy ||
       "공식 이벤트 페이지에서 기간·조건을 직접 확인한 건만 올립니다. 확인되지 않은 할인은 싣지 않습니다.";
+
+    // 할인 한눈에 보기 — 항목을 누르면 그 할인의 공식 페이지로 바로 이동
+    var dealGlance = $("deal-glance");
+    dealGlance.textContent = "";
+    if (deals.length) {
+      dealGlance.appendChild(el("h2", null, "검증 할인 한눈에 보기"));
+      var dol = el("ol");
+      deals.forEach(function (d) {
+        dol.appendChild(dealGlanceItem(d));
+      });
+      dealGlance.appendChild(dol);
+      dealGlance.hidden = false;
+    } else {
+      dealGlance.hidden = true;
+    }
+
     if (deals.length) {
       deals.forEach(function (d) {
         dealList.appendChild(dealCard(d));

@@ -224,6 +224,46 @@ main {
 }
 .glance a:active { opacity: 0.6; }
 
+/* 검증 할인 한눈에 보기 — 뉴스 목록과 같은 톤에 혜택·가격·기한을 한 줄 더 */
+.glance-deals a { align-items: flex-start; }
+.g-deal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.g-deal-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+.g-deal-line strong { font-weight: 800; }
+.g-deal-benefit {
+  font-weight: 800;
+  color: var(--accent);
+}
+.g-deal-meta {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.g-deal-out {
+  flex: 0 0 auto;
+  margin-top: 5px;
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+.g-deal-out svg { display: block; width: 13px; height: 13px; }
+.glance-deals a:hover .g-deal-out { color: var(--link); }
+
 .stream { display: flex; flex-direction: column; gap: 24px; }
 
 /* ── 뉴스 카드 ───────────────────────────────────────── */
