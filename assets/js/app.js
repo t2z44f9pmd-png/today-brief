@@ -113,10 +113,11 @@
     if (extraClass && extraClass.indexOf("deal-media") !== -1) {
       img.loading = "eager";
       img.fetchPriority = "low";
+      img.decoding = "sync";
     } else {
       img.loading = "lazy";
+      img.decoding = "async";
     }
-    img.decoding = "async";
     // 사진마다 잘리는 위치를 다르게 둘 수 있습니다(예: "center 18%").
     if (item.image_focus) img.style.objectPosition = item.image_focus;
     // 사진이 실제로 없으면 깨진 아이콘 대신 사진 영역을 지웁니다(카드 본문은 그대로).
