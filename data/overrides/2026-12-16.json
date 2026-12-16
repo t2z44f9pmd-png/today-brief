@@ -8,6 +8,14 @@
     "set2": {
       "image_source": "set2-cover.png",
       "image_alt": "햇살 드는 창가에서 휴대폰으로 신청서를 보는 손"
+    },
+    "set3": {
+      "image_source": "set3-cover.png",
+      "image_alt": "아침 햇살 드는 부엌 식탁 위의 스마트폰과 커피"
+    },
+    "set4": {
+      "image_source": "set4-cover.png",
+      "image_alt": "햇살 드는 책장과 나무 탁자 위의 영화 티켓"
     }
   }
 }
