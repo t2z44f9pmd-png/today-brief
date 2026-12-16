@@ -108,7 +108,14 @@
     var img = document.createElement("img");
     img.src = item.image;
     img.alt = item.image_alt || "";
-    img.loading = "lazy";
+    // 할인 카드 사진은 화면 밖에 있어도 미리 불러옵니다.
+    // (lazy로 두면 모바일 전체 화면 캡처·첫 진입 시 아래 카드 사진 영역이 비어 보임)
+    if (extraClass && extraClass.indexOf("deal-media") !== -1) {
+      img.loading = "eager";
+      img.fetchPriority = "low";
+    } else {
+      img.loading = "lazy";
+    }
     img.decoding = "async";
     // 사진마다 잘리는 위치를 다르게 둘 수 있습니다(예: "center 18%").
     if (item.image_focus) img.style.objectPosition = item.image_focus;
