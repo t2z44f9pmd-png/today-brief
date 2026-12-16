@@ -1,7 +1,7 @@
 {
   "site": {
-    "brand": "오늘의 팩트체크",
-    "brand_en": "TODAY'S FACT CHECK",
+    "brand": "오늘의 검증체크",
+    "brand_en": "TODAY'S CHECK",
     "tagline": "매일 아침, 원문 확인한 뉴스와 할인",
     "base_url": "https://t2z44f9pmd-png.github.io/today-brief/",
     "description": "출처를 확인한 오늘의 뉴스 3건과, 기간·조건까지 직접 확인한 공식 할인만 모아 아침에 읽는 모바일 브리핑.",
@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-16 11:14 KST",
+  "updated_at": "2026-12-16 11:53 KST",
   "days": [
     {
       "date": "2026-12-16",
       "date_label": "2026년 12월 16일 수요일",
       "reference_time": "2026-12-16 10:25 KST",
-      "checked_at": "2026-12-16 11:14 KST",
+      "checked_at": "2026-12-16 11:53 KST",
       "intro": "오늘 원문으로 확인한 소식과, 기간·조건까지 확인한 할인입니다.",
       "news": [
         {

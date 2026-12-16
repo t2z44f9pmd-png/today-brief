@@ -326,7 +326,7 @@ def write_feed(posts: dict) -> None:
     """RSS 2.0 — 한 페이지 사이트라도 구독·수집이 가능하도록 날짜별 1건."""
     site = posts.get("site") or {}
     base = site.get("base_url", "https://t2z44f9pmd-png.github.io/today-brief/")
-    brand = site.get("brand", "오늘의 팩트체크")
+    brand = site.get("brand", "오늘의 검증체크")
     desc = site.get("description", "")
     items = []
     for d in posts.get("days", []):
@@ -428,7 +428,7 @@ def main() -> int:
     days.sort(key=lambda d: d.get("date", ""), reverse=True)
     posts["days"] = days[:KEEP_DAYS]
     posts["updated_at"] = now.strftime("%Y-%m-%d %H:%M KST")
-    posts.setdefault("site", {}).setdefault("brand", "오늘의 팩트체크")
+    posts.setdefault("site", {}).setdefault("brand", "오늘의 검증체크")
     write_json(posts_path, posts)
     write_feed(posts)
 

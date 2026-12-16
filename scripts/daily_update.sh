@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 오늘의 팩트체크 — 매일 아침 자동 게시용.
+# 오늘의 검증체크 — 매일 아침 자동 게시용.
 #   1) 그날 카드뉴스 데이터(projects/insta-cardnews/data/<날짜>-v2.json)로 사이트 데이터를 다시 만들고
 #      (뉴스 사진은 카드뉴스 배경 이미지, 할인 사진은 assets/images/library/ 또는 deals JSON의 image 필드)
 #   2) 바뀐 게 있으면 커밋해서 GitHub Pages로 푸시합니다.
