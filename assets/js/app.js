@@ -11,6 +11,9 @@
     '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.2 11.7 13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var ICON_OUT =
     '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5h6.5V10M12.5 3.5 5.5 10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 9.5v3H3.5v-7H7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  // 한눈에 보기에서 같은 페이지 아래 카드로 내려간다는 표시(새 창 이동이 아님).
+  var ICON_DOWN =
+    '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v9.4M4 8.6 8 12.6l4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -203,8 +206,13 @@
   }
 
   /* ── 할인 카드 ─────────────────────────────────────── */
-  function dealCard(deal) {
+  function dealCardId(deal, i) {
+    return "deal-" + (deal.id || "idx" + i);
+  }
+
+  function dealCard(deal, i) {
     var card = el("article", "card");
+    card.id = dealCardId(deal, i);
 
     var media = cardMedia(deal, "deal-media");
     if (media) card.appendChild(media);
@@ -295,14 +303,23 @@
     return head || deal.store || "할인";
   }
 
-  function dealGlanceItem(deal) {
-    var aff = deal.affiliate || {};
-    var href = aff.url || deal.link || "";
+  function dealGlanceItem(deal, i) {
+    // 뉴스 '한눈에 보기'와 같이, 이 페이지 아래의 해당 할인 카드로 스크롤 이동합니다.
+    // (공식 할인 페이지는 카드 안의 '할인 혜택 바로가기' 버튼이 엽니다.)
+    var targetId = dealCardId(deal, i);
     var li = document.createElement("li");
     var a = document.createElement("a");
-    a.href = href;
-    a.target = "_blank";
-    a.rel = aff.url ? "sponsored noopener noreferrer" : "noopener noreferrer";
+    a.href = "#" + targetId;
+    a.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var target = document.getElementById(targetId);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        target.setAttribute("tabindex", "-1");
+        target.focus({ preventScroll: true });
+      }
+      setTab("deals");
+    });
 
     var body = el("span", "g-deal-body");
     var line = el("span", "g-deal-line");
@@ -316,12 +333,12 @@
     if (metaBits.length) body.appendChild(el("span", "g-deal-meta", metaBits.join(" · ")));
     a.appendChild(body);
 
-    a.appendChild(svg(el("span", "g-deal-out"), ICON_OUT));
+    a.appendChild(svg(el("span", "g-deal-out"), ICON_DOWN));
 
     a.setAttribute(
       "aria-label",
       [dealBrandName(deal), deal.benefit, metaBits.join(" ")].filter(Boolean).join(" ") +
-        " — 공식 할인 페이지 새 창에서 열기"
+        " — 이 페이지의 할인 카드로 이동"
     );
 
     li.appendChild(a);
@@ -399,14 +416,14 @@
       dmeta.policy ||
       "공식 이벤트 페이지에서 기간·조건을 직접 확인한 건만 올립니다. 확인되지 않은 할인은 싣지 않습니다.";
 
-    // 할인 한눈에 보기 — 항목을 누르면 그 할인의 공식 페이지로 바로 이동
+    // 할인 한눈에 보기 — 항목을 누르면 이 페이지의 그 할인 카드로 이동
     var dealGlance = $("deal-glance");
     dealGlance.textContent = "";
     if (deals.length) {
       dealGlance.appendChild(el("h2", null, "검증 할인 한눈에 보기"));
       var dol = el("ol");
-      deals.forEach(function (d) {
-        dol.appendChild(dealGlanceItem(d));
+      deals.forEach(function (d, i) {
+        dol.appendChild(dealGlanceItem(d, i));
       });
       dealGlance.appendChild(dol);
       dealGlance.hidden = false;
@@ -415,8 +432,8 @@
     }
 
     if (deals.length) {
-      deals.forEach(function (d) {
-        dealList.appendChild(dealCard(d));
+      deals.forEach(function (d, i) {
+        dealList.appendChild(dealCard(d, i));
       });
     } else {
       var empty = el("div", "empty");

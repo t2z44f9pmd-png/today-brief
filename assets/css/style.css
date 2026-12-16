@@ -262,7 +262,8 @@ main {
   transition: color 0.15s ease;
 }
 .g-deal-out svg { display: block; width: 13px; height: 13px; }
-.glance-deals a:hover .g-deal-out { color: var(--link); }
+/* 새 창 이동이 아니라 같은 페이지 아래 카드로 내려가므로 화살표는 아래쪽·본문 톤으로 */
+.glance-deals a:hover .g-deal-out { color: var(--ink); }
 
 .stream { display: flex; flex-direction: column; gap: 24px; }
 
