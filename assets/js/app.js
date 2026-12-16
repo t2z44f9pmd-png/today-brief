@@ -110,6 +110,8 @@
     img.alt = item.image_alt || "";
     img.loading = "lazy";
     img.decoding = "async";
+    // 사진마다 잘리는 위치를 다르게 둘 수 있습니다(예: "center 18%").
+    if (item.image_focus) img.style.objectPosition = item.image_focus;
     // 사진이 실제로 없으면 깨진 아이콘 대신 사진 영역을 지웁니다(카드 본문은 그대로).
     img.addEventListener("error", function () {
       if (media.parentNode) media.parentNode.removeChild(media);
