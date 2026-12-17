@@ -8,6 +8,14 @@
     "set2": {
       "image_source": "set2-cover.png",
       "image_alt": "아침 햇살 드는 창가 책상 위의 스마트폰과 커피"
+    },
+    "set3": {
+      "image_source": "set3-cover.png",
+      "image_alt": "햇살 드는 서점 창가에서 손에 쥔 공연 티켓과 책"
+    },
+    "set4": {
+      "image_source": "set4-cover.png",
+      "image_alt": "겨울 아침 햇살 드는 도심 횡단보도를 걸어가는 사람들"
     }
   },
   "intro": "오늘 원문으로 확인한 소식과, 기간·조건까지 확인한 할인입니다."
