@@ -16,6 +16,10 @@
     "set4": {
       "image_source": "set4-cover.png",
       "image_alt": "겨울 아침 햇살 드는 도심 횡단보도를 걸어가는 사람들"
+    },
+    "set5": {
+      "image_source": "set5-cover.png",
+      "image_alt": "아침 햇살에 서리가 내려앉은 자동차 앞유리와 눈 덮인 겨울 거리"
     }
   },
   "intro": "오늘 원문으로 확인한 소식과, 기간·조건까지 확인한 할인입니다."
