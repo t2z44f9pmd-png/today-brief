@@ -587,6 +587,34 @@ main {
 .cta.is-affiliate:hover { background: #c23c25; }
 .cta svg { width: 15px; height: 15px; }
 
+.affiliate-disclosure {
+  margin: 10px 0 0;
+  padding: 10px 12px 11px;
+  border: 1px solid #e6d3ae;
+  border-radius: 12px;
+  background: #fbf4e4;
+}
+.affiliate-disclosure .aff-badge {
+  display: inline-block;
+  margin: 0 0 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #7a4d00;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.affiliate-disclosure .aff-text {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  font-weight: 600;
+  color: var(--ink-2);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 .cta-note {
   margin: 8px 0 0;
   text-align: center;

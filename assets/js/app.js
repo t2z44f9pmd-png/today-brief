@@ -271,6 +271,15 @@
     svg(cta, ICON_OUT);
     body.appendChild(cta);
 
+    // 제휴 링크 필수 문구(예: 쿠팡파트너스)는 잘리지 않는 전용 영역에 그대로 표시합니다.
+    if (isAffiliate && aff.disclosure) {
+      var disclosure = el("div", "affiliate-disclosure");
+      disclosure.setAttribute("role", "note");
+      disclosure.appendChild(el("span", "aff-badge", "제휴 안내"));
+      disclosure.appendChild(el("p", "aff-text", String(aff.disclosure)));
+      body.appendChild(disclosure);
+    }
+
     var note = el("p", "cta-note");
     if (isAffiliate) {
       note.appendChild(document.createTextNode("제휴 링크로 이동합니다 · "));
