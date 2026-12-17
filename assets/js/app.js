@@ -5,7 +5,7 @@
   "use strict";
 
   var DATA_URL = "data/posts.json";
-  var state = { data: null, date: null, tab: "news" };
+  var state = { data: null, date: null, tab: "deals" };
 
   var ICON_CHECK =
     '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.2 11.7 13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -357,6 +357,8 @@
     if (!day) {
       list.textContent = "";
       list.appendChild(el("p", "error", "브리핑 데이터를 찾지 못했습니다."));
+      dealList.textContent = "";
+      dealList.appendChild(el("p", "error", "브리핑 데이터를 찾지 못했습니다."));
       return;
     }
 
@@ -484,14 +486,16 @@
   }
 
   /* ── 탭 ─────────────────────────────────────────────── */
-  function setTab(tab) {
-    state.tab = tab === "deals" ? "deals" : "news";
+  function setTab(tab, opts) {
+    state.tab = tab === "news" ? "news" : "deals";
     var isNews = state.tab === "news";
     $("tab-news").setAttribute("aria-selected", isNews ? "true" : "false");
     $("tab-deals").setAttribute("aria-selected", isNews ? "false" : "true");
     $("panel-news").hidden = !isNews;
     $("panel-deals").hidden = isNews;
-    if (history.replaceState) {
+    // 첫 진입(해시 없음 → 검증 할인)에는 주소를 건드리지 않고,
+    // 탭을 눌러 옮길 때만 #news / #deals 로 남깁니다.
+    if (history.replaceState && !(opts && opts.keepUrl)) {
       history.replaceState(null, "", isNews ? "#news" : "#deals");
     }
   }
@@ -518,20 +522,33 @@
   }
 
   function fail(message) {
-    var list = $("news-list");
-    list.textContent = "";
     var p = el("p", "error", message + " ");
     var a = document.createElement("a");
     a.href = "./";
     a.textContent = "다시 불러오기";
     p.appendChild(a);
-    list.appendChild(p);
+    // 검증 할인이 기본 화면이라, 어느 탭이 열려 있어도 오류가 보이도록 양쪽에 넣습니다.
+    ["news-list", "deal-list"].forEach(function (id) {
+      var box = $(id);
+      if (!box) return;
+      box.textContent = "";
+      box.appendChild(p.cloneNode(true));
+    });
     $("datechip").textContent = "";
   }
 
   function boot() {
     bindTabs();
-    if (location.hash === "#deals") setTab("deals");
+    // 해시 없이 들어오면 '검증 할인'이 먼저 열립니다. (#news → 뉴스, #deals → 할인)
+    if (location.hash === "#news") {
+      setTab("news", { keepUrl: true });
+    } else {
+      setTab("deals", { keepUrl: true });
+    }
+    // 주소의 해시가 바뀌는 경우(주소창 직접 입력·링크)에도 같은 탭으로 맞춥니다.
+    window.addEventListener("hashchange", function () {
+      setTab(location.hash === "#news" ? "news" : "deals", { keepUrl: true });
+    });
 
     fetch(DATA_URL, { cache: "no-cache" })
       .then(function (res) {

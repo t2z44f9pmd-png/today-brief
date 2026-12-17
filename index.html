@@ -50,13 +50,27 @@
     <span class="datechip" id="datechip">불러오는 중</span>
   </div>
   <div class="tabs" role="tablist" aria-label="오늘의 브리핑 구역">
-    <button class="tab" id="tab-news" role="tab" aria-controls="panel-news" aria-selected="true" data-tab="news">오늘의 뉴스</button>
-    <button class="tab" id="tab-deals" role="tab" aria-controls="panel-deals" aria-selected="false" data-tab="deals">검증 할인</button>
+    <button class="tab" id="tab-deals" role="tab" aria-controls="panel-deals" aria-selected="true" data-tab="deals">검증 할인</button>
+    <button class="tab" id="tab-news" role="tab" aria-controls="panel-news" aria-selected="false" data-tab="news">오늘의 뉴스</button>
   </div>
 </header>
 
 <main id="main">
-  <section id="panel-news" class="panel" role="tabpanel" aria-labelledby="tab-news">
+  <section id="panel-deals" class="panel" role="tabpanel" aria-labelledby="tab-deals">
+    <div class="day-head">
+      <p class="eyebrow">VERIFIED DEALS</p>
+      <h1>오늘 검증한 할인</h1>
+      <p class="day-intro" id="deal-policy"></p>
+      <p class="day-meta" id="deal-meta"></p>
+    </div>
+    <nav class="glance glance-deals" id="deal-glance" aria-label="검증 할인 한눈에 보기" hidden></nav>
+    <div id="deal-list" class="stream" aria-live="polite">
+      <p class="loading">할인을 불러오는 중입니다…</p>
+    </div>
+    <div id="ad-feed-2"></div>
+  </section>
+
+  <section id="panel-news" class="panel" role="tabpanel" aria-labelledby="tab-news" hidden>
     <div class="day-head">
       <p class="eyebrow">TODAY BRIEF</p>
       <h1 id="day-title">오늘의 브리핑</h1>
@@ -68,18 +82,6 @@
       <p class="loading">브리핑을 불러오는 중입니다…</p>
     </div>
     <div id="ad-feed-1"></div>
-  </section>
-
-  <section id="panel-deals" class="panel" role="tabpanel" aria-labelledby="tab-deals" hidden>
-    <div class="day-head">
-      <p class="eyebrow">VERIFIED DEALS</p>
-      <h1>오늘 검증한 할인</h1>
-      <p class="day-intro" id="deal-policy"></p>
-      <p class="day-meta" id="deal-meta"></p>
-    </div>
-    <nav class="glance glance-deals" id="deal-glance" aria-label="검증 할인 한눈에 보기" hidden></nav>
-    <div id="deal-list" class="stream"></div>
-    <div id="ad-feed-2"></div>
   </section>
 
   <section class="archive" id="archive" hidden aria-labelledby="archive-title">
