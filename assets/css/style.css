@@ -114,6 +114,8 @@ a { color: var(--link); }
 }
 .visitchip strong { color: var(--ink); font-weight: 800; }
 .visitchip[hidden] { display: none; }
+/* 오늘 · 누적 — 좁은 화면에서도 한 줄로, 구분점은 살짝 좁게 */
+.visit-sep { margin: 0 4px; color: #b9b4a8; }
 
 .tabs {
   max-width: var(--max);
@@ -154,9 +156,33 @@ main {
   padding: 0 var(--pad);
 }
 
+/* 모바일에서 마지막 줄에 한 단어만 남거나 어절이 어색하게 끊기지 않도록
+   제목·짧은 안내문은 줄 길이를 고르게 나누고(balance), 문단은 마지막 줄만 다듬습니다(pretty).
+   (지원하지 않는 브라우저는 지금처럼 keep-all 로 자연스럽게 줄바꿈됩니다) */
+.headline,
+.deal-title,
+.subhead,
+.g-deal-line,
+.affiliate-disclosure .aff-text {
+  text-wrap: balance;
+}
+/* 문단은 마지막 줄만 다듬습니다(어중간한 곳에서 "·"가 줄 맨 앞으로 오지 않도록) */
+.day-intro,
+.point-title,
+.lead,
+.why,
+.price-note,
+.tips li,
+.cond li,
+.source .time,
+.source .extra,
+.empty {
+  text-wrap: pretty;
+}
+
 .panel { padding-bottom: 8px; }
 
-.day-head { padding: 22px 0 4px; }
+.day-head { padding: 18px 0 2px; }
 
 .eyebrow {
   margin: 0 0 6px;
@@ -192,8 +218,8 @@ main {
 
 /* 한눈에 보기 */
 .glance {
-  margin: 18px 0 22px;
-  padding: 16px 18px 14px;
+  margin: 14px 0 18px;
+  padding: 14px 16px 12px;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -313,7 +339,7 @@ main {
 .card-media.deal-media { aspect-ratio: 16 / 8; }
 .card-media.deal-media img { object-position: center 42%; }
 
-.card-body { padding: 16px 18px 20px; }
+.card-body { padding: 15px 17px 18px; }
 
 .chiprow {
   display: flex;
@@ -476,14 +502,17 @@ main {
 /* ── 할인 카드 ───────────────────────────────────────── */
 .deal-rate {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 6px;
-  font-size: 30px;
+  gap: 4px 6px;
+  font-size: clamp(26px, 7.6vw, 30px);
   font-weight: 900;
   letter-spacing: -0.04em;
   line-height: 1;
   color: var(--accent);
 }
+/* "최대 80%"는 한 덩어리로 — 좁은 화면에서 "최대"와 "80%"로 갈라지지 않게 */
+.deal-rate .rate-num { white-space: nowrap; }
 .deal-rate small {
   font-size: 12.5px;
   font-weight: 700;
@@ -494,7 +523,11 @@ main {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
+}
+.deal-head-left {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 .deal-store {
   margin: 8px 0 0;
@@ -519,17 +552,18 @@ main {
   white-space: nowrap;
 }
 .deal-title {
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   font-size: 18px;
-  line-height: 1.42;
+  line-height: 1.4;
   letter-spacing: -0.025em;
   font-weight: 800;
 }
 .price {
   display: flex;
   align-items: baseline;
-  gap: 8px;
-  margin: 12px 0 0;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin: 10px 0 0;
 }
 .price .now {
   font-size: 21px;
@@ -554,24 +588,24 @@ main {
   letter-spacing: -0.01em;
 }
 .why {
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   font-size: 14px;
-  line-height: 1.68;
+  line-height: 1.62;
   color: var(--ink-2);
 }
 .cond {
   list-style: none;
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 .cond li {
   position: relative;
   padding-left: 13px;
   font-size: 12.5px;
-  line-height: 1.6;
+  line-height: 1.55;
   color: var(--muted);
 }
 .cond li::before {
@@ -586,8 +620,8 @@ main {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  height: 52px;
-  margin: 16px 0 0;
+  height: 50px;
+  margin: 14px 0 0;
   border-radius: 14px;
   background: var(--ink);
   color: #fff;
@@ -742,6 +776,19 @@ footer p { margin: 0 0 8px; }
   .point-text { font-size: 14.2px; }
   .deal-title { font-size: 20px; }
   .glance a { font-size: 15px; }
+}
+
+/* ── 아주 좁은 화면(360px) — 여백과 제목 크기를 한 단계 줄여 한 화면에 더 많이 ── */
+@media (max-width: 370px) {
+  :root { --pad: 16px; }
+  .day-head h1 { font-size: 23px; }
+  .headline { font-size: 20px; }
+  .deal-title { font-size: 17px; }
+  .card-body { padding: 14px 15px 16px; }
+  .glance { padding: 13px 14px 11px; }
+  .glance a { font-size: 14px; }
+  .point { grid-template-columns: 46px 1fr; gap: 8px; }
+  .tips { padding: 13px 13px 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

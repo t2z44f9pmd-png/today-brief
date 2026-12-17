@@ -92,6 +92,16 @@ def one_line(text: str) -> str:
     return re.sub(r"\s*\\n\s*", " ", (text or "").replace("\n", " ")).strip()
 
 
+def soft_line(text: str) -> str:
+    """카드뉴스의 줄바꿈(\n)을 살려 두 줄로 나눠 쓸 수 있게 합니다.
+
+    카드뉴스 제목은 두 줄로 디자인된 경우가 많아, 사이트에서도 같은 곳에서
+    줄을 바꾸면 모바일에서 마지막 한 단어만 남는 어색한 줄바꿈을 피할 수 있습니다.
+    """
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in (text or "").split("\n")]
+    return "\n".join([ln for ln in lines if ln])
+
+
 def date_label(iso: str) -> str:
     d = dt.date.fromisoformat(iso)
     wd = "월화수목금토일"[d.weekday()]
@@ -236,8 +246,12 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
             points.append(
                 {
                     "label": one_line(c.get("kicker", "")).replace("POINT ", "포인트 "),
-                    "title": one_line(c.get("headline", "")),
-                    "text": " ".join(one_line(b) for b in c.get("body") or []),
+                    "title": soft_line(c.get("headline", "")),
+                    # 카드뉴스의 body는 줄별 문장이라, 웹에서는 "·"로 이어 한 문단으로 읽히게 합니다.
+                    # (그냥 공백으로 붙이면 문장 경계가 사라져 모바일에서 읽기 어려움)
+                    # 구분점 앞은 줄바꿈 없는 공백(NBSP)으로 붙여, 좁은 화면에서 "·"가
+                    # 줄 맨 앞으로 떨어지지 않게 합니다.
+                    "text": "\u00a0· ".join(one_line(b) for b in c.get("body") or []),
                 }
             )
         summary = next((c for c in cards if c.get("kind") == "summary"), {})
@@ -340,7 +354,9 @@ def write_feed(posts: dict) -> None:
         deals = d.get("deals") or []
         if deals:
             body += ["", "오늘의 검증 할인"] + [
-                f"· {x.get('store','')} {x.get('title','')} ({x.get('period','')})" for x in deals
+                f"· {x.get('store','')} {x.get('title','')} "
+                f"{x.get('benefit','')} ({x.get('period','')})".replace("  ", " ")
+                for x in deals
             ]
         pub = f"{d.get('date','')}T06:30:00+09:00"
         items.append(

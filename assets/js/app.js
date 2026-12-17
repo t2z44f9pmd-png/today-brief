@@ -33,6 +33,19 @@
     return document.getElementById(id);
   }
 
+  /* 데이터에 들어 있는 줄바꿈(\n)을 <br>로 그립니다.
+     카드뉴스에서 두 줄로 디자인된 제목을 모바일에서도 같은 자리에서 나눕니다. */
+  function multiline(tag, className, text) {
+    var node = el(tag, className);
+    String(text || "")
+      .split("\n")
+      .forEach(function (line, idx) {
+        if (idx) node.appendChild(document.createElement("br"));
+        node.appendChild(document.createTextNode(line));
+      });
+    return node;
+  }
+
   function fmtDate(iso) {
     if (!iso) return "";
     var parts = iso.split("-");
@@ -155,7 +168,8 @@
 
     body.appendChild(el("h2", "headline", item.headline || ""));
     if (item.sub) body.appendChild(el("p", "subhead", item.sub));
-    if (item.lead) body.appendChild(el("p", "lead", item.lead));
+    // 리드가 부제와 같은 문장이면 한 번만 보여 줍니다(모바일에서 같은 줄이 두 번 반복되지 않게).
+    if (item.lead && item.lead !== item.sub) body.appendChild(el("p", "lead", item.lead));
 
     if (item.points && item.points.length) {
       var ul = el("ul", "points");
@@ -163,7 +177,7 @@
         var li = el("li", "point");
         li.appendChild(el("span", "point-label", p.label || ""));
         var right = el("div");
-        right.appendChild(el("p", "point-title", p.title || ""));
+        right.appendChild(multiline("p", "point-title", p.title || ""));
         if (p.text) right.appendChild(el("p", "point-text", p.text));
         li.appendChild(right);
         ul.appendChild(li);
@@ -210,6 +224,22 @@
     return "deal-" + (deal.id || "idx" + i);
   }
 
+  /* brand_line("롯데백화점 · 겨울 아우터 기획전")에서 상호와 겹치는 앞부분을 덜어냅니다.
+     카드에서는 상호와 한 줄로 합쳐 쓰고, 한눈에 보기의 브랜드 이름은 brand_line 앞부분 그대로 씁니다. */
+  function brandTail(deal) {
+    var parts = String(deal.brand_line || "")
+      .split("·")
+      .map(function (s) {
+        return s.trim();
+      })
+      .filter(Boolean);
+    var store = String(deal.store || "").replace(/\s+/g, "");
+    if (parts.length && store && store.indexOf(parts[0].replace(/\s+/g, "")) !== -1) {
+      parts = parts.slice(1);
+    }
+    return parts.join(" · ");
+  }
+
   function dealCard(deal, i) {
     var card = el("article", "card");
     card.id = dealCardId(deal, i);
@@ -220,12 +250,18 @@
     var body = el("div", "card-body");
 
     var head = el("div", "deal-head");
-    var left = el("div");
-    var rate = el("div", "deal-rate", deal.benefit || "할인");
-    rate.appendChild(el("small", null, deal.benefit_kind || ""));
+    var left = el("div", "deal-head-left");
+    var rate = el("div", "deal-rate");
+    // "최대 80%"처럼 할인율이 단어 중간에서 끊기지 않도록 한 덩어리로 둡니다.
+    rate.appendChild(el("span", "rate-num", deal.benefit || "할인"));
+    if (deal.benefit_kind) rate.appendChild(el("small", null, deal.benefit_kind));
     left.appendChild(rate);
-    left.appendChild(el("p", "deal-store", deal.store || ""));
-    if (deal.brand_line) left.appendChild(el("p", "deal-brand", deal.brand_line));
+    // 상호와 브랜드 줄은 모바일에서 한 줄로 합칩니다(카드를 짧게).
+    var storeLine = el("p", "deal-store");
+    storeLine.appendChild(document.createTextNode(deal.store || ""));
+    var tail = brandTail(deal);
+    if (tail) storeLine.appendChild(el("span", "deal-brand", " · " + tail));
+    left.appendChild(storeLine);
     head.appendChild(left);
     if (deal.period_short) {
       head.appendChild(el("span", "period", deal.period_short));
@@ -288,18 +324,24 @@
         note.appendChild(el("span", "ok", aff.provider ? String(aff.provider) : "제휴"));
         note.appendChild(document.createTextNode(" 수수료가 발생할 수 있습니다"));
       } else {
-        note.appendChild(document.createTextNode((deal.link_note || "공식 페이지로 이동") + " · "));
-        note.appendChild(el("span", "ok", "공식 페이지"));
+        // 안내 문구는 링크 설명 한 줄만(모바일에서 "공식 페이지"가 두 번 겹치지 않게).
+        note.appendChild(document.createTextNode(deal.link_note || "공식 페이지로 이동"));
       }
       body.appendChild(note);
     }
 
-    if (deal.period) {
+    // 기간이 없는 상품(상시 판매)도 언제 확인한 가격인지 한 줄로 남깁니다.
+    if (deal.period || (deal.verified && deal.verified.at)) {
       var src = el("p", "source");
-      src.appendChild(el("span", "media", "행사 기간"));
-      src.appendChild(el("span", "time", deal.period));
-      if (deal.verified && deal.verified.at) {
-        src.appendChild(el("span", "extra", "확인 " + deal.verified.at));
+      if (deal.period) {
+        src.appendChild(el("span", "media", "행사 기간"));
+        src.appendChild(el("span", "time", deal.period));
+        if (deal.verified && deal.verified.at) {
+          src.appendChild(el("span", "extra", "확인 " + deal.verified.at));
+        }
+      } else {
+        src.appendChild(el("span", "media", "가격 확인"));
+        src.appendChild(el("span", "time", deal.verified.at));
       }
       body.appendChild(src);
     }
@@ -537,11 +579,12 @@
     $("foot-affiliate").textContent = site.affiliate_note || "";
   }
 
-  /* ── 오늘 방문자 수 ─────────────────────────────────
-     무료·무가입 카운터 Abacus(abacus.jasoncameron.dev)를 날짜별 키로 씁니다.
-     · 날짜는 한국 시간(KST) 기준이라 자정마다 새 키(오늘 방문자)로 초기화됩니다.
-     · 같은 탭 세션에서 새로고침해도 sessionStorage 때문에 중복으로 오르지 않습니다.
-     · 실패하면 숫자를 지어내지 않고 표시를 숨깁니다. */
+  /* ── 오늘·전체(누적) 방문자 수 ────────────────────────
+     무료·무가입 카운터 Abacus(abacus.jasoncameron.dev)를 두 키로 씁니다.
+     · 'today-brief-YYYY-MM-DD' — 한국 시간(KST) 자정마다 새 키로 초기화되는 오늘 방문자.
+     · 'today-brief-total' — 2026-12-18 집계 시작 시점의 오늘 수치에서 이어 쌓는 누적 방문자.
+     · 같은 탭 세션에서 새로고침해도 sessionStorage 때문에 각 키가 중복으로 오르지 않습니다.
+     · 실패하면 숫자를 지어내지 않고 그 항목만 숨깁니다(하나만 성공하면 그것만 표시). */
   var VISIT_NAMESPACE = "today-brief-t2z44f9pmd";
 
   function kstDateKey() {
@@ -557,65 +600,102 @@
     }
   }
 
-  function showVisitor(count) {
+  function visitJobs() {
+    var dayKey = kstDateKey();
+    return [
+      { label: "오늘", counter: "today-brief-" + dayKey, store: "tb-visit-" + dayKey },
+      { label: "누적", counter: "today-brief-total", store: "tb-visit-total" },
+    ];
+  }
+
+  // 한 키를 세션당 한 번만 올리고, 화면에 쓸 숫자를 돌려줍니다(실패하면 null).
+  function countVisit(job) {
+    return new Promise(function (resolve) {
+      try {
+        var saved = window.sessionStorage.getItem(job.store);
+        if (saved && /^\d+$/.test(saved)) {
+          resolve(Number(saved));
+          return;
+        }
+      } catch (e) {
+        /* sessionStorage를 못 쓰면 이번 방문에서 한 번 집계합니다 */
+      }
+      if (typeof fetch !== "function" || typeof AbortController === "undefined") {
+        resolve(null);
+        return;
+      }
+      var ctrl = new AbortController();
+      var timer = setTimeout(function () {
+        ctrl.abort();
+      }, 7000);
+      fetch(
+        "https://abacus.jasoncameron.dev/hit/" +
+          encodeURIComponent(VISIT_NAMESPACE) +
+          "/" +
+          encodeURIComponent(job.counter),
+        { cache: "no-store", signal: ctrl.signal }
+      )
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          clearTimeout(timer);
+          var value = data ? Number(data.value) : NaN;
+          if (!isFinite(value) || value < 1) throw new Error("invalid count");
+          value = Math.floor(value);
+          try {
+            window.sessionStorage.setItem(job.store, String(value));
+          } catch (e) {
+            /* 저장 실패해도 표시는 그대로 */
+          }
+          resolve(value);
+        })
+        .catch(function () {
+          clearTimeout(timer);
+          resolve(null);
+        });
+    });
+  }
+
+  function showVisitors(counts) {
     var node = $("visit-count");
-    var num = $("visit-num");
-    if (!node || !num) return;
-    if (typeof count !== "number" || !isFinite(count) || count < 1) {
+    if (!node) return;
+    node.textContent = "";
+    var shown = [];
+    counts.forEach(function (pair) {
+      if (typeof pair.count !== "number" || !isFinite(pair.count) || pair.count < 1) return;
+      shown.push(pair);
+    });
+    if (!shown.length) {
       node.hidden = true;
       return;
     }
-    num.textContent = String(count);
+    shown.forEach(function (pair, idx) {
+      if (idx) node.appendChild(el("span", "visit-sep", "·"));
+      var item = el("span", "visit-item");
+      item.appendChild(document.createTextNode(pair.label + " "));
+      item.appendChild(el("strong", null, Number(pair.count).toLocaleString("ko-KR")));
+      item.appendChild(document.createTextNode("명"));
+      node.appendChild(item);
+    });
+    node.setAttribute(
+      "aria-label",
+      "방문자 수 " + shown.map(function (p) { return p.label + " " + p.count + "명"; }).join(", ")
+    );
     node.hidden = false;
   }
 
   function loadVisitorCount() {
     var node = $("visit-count");
     if (!node) return;
-    var dayKey = kstDateKey();
-    var counterName = "today-brief-" + dayKey;
-    var storeKey = "tb-visit-" + dayKey;
-    try {
-      var saved = window.sessionStorage.getItem(storeKey);
-      if (saved && /^\d+$/.test(saved)) {
-        showVisitor(Number(saved));
-        return;
-      }
-    } catch (e) {
-      /* sessionStorage를 못 쓰면 이번 방문에서 한 번 집계합니다 */
-    }
-    if (typeof fetch !== "function" || typeof AbortController === "undefined") return;
-    var ctrl = new AbortController();
-    var timer = setTimeout(function () {
-      ctrl.abort();
-    }, 7000);
-    fetch(
-      "https://abacus.jasoncameron.dev/hit/" +
-        encodeURIComponent(VISIT_NAMESPACE) +
-        "/" +
-        encodeURIComponent(counterName),
-      { cache: "no-store", signal: ctrl.signal }
-    )
-      .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json();
-      })
-      .then(function (data) {
-        clearTimeout(timer);
-        var value = data ? Number(data.value) : NaN;
-        if (!isFinite(value) || value < 1) throw new Error("invalid count");
-        value = Math.floor(value);
-        try {
-          window.sessionStorage.setItem(storeKey, String(value));
-        } catch (e) {
-          /* 저장 실패해도 표시는 그대로 */
-        }
-        showVisitor(value);
-      })
-      .catch(function () {
-        clearTimeout(timer);
-        node.hidden = true;
-      });
+    var jobs = visitJobs();
+    Promise.all(jobs.map(countVisit)).then(function (values) {
+      showVisitors([
+        { label: jobs[0].label, count: values[0] },
+        { label: jobs[1].label, count: values[1] },
+      ]);
+    });
   }
 
   function fail(message) {
