@@ -98,6 +98,22 @@ a { color: var(--link); }
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+.topbar-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  min-width: 0;
+}
+.visitchip {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.visitchip strong { color: var(--ink); font-weight: 800; }
+.visitchip[hidden] { display: none; }
 
 .tabs {
   max-width: var(--max);

@@ -280,16 +280,19 @@
       body.appendChild(disclosure);
     }
 
-    var note = el("p", "cta-note");
-    if (isAffiliate) {
-      note.appendChild(document.createTextNode("제휴 링크로 이동합니다 · "));
-      note.appendChild(el("span", "ok", aff.provider ? String(aff.provider) : "제휴"));
-      note.appendChild(document.createTextNode(" 수수료가 발생할 수 있습니다"));
-    } else {
-      note.appendChild(document.createTextNode((deal.link_note || "공식 페이지로 이동") + " · "));
-      note.appendChild(el("span", "ok", "공식 페이지"));
+    // 제휴 안내 문구(disclosure)가 이미 있으면 버튼 아래 보조 줄은 붙이지 않습니다(중복 안내 제거).
+    if (!(isAffiliate && aff.disclosure)) {
+      var note = el("p", "cta-note");
+      if (isAffiliate) {
+        note.appendChild(document.createTextNode("제휴 링크로 이동합니다 · "));
+        note.appendChild(el("span", "ok", aff.provider ? String(aff.provider) : "제휴"));
+        note.appendChild(document.createTextNode(" 수수료가 발생할 수 있습니다"));
+      } else {
+        note.appendChild(document.createTextNode((deal.link_note || "공식 페이지로 이동") + " · "));
+        note.appendChild(el("span", "ok", "공식 페이지"));
+      }
+      body.appendChild(note);
     }
-    body.appendChild(note);
 
     if (deal.period) {
       var src = el("p", "source");
@@ -333,12 +336,16 @@
     var body = el("span", "g-deal-body");
     var line = el("span", "g-deal-line");
     line.appendChild(el("strong", null, dealBrandName(deal)));
-    if (deal.benefit) line.appendChild(el("span", "g-deal-benefit", deal.benefit));
-    body.appendChild(line);
-
     var metaBits = [];
-    if (deal.price_now && deal.price_now !== deal.benefit) metaBits.push(deal.price_now);
-    if (deal.period_short) metaBits.push(deal.period_short);
+    if (deal.glance) {
+      // 예: "14,900원 → 9,990원 (33%)" — 원래 금액·할인가·할인율만 간결하게.
+      line.appendChild(el("span", "g-deal-benefit", deal.glance));
+    } else {
+      if (deal.benefit) line.appendChild(el("span", "g-deal-benefit", deal.benefit));
+      if (deal.price_now && deal.price_now !== deal.benefit) metaBits.push(deal.price_now);
+      if (deal.period_short) metaBits.push(deal.period_short);
+    }
+    body.appendChild(line);
     if (metaBits.length) body.appendChild(el("span", "g-deal-meta", metaBits.join(" · ")));
     a.appendChild(body);
 
@@ -346,7 +353,7 @@
 
     a.setAttribute(
       "aria-label",
-      [dealBrandName(deal), deal.benefit, metaBits.join(" ")].filter(Boolean).join(" ") +
+      [dealBrandName(deal), deal.glance || deal.benefit, metaBits.join(" ")].filter(Boolean).join(" ") +
         " — 이 페이지의 할인 카드로 이동"
     );
 
@@ -425,7 +432,7 @@
     $("deal-meta").textContent = meta.join(" · ");
     $("deal-policy").textContent =
       dmeta.policy ||
-      "공식 이벤트 페이지에서 기간·조건을 직접 확인한 건만 올립니다. 확인되지 않은 할인은 싣지 않습니다.";
+      "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.";
 
     // 할인 한눈에 보기 — 항목을 누르면 이 페이지의 그 할인 카드로 이동
     var dealGlance = $("deal-glance");
@@ -530,6 +537,87 @@
     $("foot-affiliate").textContent = site.affiliate_note || "";
   }
 
+  /* ── 오늘 방문자 수 ─────────────────────────────────
+     무료·무가입 카운터 Abacus(abacus.jasoncameron.dev)를 날짜별 키로 씁니다.
+     · 날짜는 한국 시간(KST) 기준이라 자정마다 새 키(오늘 방문자)로 초기화됩니다.
+     · 같은 탭 세션에서 새로고침해도 sessionStorage 때문에 중복으로 오르지 않습니다.
+     · 실패하면 숫자를 지어내지 않고 표시를 숨깁니다. */
+  var VISIT_NAMESPACE = "today-brief-t2z44f9pmd";
+
+  function kstDateKey() {
+    try {
+      return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Seoul",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+    } catch (e) {
+      return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    }
+  }
+
+  function showVisitor(count) {
+    var node = $("visit-count");
+    var num = $("visit-num");
+    if (!node || !num) return;
+    if (typeof count !== "number" || !isFinite(count) || count < 1) {
+      node.hidden = true;
+      return;
+    }
+    num.textContent = String(count);
+    node.hidden = false;
+  }
+
+  function loadVisitorCount() {
+    var node = $("visit-count");
+    if (!node) return;
+    var dayKey = kstDateKey();
+    var counterName = "today-brief-" + dayKey;
+    var storeKey = "tb-visit-" + dayKey;
+    try {
+      var saved = window.sessionStorage.getItem(storeKey);
+      if (saved && /^\d+$/.test(saved)) {
+        showVisitor(Number(saved));
+        return;
+      }
+    } catch (e) {
+      /* sessionStorage를 못 쓰면 이번 방문에서 한 번 집계합니다 */
+    }
+    if (typeof fetch !== "function" || typeof AbortController === "undefined") return;
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () {
+      ctrl.abort();
+    }, 7000);
+    fetch(
+      "https://abacus.jasoncameron.dev/hit/" +
+        encodeURIComponent(VISIT_NAMESPACE) +
+        "/" +
+        encodeURIComponent(counterName),
+      { cache: "no-store", signal: ctrl.signal }
+    )
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        clearTimeout(timer);
+        var value = data ? Number(data.value) : NaN;
+        if (!isFinite(value) || value < 1) throw new Error("invalid count");
+        value = Math.floor(value);
+        try {
+          window.sessionStorage.setItem(storeKey, String(value));
+        } catch (e) {
+          /* 저장 실패해도 표시는 그대로 */
+        }
+        showVisitor(value);
+      })
+      .catch(function () {
+        clearTimeout(timer);
+        node.hidden = true;
+      });
+  }
+
   function fail(message) {
     var p = el("p", "error", message + " ");
     var a = document.createElement("a");
@@ -548,6 +636,7 @@
 
   function boot() {
     bindTabs();
+    loadVisitorCount();
     // 해시 없이 들어오면 '검증 할인'이 먼저 열립니다. (#news → 뉴스, #deals → 할인)
     if (location.hash === "#news") {
       setTab("news", { keepUrl: true });

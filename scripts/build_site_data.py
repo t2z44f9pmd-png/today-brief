@@ -35,6 +35,10 @@ KEEP_DAYS = 40
 HERO_WIDTH = 1000
 OG_SIZE = (1200, 630)
 
+# 검증 할인 페이지 상단 안내 문구(2026-12-18 사장님 지시: 이 한 문장으로 고정).
+# 할인 JSON의 policy 값을 바꿔도 빌드 결과는 항상 이 문장을 씁니다.
+DEAL_POLICY = "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다."
+
 # 카드뉴스 배경 이미지가 들어 있는 폴더 이름(날짜별). 예전/새 이름을 모두 봅니다.
 CARDNEWS_IMAGE_DIRS = (
     "{date}-v2-bright",
@@ -300,6 +304,7 @@ def build_deals(date: str) -> tuple[list[dict], dict]:
     if not data:
         return [], {
             "status": "empty",
+            "policy": DEAL_POLICY,
             "message": "오늘은 기간·조건까지 확인된 공식 할인을 찾지 못했습니다. 확인되지 않은 할인은 올리지 않습니다.",
         }
     img_dir = SITE_ROOT / "images" / date
@@ -316,7 +321,7 @@ def build_deals(date: str) -> tuple[list[dict], dict]:
     meta = {
         "status": "ok" if deals else "empty",
         "checked_at": data.get("checked_at", ""),
-        "policy": data.get("policy", ""),
+        "policy": DEAL_POLICY,
         "message": "" if deals else "오늘 확인된 할인이 없습니다.",
     }
     return deals, meta
