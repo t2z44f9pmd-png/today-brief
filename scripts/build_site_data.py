@@ -353,11 +353,14 @@ def write_feed(posts: dict) -> None:
         body = [d.get("intro", "")] + ["· " + h for h in headlines if h]
         deals = d.get("deals") or []
         if deals:
-            body += ["", "오늘의 검증 할인"] + [
-                f"· {x.get('store','')} {x.get('title','')} "
-                f"{x.get('benefit','')} ({x.get('period','')})".replace("  ", " ")
-                for x in deals
-            ]
+            deal_lines = []
+            for x in deals:
+                bits = [x.get("store", ""), x.get("title", ""), x.get("benefit", "")]
+                line = "· " + " ".join(b for b in bits if b)
+                if x.get("period"):
+                    line += f" ({x['period']})"
+                deal_lines.append(line)
+            body += ["", "오늘의 검증 할인"] + deal_lines
         pub = f"{d.get('date','')}T06:30:00+09:00"
         items.append(
             "    <item>\n"
