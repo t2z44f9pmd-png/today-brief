@@ -32,8 +32,15 @@ images/og.jpg              공유 미리보기 이미지
 scripts/build_site_data.py 카드뉴스 데이터 + 할인 JSON → posts.json + feed.xml + sitemap.xml
 scripts/daily_update.sh    매일 06:30 자동 게시용 원커맨드
 tools/screenshot.py        로컬 미리보기 + 모바일/데스크톱 캡처 + 넘침 점검
+tools/verify_deals_first.py 기본 탭·탭 순서·해시·깨짐·넘침·콘솔 오류 자동 점검
 feed.xml, sitemap.xml, robots.txt, favicon.svg
 ```
+
+## 첫 화면
+
+- 탭 순서는 **검증 할인(왼쪽) | 오늘의 뉴스(오른쪽)** 이고, 해시 없이 접속하면 **검증 할인**이 먼저 열립니다(2026-12-17 사장님 지시).
+- `#news` / `#deals` 해시로 직접 들어오면 그 탭이 열립니다. 주소는 첫 진입 때 건드리지 않고, 탭을 옮길 때만 해시가 붙습니다.
+- `build_site_data.py` · `daily_update.sh`는 index.html을 다시 쓰지 않으므로 매일 자동 업데이트해도 이 순서가 유지됩니다.
 
 ## 카드 사진(썸네일)
 
