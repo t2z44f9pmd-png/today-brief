@@ -476,7 +476,15 @@
     }
 
     $("day-title").textContent = day.date_label || fmtDate(day.date);
-    var count = (day.news || []).length;
+    // 최신 회차 우선 정렬(2026-12-18 18:01 지시): 뉴스 항목에 round(예: '2026-12-19 05:55')가 있으면
+    // 늦은 회차가 맨 위로 오게 합니다. 같은 회차끼리는 원래 순서를 지킵니다.
+    var dayNews = (day.news || []).slice();
+    if (dayNews.some(function (n) { return n.round; })) {
+      dayNews.sort(function (a, b) {
+        return String(b.round || "").localeCompare(String(a.round || ""));
+      });
+    }
+    var count = dayNews.length;
     var metaBits = [];
     if (day.reference_time) metaBits.push("기준 " + day.reference_time);
     metaBits.push("뉴스 " + count + "건");
@@ -491,7 +499,7 @@
       glance.appendChild(el("h2", null, "한눈에 보기"));
       var ol = el("ol");
       ol.id = "news-glance-list";
-      day.news.forEach(function (n) {
+      dayNews.forEach(function (n) {
         var li = document.createElement("li");
         var a = document.createElement("a");
         a.href = "#news-" + n.id;
@@ -518,7 +526,7 @@
 
     // 뉴스
     list.textContent = "";
-    (day.news || []).forEach(function (n) {
+    dayNews.forEach(function (n) {
       list.appendChild(newsCard(n));
     });
 

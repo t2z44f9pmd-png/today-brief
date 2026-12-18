@@ -266,7 +266,13 @@ def is_dm_card(card: dict) -> bool:
 def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
     news: list[dict] = []
     img_dir = SITE_ROOT / "images" / date
-    for idx, s in enumerate(cardnews.get("sets", [])):
+    sets = list(cardnews.get("sets", []))
+    # 최신 회차 우선 정렬(2026-12-18 18:01 지시): 카드뉴스 세트에 "round"(예: '2026-12-19 05:55')가
+    # 적혀 있으면 늦은 회차가 맨 위로 오게 내림차순 정렬합니다. 같은 회차 안에서는
+    # 데이터에 적힌 순서를 그대로 지킵니다(파이썬 정렬은 안정 정렬).
+    if any(s.get("round") for s in sets):
+        sets = sorted(sets, key=lambda s: s.get("round") or "", reverse=True)
+    for idx, s in enumerate(sets):
         ov = (overrides.get("news") or {}).get(s.get("id"), {})
         cards = s.get("cards") or []
         hook = cards[0] if cards else {}
@@ -338,6 +344,7 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
         news.append(
             {
                 "id": s.get("id"),
+                "round": s.get("round", ""),
                 "category": s.get("category", ""),
                 "accent": (s.get("visual") or {}).get("accent", "#D9492F"),
                 "headline": one_line(ov.get("headline") or hook.get("headline", s.get("topic", ""))),
