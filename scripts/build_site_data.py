@@ -226,6 +226,43 @@ def load_cardnews(date: str) -> dict:
     )
 
 
+# 인스타 카드뉴스 마지막 장에 붙는 안내 카드(팔로우 + 댓글 '모음' → DM)는 인스타 게시물
+# 전용 문구입니다. today-brief('오늘의 뉴스')에는 할인·DM 안내가 섞이지 않도록
+# 카드뉴스 JSON을 읽는 단계에서 이런 카드·문장을 자동으로 걸러냅니다(2026-12-18 지시).
+DM_CARD_PATTERNS = (
+    re.compile(r"\bFOLLOW\b", re.IGNORECASE),
+    re.compile(r"\bDM\b", re.IGNORECASE),
+    re.compile(r"팔로우"),
+    re.compile(r"댓글[^\n]{0,10}['‘’\"]?모음"),
+    re.compile(r"모음['‘’\"]?\s*(?:남기|을 남기)"),
+    re.compile(r"할인\s*정보\s*보내"),
+)
+
+
+def is_dm_text(text: str) -> bool:
+    """인스타 전용 팔로우·댓글 '모음'→DM 안내 문구인지."""
+    t = text or ""
+    return any(p.search(t) for p in DM_CARD_PATTERNS)
+
+
+def card_texts(card: dict) -> list[str]:
+    bits: list[str] = []
+    for key in ("kicker", "headline", "sub", "topic"):
+        v = card.get(key)
+        if isinstance(v, str):
+            bits.append(v)
+    for key in ("body", "bullets"):
+        v = card.get(key)
+        if isinstance(v, list):
+            bits.extend(str(x) for x in v if x)
+    return bits
+
+
+def is_dm_card(card: dict) -> bool:
+    """인스타 전용 마무리 안내 카드(FOLLOW + DM / 댓글에 '모음'→DM)인지."""
+    return any(is_dm_text(t) for t in card_texts(card))
+
+
 def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
     news: list[dict] = []
     img_dir = SITE_ROOT / "images" / date
@@ -238,10 +275,15 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
             print(f"  ! {s.get('id')} 원문 URL 없음 → 게시 제외", file=sys.stderr)
             continue
 
-        # 포인트 카드 → 포인트 3개
+        # 포인트 카드 → 포인트 (인스타 전용 DM 안내 카드·문장은 건너뜀)
         points = []
         for c in cards[1:]:
-            if c.get("kind") != "point":
+            if c.get("kind") != "point" or is_dm_card(c):
+                continue
+            body_lines = [
+                one_line(b) for b in c.get("body") or [] if str(b or "").strip() and not is_dm_text(str(b))
+            ]
+            if not body_lines:
                 continue
             points.append(
                 {
@@ -251,11 +293,15 @@ def build_news(cardnews: dict, overrides: dict, date: str) -> list[dict]:
                     # (그냥 공백으로 붙이면 문장 경계가 사라져 모바일에서 읽기 어려움)
                     # 구분점 앞은 줄바꿈 없는 공백(NBSP)으로 붙여, 좁은 화면에서 "·"가
                     # 줄 맨 앞으로 떨어지지 않게 합니다.
-                    "text": "\u00a0· ".join(one_line(b) for b in c.get("body") or []),
+                    "text": "\u00a0· ".join(body_lines),
                 }
             )
-        summary = next((c for c in cards if c.get("kind") == "summary"), {})
-        tips = [one_line(b) for b in summary.get("bullets") or []]
+        summary = next(
+            (c for c in cards if c.get("kind") == "summary" and not is_dm_card(c)), {}
+        )
+        tips = [
+            one_line(b) for b in summary.get("bullets") or [] if str(b or "").strip() and not is_dm_text(str(b))
+        ]
 
         # 웹용 문장이 있으면 그것을 우선 (카드뉴스는 짧은 문장이라 그대로는 어색함)
         if ov.get("points"):
@@ -439,7 +485,7 @@ def main() -> int:
         "reference_time": cardnews.get("reference_time", ""),
         "checked_at": now.strftime("%Y-%m-%d %H:%M KST"),
         "intro": overrides.get("intro")
-        or "오늘 아침 원문으로 확인한 소식과, 기간·조건까지 확인한 할인입니다.",
+        or "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
         "news": news,
         "deals": deals,
         "deal_meta": deal_meta,

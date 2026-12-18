@@ -425,7 +425,8 @@
     var metaBits = [];
     if (day.reference_time) metaBits.push("기준 " + day.reference_time);
     metaBits.push("뉴스 " + count + "건");
-    if ((day.deals || []).length) metaBits.push("할인 " + day.deals.length + "건");
+    // '오늘의 뉴스' 탭 상단에는 뉴스 건수만 표시합니다(할인 건수는 '검증 할인' 탭 상단에 있음).
+    // 2026-12-18 지시: 뉴스 탭에는 할인·DM 문구를 넣지 않음.
     $("day-intro").textContent = day.intro || "";
     $("day-meta").textContent = metaBits.join(" · ");
 
