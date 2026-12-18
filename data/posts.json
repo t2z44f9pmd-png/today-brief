@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-18 09:24 KST",
+  "updated_at": "2026-12-18 10:44 KST",
   "days": [
     {
       "date": "2026-12-18",
       "date_label": "2026년 12월 18일 금요일",
-      "reference_time": "2026-12-18 06:30 KST",
-      "checked_at": "2026-12-18 09:24 KST",
+      "reference_time": "2026-12-18 10:25 KST",
+      "checked_at": "2026-12-18 10:44 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -98,6 +98,69 @@
             "url": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492988",
             "published": "2026.12.17",
             "extra": "12.21 오전 10시 신청 시작·신청 방법·발급 절차: 보건복지부 원문 확인"
+          }
+        },
+        {
+          "id": "set3",
+          "category": "부동산 · 집값",
+          "accent": "#7CC4FF",
+          "headline": "서울 아파트값 3주 연속 하락",
+          "sub": "송파 한 주 새 0.76% ↓ · 12월 둘째 주(14일 기준)",
+          "image": "images/2026-12-18/set3-cover.jpg",
+          "image_alt": "겨울 아침 햇살 아래 줄지어 선 서울의 아파트 단지",
+          "lead": "송파 한 주 새 0.76% ↓ · 12월 둘째 주(14일 기준)",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "서울 아파트값\n한 주 새 0.10% 하락",
+              "text": "2023년 4월 이후 가장 큰 주간 하락폭 · 송파 -0.76%·강남 -0.45%·서초 -0.27% · 25개 자치구 중 10곳 하락"
+            },
+            {
+              "label": "포인트 2",
+              "title": "전셋값은 0.06% 올라\n매매와 흐름 갈려",
+              "text": "노원 0.09%·도봉 0.08% 등 오른 자치구도 14곳 · 금리 인상·대출 규제·세 부담에 매수심리 위축 · 전국 0.00% 보합·수도권 0.01% 상승"
+            }
+          ],
+          "tips": [],
+          "source": {
+            "media": "한국부동산원",
+            "title": "주간 아파트가격 동향(2026.12.14 기준, 12.17 발표) · 서울경제 2026.12.17",
+            "url": "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&nttSn=118864",
+            "published": "2026.12.17",
+            "extra": "한국부동산원 12월 둘째 주(14일 기준) 주간 아파트가격 동향 · 서울경제 2026.12.17 · YTN 2026.12.18"
+          }
+        },
+        {
+          "id": "set4",
+          "category": "건강 · 독감",
+          "accent": "#7DD3A8",
+          "headline": "독감 입원환자 1,738명",
+          "sub": "2020년 1월 이후 최다 · 11월 29일~12월 5일",
+          "image": "images/2026-12-18/set4-cover.jpg",
+          "image_alt": "햇살 드는 창가 나무 테이블 위의 흰 마스크와 따뜻한 차 한 잔",
+          "lead": "2020년 1월 이후 최다 · 11월 29일~12월 5일",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "독감 입원환자 1,738명\n2020년 1월 이후 최다",
+              "text": "11월 29일~12월 5일 병원급 표본감시기관 223곳 기준 · 65세 이상 1,188명(68.4%) · 의원급 의심환자 1,000명당 54.1명으로 7주 연속 증가"
+            },
+            {
+              "label": "포인트 2",
+              "title": "무료접종 대상 확인하세요",
+              "text": "65세 이상(1961.12.31 이전 출생)·생후 6개월~14세 어린이·임신부 · 2027년 4월 30일까지 주소지 관계없이 위탁의료기관·보건소 · 기관은 예방접종도우미 누리집에서 확인"
+            }
+          ],
+          "tips": [
+            "접종 기관은 예방접종도우미 누리집에서 확인",
+            "발열·기침 등 증상이 있으면 신속하게 진료"
+          ],
+          "source": {
+            "media": "질병관리청",
+            "title": "보도자료 '인플루엔자 주간 입원환자 7년 만에 최다'(2026.12.11) · 표본감시 주간소식지 49주차",
+            "url": "https://www.kdca.go.kr/kdca/2848/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQyJTJGMzEzODAxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+            "published": "2026.12.11",
+            "extra": "질병관리청 보도자료 2026.12.11 · 표본감시 주간소식지 49주차 · 국가예방접종 안내 2026.08.25"
           }
         }
       ],
@@ -296,11 +359,174 @@
             "at": "2026-12-18 08:58 KST 전달 기준",
             "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '3 베이컨 8,260원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlups3J3A) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/416038891975510-ddd85b9e-4af7-4e27-be97-adfae11fc1a5.jpg)의 800x800 크기 이미지를 내려받아 확인(곰곰 온가족 베이컨). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
           }
+        },
+        {
+          "id": "emart-samsamchowol-2026",
+          "image": "assets/images/library/emart-samsamchowol.jpg",
+          "image_alt": "햇살 드는 밝은 마트 수산 코너에 놓인 국산 방어회 접시",
+          "store": "이마트",
+          "brand_line": "이마트 · 삼삼초월 고객감사제",
+          "title": "국산 방어회 240g 반값",
+          "benefit": "50%",
+          "benefit_kind": "",
+          "price_now": "19,900원",
+          "price_before": "39,800원",
+          "period": "12.17 ~ 12.23 · 방어회는 12.20까지",
+          "period_short": "12.17 ~ 12.23",
+          "conditions": [
+            "신세계포인트 적립 시 39,800원 → 19,900원(50%), 방어회는 12월 20일(일)까지",
+            "행사 기간 브랜드 삼겹살·목심·횡성축협 한우 40%, 딸기 20% 할인(신세계포인트 적립 시)",
+            "양배추 3입 3,480원 · 세제·생리대 등 생필품 3,300·6,600·9,900원 균일가"
+          ],
+          "why": "이마트 창립 33주년 삼삼초월 고객감사제에서 국산 방어회(240g)가 반값 19,900원입니다.",
+          "link": "https://www.shinsegaegroupnewsroom.com/samsamchowol-customer-appreciation-event/",
+          "link_label": "이마트 행사 내용 보기",
+          "link_note": "신세계그룹 뉴스룸 이마트 보도자료로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null,
+            "note": "토스 쉐어링크·쿠팡파트너스로 바꿀 때 url만 채우면 버튼이 그 링크로 바뀝니다 (provider 표기 문구도 자동 교체)."
+          },
+          "accent": "#E63946",
+          "verified": {
+            "page": "https://www.shinsegaegroupnewsroom.com/samsamchowol-customer-appreciation-event/",
+            "http": 200,
+            "at": "2026-12-18 10:35 KST",
+            "evidence": "신세계그룹 뉴스룸 이마트 보도자료(2026.12.17) web_fetch 원문: '이마트는 오는 17일(목)부터 23일(수)까지 일주일간 삼삼초월 고객감사제', '오는 20일(일)까지 방어회(240g,팩)를 정상가 39,800원에서 신세계포인트 적립 시 50% 할인한 19,900원', '양배추(3입,망) 3,480원', '세제, 생리대 등 필수 생필품 3,300·6,600·9,900원 균일가행사', '40여가지 상품을 최소 52% 할인'. 연합뉴스 2026.12.16 06:00 보도에서 '행사 기간 신세계포인트 적립 시 브랜드 삼겹살·목심과 횡성축협 한우 각각 40%, 딸기 20% 할인' 교차 확인. 입점 점포·점포별 재고 상이는 전단 안내에 따라 주의 문구로 적었습니다."
+          }
+        },
+        {
+          "id": "coupang-georgia-coffee",
+          "image": "assets/images/library/coupang-georgia-coffee.jpg",
+          "image_alt": "조지아 커피 블랙 병들과 상자",
+          "store": "쿠팡",
+          "brand_line": "조지아커피",
+          "title": "조지아커피 블랙",
+          "benefit": "17,480원",
+          "benefit_kind": "",
+          "glance": "· 17,480원",
+          "price_now": null,
+          "price_before": null,
+          "why": "조지아커피 블랙, 쿠팡에서 17,480원에 판매 중입니다.",
+          "link": "https://link.coupang.com/a/jzlu1ofxmK",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jzlu1ofxmK",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jzlu1ofxmK",
+            "http": 200,
+            "at": "2026-12-18 08:58 KST 전달 기준",
+            "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '4 조지아커피 17,480원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlu1ofxmK) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/612679576866745-4943478e-3529-417a-9e9e-1f447e90c1d1.jpg)의 800x800 크기 이미지를 내려받아 확인(조지아커피 조지아 블랙). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
+          }
+        },
+        {
+          "id": "homeplus-express-merry-christmas-2026",
+          "image": "assets/images/library/homeplus-express-supermarket.jpg",
+          "image_alt": "햇살 드는 밝은 식탁 위의 딸기 아이스크림 케이크와 홀리데이 장본거리",
+          "store": "홈플러스 익스프레스",
+          "brand_line": "홈플러스 익스프레스 · 우리동네 슈퍼맛켓",
+          "title": "하겐다즈 아이스크림 케이크 2종",
+          "benefit": "30%",
+          "benefit_kind": "",
+          "price_now": "31,500원",
+          "price_before": "45,000원",
+          "period": "12.18 ~ 12.22 · 케이크 사전예약은 12.21까지, 12.24 수령",
+          "period_short": "12.18 ~ 12.22",
+          "conditions": [
+            "하겐다즈 아이스크림 케이크 2종 45,000원 → 31,500원(30%), 21일까지 매장 사전예약 후 24일 수령",
+            "농심 컵라면 7종 중 골라담아 9개 9,900원(중형 장바구니 증정) · 아워홈 바베큐 폭립 2종 1+1",
+            "27일까지 3만 원 이상 구매 시 3,000원 할인쿠폰(선착순 10만 명, 12.24~2027.1.3 사용)"
+          ],
+          "why": "홈플러스 익스프레스가 연말 홈파티 상품을 22일까지 할인합니다. 하겐다즈 아이스크림 케이크 2종은 30% 내린 31,500원입니다.",
+          "link": "https://mfront.homeplus.co.kr/express/theme?themeId=4027",
+          "link_label": "홈플러스 익스프레스 행사 보기",
+          "link_note": "홈플러스 익스프레스 '우리동네 슈퍼맛켓' 행사 페이지로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null,
+            "note": "토스 쉐어링크·쿠팡파트너스로 바꿀 때 url만 채우면 버튼이 그 링크로 바뀝니다 (provider 표기 문구도 자동 교체)."
+          },
+          "accent": "#E23D5B",
+          "verified": {
+            "page": "https://www.etnews.com/20261218000098",
+            "http": 200,
+            "at": "2026-12-18 10:35 KST",
+            "evidence": "전자신문 2026.12.18 09:24 보도(홈플러스 익스프레스 발표) web_fetch 원문: '22일까지 메리크리스마스 우리동네 슈퍼맛켓', '하겐다즈 아이스크림 케이크 2종도 정상가보다 30% 할인한 각 3만1500원, 21일까지 매장에서 사전예약, 24일 수령', '농심 인기 컵라면 7종 가운데 원하는 상품 9개를 골라 9900원, 중형 장바구니 증정', '아워홈 바베큐 폭립 2종 1+1', '27일까지 선착순 10만명에게 3만원 이상 구매 시 3000원 할인쿠폰(사용 12.24~2027.1.3)'. 뉴스핌 2026.12.18 08:33 보도에서 같은 내용 교차 확인. 정상가 45,000원은 홈플러스 익스프레스 공식 온라인 전단(마이홈플러스 종이전단) '하겐다즈 케이크 이종을 45,000원에서 30% 할인하여 각 31,500원' 표기 기준. 공식 행사 페이지는 https://mfront.homeplus.co.kr/express/theme?themeId=4027 (우리동네 슈퍼맛켓). 일부 점포·상품 제외 가능, 재고 상이는 보도 기준으로 주의 문구에 적었습니다."
+          }
+        },
+        {
+          "id": "coupang-dishwasher-detergent",
+          "image": "assets/images/library/coupang-dishwasher-detergent.jpg",
+          "image_alt": "자연퐁 스팀워시 식기세척기용 세제 55입 파우치",
+          "store": "쿠팡",
+          "brand_line": "식기세제",
+          "title": "자연퐁 스팀워시 식기세척기용 세제 55입",
+          "benefit": "17,900원",
+          "benefit_kind": "",
+          "glance": "· 17,900원",
+          "price_now": null,
+          "price_before": null,
+          "why": "자연퐁 스팀워시 식기세척기용 세제 55입, 쿠팡에서 17,900원에 판매 중입니다.",
+          "link": "https://link.coupang.com/a/jzlqdtNzRA",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jzlqdtNzRA",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jzlqdtNzRA",
+            "http": 200,
+            "at": "2026-12-18 08:58 KST 전달 기준",
+            "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '5 식기세제 17,900원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlqdtNzRA) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/57717028854304-5c7a6b2b-6261-48f8-8b56-8790056c08f4.jpg)의 800x800 크기 이미지를 내려받아 확인(자연퐁 스팀워시 식기세척기용 세제 55입). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
+          }
+        },
+        {
+          "id": "coupang-downy-white-tea",
+          "image": "assets/images/library/coupang-downy-white-tea.jpg",
+          "image_alt": "다우니 5성급 호텔 컬렉션 화이트티 섬유유연제 세 병",
+          "store": "쿠팡",
+          "brand_line": "다우니",
+          "title": "다우니 5성급 HOTEL 컬렉션 화이트티",
+          "benefit": "16,490원",
+          "benefit_kind": "",
+          "glance": "· 16,490원",
+          "price_now": null,
+          "price_before": null,
+          "why": "다우니 5성급 HOTEL 컬렉션 화이트티, 쿠팡에서 16,490원에 판매 중입니다.",
+          "link": "https://link.coupang.com/a/jzlnMJwRCm",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jzlnMJwRCm",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jzlnMJwRCm",
+            "http": 200,
+            "at": "2026-12-18 08:58 KST 전달 기준",
+            "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '6 다우니 16,490원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlnMJwRCm) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/213802933679323-888bffef-58ca-4f23-a151-ad3160c9d456.jpg)의 800x800 크기 이미지를 내려받아 확인(다우니 5성급 HOTEL 컬렉션 화이트티). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-18 09:24 KST",
+        "checked_at": "2026-12-18 10:45 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
