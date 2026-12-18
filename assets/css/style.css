@@ -266,6 +266,48 @@ main {
 }
 .glance a:active { opacity: 0.6; }
 
+/* 한눈에 보기 — 6개를 넘는 목록은 위 6개만 두고 '전체 보기 (총 N건)'으로 펼칩니다 */
+.glance.is-collapsed ol > li:nth-child(n + 7) { display: none; }
+.glance-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  margin: 1px 0 0;
+  padding: 11px 0 2px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.glance-toggle-count {
+  color: var(--muted);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.glance-toggle-arrow {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  transition: transform 0.18s ease;
+}
+.glance-toggle-arrow svg { display: block; width: 12px; height: 12px; }
+/* 펼친 상태에서는 화살표를 위로 돌려 '접기'임을 보여 줍니다 */
+.glance-toggle[aria-expanded="true"] .glance-toggle-arrow { transform: rotate(180deg); }
+.glance-toggle:hover { color: var(--ink); }
+.glance-toggle:active { opacity: 0.6; }
+.glance-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+
 /* 검증 할인 한눈에 보기 — 뉴스 목록과 같은 톤에 혜택·가격·기한을 한 줄 더 */
 .glance-deals a { align-items: flex-start; }
 .g-deal-body {

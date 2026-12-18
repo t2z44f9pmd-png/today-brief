@@ -403,6 +403,51 @@
     return li;
   }
 
+  /* ── 한눈에 보기 접기/펼치기 ───────────────────────────
+     항목이 이 수를 넘으면 위 6개만 보여 주고, 아래 '전체 보기 (총 N건)' 버튼으로
+     나머지를 펼칩니다. 펼친 뒤에는 같은 버튼이 '접기'가 됩니다.
+     숨긴 항목은 display:none이라 CSS 번호(1~6)도 그대로 이어집니다. */
+  var GLANCE_LIMIT = 6;
+
+  function addGlanceToggle(container, listId, total) {
+    container.classList.remove("is-collapsed");
+    if (total <= GLANCE_LIMIT) return;
+
+    var expanded = false;
+    var btn = el("button", "glance-toggle");
+    btn.type = "button";
+    btn.setAttribute("aria-controls", listId);
+
+    function paint() {
+      if (expanded) container.classList.remove("is-collapsed");
+      else container.classList.add("is-collapsed");
+      btn.setAttribute("aria-expanded", expanded ? "true" : "false");
+      btn.textContent = "";
+      btn.appendChild(el("span", "glance-toggle-label", expanded ? "접기" : "전체 보기"));
+      if (!expanded) btn.appendChild(el("span", "glance-toggle-count", "(총 " + total + "건)"));
+      var arrow = el("span", "glance-toggle-arrow");
+      svg(arrow, ICON_DOWN);
+      btn.appendChild(arrow);
+      btn.setAttribute(
+        "aria-label",
+        expanded ? "한눈에 보기 접기" : "한눈에 보기 전체 보기 — 총 " + total + "건"
+      );
+    }
+
+    btn.addEventListener("click", function () {
+      expanded = !expanded;
+      paint();
+      // 펼침 상태에서 접을 때 접힌 목록 위로 시야를 되돌립니다.
+      if (!expanded) {
+        var head = container.getBoundingClientRect();
+        if (head.top < 0) container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
+    paint();
+    container.appendChild(btn);
+  }
+
   /* ── 하루 그리기 ───────────────────────────────────── */
   function renderDay() {
     var day = currentDay();
@@ -435,6 +480,7 @@
     if (count > 1) {
       glance.appendChild(el("h2", null, "한눈에 보기"));
       var ol = el("ol");
+      ol.id = "news-glance-list";
       day.news.forEach(function (n) {
         var li = document.createElement("li");
         var a = document.createElement("a");
@@ -454,6 +500,7 @@
         ol.appendChild(li);
       });
       glance.appendChild(ol);
+      addGlanceToggle(glance, ol.id, count);
       glance.hidden = false;
     } else {
       glance.hidden = true;
@@ -483,10 +530,12 @@
     if (deals.length) {
       dealGlance.appendChild(el("h2", null, "검증 할인 한눈에 보기"));
       var dol = el("ol");
+      dol.id = "deal-glance-list";
       deals.forEach(function (d, i) {
         dol.appendChild(dealGlanceItem(d, i));
       });
       dealGlance.appendChild(dol);
+      addGlanceToggle(dealGlance, dol.id, deals.length);
       dealGlance.hidden = false;
     } else {
       dealGlance.hidden = true;
