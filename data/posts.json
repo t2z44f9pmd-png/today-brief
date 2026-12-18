@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-18 09:17 KST",
+  "updated_at": "2026-12-18 09:24 KST",
   "days": [
     {
       "date": "2026-12-18",
       "date_label": "2026년 12월 18일 금요일",
       "reference_time": "2026-12-18 06:30 KST",
-      "checked_at": "2026-12-18 09:17 KST",
+      "checked_at": "2026-12-18 09:24 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -138,6 +138,37 @@
           }
         },
         {
+          "id": "coupang-yonsei-soydrink",
+          "image": "assets/images/library/coupang-yonsei-soydrink.jpg",
+          "image_alt": "연세두유 무가당 국산약콩 190mL 팩과 골판지 상자",
+          "store": "쿠팡",
+          "brand_line": "연세두유",
+          "title": "연세두유 무가당 국산약콩 190mL",
+          "benefit": "10,650원",
+          "benefit_kind": "",
+          "glance": "· 10,650원",
+          "price_now": null,
+          "price_before": null,
+          "why": "연세두유 무가당 국산약콩 190mL, 쿠팡에서 10,650원에 판매합니다.",
+          "link": "https://link.coupang.com/a/jzlmR7Bf5M",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jzlmR7Bf5M",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jzlmR7Bf5M",
+            "http": 200,
+            "at": "2026-12-18 08:58 KST 전달 기준",
+            "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '1 연세두유 10,650원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlmR7Bf5M) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/07/03/11/3/52b52aa1-a792-4f5a-aa44-7a55beea00eb.jpg)의 800x800 크기 이미지를 내려받아 확인(연세두유 무가당 국산약콩 190mL). 09:19 KST 링크를 열면 Deeplink Redirect 안내 페이지만 나오고 상품 상세(productId 8997954886)는 403으로 막혀 배송·품절 여부는 확인하지 못했으며, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
+          }
+        },
+        {
           "id": "lotte-sport-down-for-you",
           "image": "assets/images/library/lotte-winter-outer.jpg",
           "image_alt": "햇살 드는 밝은 백화점 매장에 진열된 겨울 패딩 점퍼들",
@@ -174,6 +205,37 @@
           }
         },
         {
+          "id": "coupang-doljaban",
+          "image": "assets/images/library/coupang-doljaban.jpg",
+          "image_alt": "더국먼 돌자반 볶음 봉지",
+          "store": "쿠팡",
+          "brand_line": "돌자반",
+          "title": "더국먼 돌자반 볶음",
+          "benefit": "8,900원",
+          "benefit_kind": "",
+          "glance": "· 8,900원",
+          "price_now": null,
+          "price_before": null,
+          "why": "더국먼 돌자반 볶음, 쿠팡에서 8,900원에 판매 중입니다.",
+          "link": "https://link.coupang.com/a/jzlpkcqxTE",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jzlpkcqxTE",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jzlpkcqxTE",
+            "http": 200,
+            "at": "2026-12-18 08:58 KST 전달 기준",
+            "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '2 돌자반 8,900원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlpkcqxTE) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/gr8fmgqu/657009b0ceca4a02aba292d23f05a944.jpg)의 800x800 크기 이미지를 내려받아 확인(더국먼 돌자반 볶음). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
+          }
+        },
+        {
           "id": "tamsa-powerwash-detergent-2-5l-4",
           "image": "assets/images/library/tamsa-powerwash-detergent.jpg",
           "image_alt": "햇살 드는 밝은 세탁실 선반 위에 나란히 놓인 파란빛 액체세제 네 통",
@@ -203,11 +265,42 @@
             "at": "2026-12-18 07:47 KST 전달 기준",
             "evidence": "가격·상품명은 망나니가 2026-12-18 07:47 KST 노션 소재 페이지에 전달한 내용(탐사 파워워시 액체세제 2.5L 4개, 14,900원→9,990원, 쿠팡파트너스 링크 https://link.coupang.com/a/jzgL324WnA) 기준. 08:22 KST 브라우저로 링크를 열었으나 쿠팡 '요청하신 페이지의 사용권한이 없습니다' 페이지로 이동해 상품명·가격·배송·품절 여부를 직접 확인하지 못했고, 확인되지 않은 배송·재고 정보는 쓰지 않았습니다."
           }
+        },
+        {
+          "id": "coupang-gomgom-bacon",
+          "image": "assets/images/library/coupang-gomgom-bacon.jpg",
+          "image_alt": "곰곰 온가족 베이컨 냉동 팩",
+          "store": "쿠팡",
+          "brand_line": "베이컨",
+          "title": "곰곰 온가족 베이컨",
+          "benefit": "8,260원",
+          "benefit_kind": "",
+          "glance": "· 8,260원",
+          "price_now": null,
+          "price_before": null,
+          "why": "곰곰 온가족 베이컨, 쿠팡에서 8,260원에 판매 중입니다.",
+          "link": "https://link.coupang.com/a/jzlups3J3A",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jzlups3J3A",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jzlups3J3A",
+            "http": 200,
+            "at": "2026-12-18 08:58 KST 전달 기준",
+            "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '3 베이컨 8,260원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlups3J3A) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/416038891975510-ddd85b9e-4af7-4e27-be97-adfae11fc1a5.jpg)의 800x800 크기 이미지를 내려받아 확인(곰곰 온가족 베이컨). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-18 08:25 KST",
+        "checked_at": "2026-12-18 09:24 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
