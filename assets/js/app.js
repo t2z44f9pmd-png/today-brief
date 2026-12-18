@@ -245,7 +245,25 @@
     card.id = dealCardId(deal, i);
 
     var media = cardMedia(deal, "deal-media");
-    if (media) card.appendChild(media);
+    if (media) {
+      // 제휴 링크(쿠팡파트너스 등)가 있으면 상품 사진도 같은 링크로 연결합니다.
+      var mediaAff = deal.affiliate || {};
+      if (mediaAff.url) {
+        var mediaLink = document.createElement("a");
+        mediaLink.className = "card-media-link";
+        mediaLink.href = mediaAff.url;
+        mediaLink.target = "_blank";
+        mediaLink.rel = "sponsored noopener noreferrer";
+        mediaLink.setAttribute(
+          "aria-label",
+          (deal.title || deal.store || "상품") + (mediaAff.cta_label ? " — " + mediaAff.cta_label : "")
+        );
+        mediaLink.appendChild(media);
+        card.appendChild(mediaLink);
+      } else {
+        card.appendChild(media);
+      }
+    }
 
     var body = el("div", "card-body");
 

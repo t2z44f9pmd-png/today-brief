@@ -380,6 +380,7 @@ main {
 }
 .card-media.deal-media { aspect-ratio: 16 / 8; }
 .card-media.deal-media img { object-position: center 42%; }
+.card-media-link { display: block; color: inherit; text-decoration: none; }
 
 .card-body { padding: 15px 17px 18px; }
 
