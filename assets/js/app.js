@@ -357,6 +357,23 @@
     return head || deal.store || "할인";
   }
 
+  /* 한눈에 보기 혜택 문구 — 브랜드/물건 이름 옆에 붙는 한 토막.
+     2026-12-18 사장님 지시: 원래가격 → 할인가격(할인율%) 또는 퍼센트만 적고
+     날짜(period_short)·행사 설명은 한눈에 보기에 넣지 않습니다.
+     (기간·조건은 아래 상세 할인 카드 본문에 그대로 남습니다.) */
+  function dealGlanceBenefit(deal) {
+    if (deal.glance) return deal.glance;
+    var before = deal.price_before;
+    var now = deal.price_now;
+    var benefit = deal.benefit || "";
+    var isPercent = benefit.indexOf("%") >= 0;
+    if (before && now) {
+      return before + " → " + now + (isPercent ? " (" + benefit + ")" : "");
+    }
+    if (isPercent) return now ? benefit + " · " + now : benefit;
+    return now || benefit;
+  }
+
   function dealGlanceItem(deal, i) {
     // 뉴스 '한눈에 보기'와 같이, 이 페이지 아래의 해당 할인 카드로 스크롤 이동합니다.
     // (공식 할인 페이지는 카드 안의 '할인 혜택 바로가기' 버튼이 엽니다.)
@@ -378,24 +395,17 @@
     var body = el("span", "g-deal-body");
     var line = el("span", "g-deal-line");
     line.appendChild(el("strong", null, dealBrandName(deal)));
-    var metaBits = [];
-    if (deal.glance) {
-      // 예: "14,900원 → 9,990원 (33%)" — 원래 금액·할인가·할인율만 간결하게.
-      line.appendChild(el("span", "g-deal-benefit", deal.glance));
-    } else {
-      if (deal.benefit) line.appendChild(el("span", "g-deal-benefit", deal.benefit));
-      if (deal.price_now && deal.price_now !== deal.benefit) metaBits.push(deal.price_now);
-      if (deal.period_short) metaBits.push(deal.period_short);
-    }
+    // 예: "14,900원 → 9,990원 (33%)" — 원래 금액·할인가·할인율만 한 줄로.
+    var glanceText = dealGlanceBenefit(deal);
+    if (glanceText) line.appendChild(el("span", "g-deal-benefit", glanceText));
     body.appendChild(line);
-    if (metaBits.length) body.appendChild(el("span", "g-deal-meta", metaBits.join(" · ")));
     a.appendChild(body);
 
     a.appendChild(svg(el("span", "g-deal-out"), ICON_DOWN));
 
     a.setAttribute(
       "aria-label",
-      [dealBrandName(deal), deal.glance || deal.benefit, metaBits.join(" ")].filter(Boolean).join(" ") +
+      [dealBrandName(deal), glanceText].filter(Boolean).join(" ") +
         " — 이 페이지의 할인 카드로 이동"
     );
 
