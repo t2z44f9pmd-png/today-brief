@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-19 06:18 KST",
+  "updated_at": "2026-12-19 08:33 KST",
   "days": [
     {
       "date": "2026-12-19",
       "date_label": "2026년 12월 19일 토요일",
       "reference_time": "2026-12-19 05:55 KST",
-      "checked_at": "2026-12-19 06:18 KST",
+      "checked_at": "2026-12-19 08:33 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -178,6 +178,41 @@
           }
         },
         {
+          "id": "coupang-basics-roll-tissue",
+          "image": "assets/images/library/coupang-basics-roll-tissue.jpg",
+          "image_alt": "쿠팡 베이직 천연펄프 3겹 롤 화장지 30m × 30롤 포장",
+          "store": "쿠팡",
+          "brand_line": "화장지",
+          "title": "쿠팡 베이직 천연펄프 3겹 롤 화장지 30m × 30롤",
+          "benefit": "10,890원",
+          "benefit_kind": "",
+          "glance": "18,900원 → 10,890원 (42%)",
+          "price_now": "10,890원",
+          "price_before": "18,900원",
+          "why": "쿠팡 베이직 천연펄프 3겹 롤 화장지 30m × 30롤 구성입니다. 무향·무색·무형광 3無에 국내산 100% 천연펄프를 표기한 3겹 롤 화장지라 집에서 넉넉하게 쓰기 좋습니다.",
+          "conditions": [
+            "쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "가격·할인율은 2026-12-19 08:26 KST 노션 오피스챗 전달값 기준이며, 쿠팡 상품 페이지는 403으로 막혀 배송·품절 여부는 직접 확인하지 못했습니다"
+          ],
+          "link": "https://link.coupang.com/a/jAYmunmyWq",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jAYmunmyWq",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jAYmunmyWq",
+            "http": 403,
+            "at": "2026-12-19 08:26 KST 전달 기준",
+            "evidence": "상품명·가격·원가·할인율은 망나니가 2026-12-19 08:26 KST 노션 오피스챗에 전달한 '쿠파스 2건' 중 화장지(정가 18,900원 → 할인가 10,890원, 약 42%, 쿠팡파트너스 링크 https://link.coupang.com/a/jAYmunmyWq) 기준. 상품 사진은 전달된 실제 상품 사진 URL(thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/515679525385799-751eee87-4f8c-4bcc-9784-4e2403f5c115.jpg)을 800x800 크기로 내려받아 확인 — 'COUPANG BASICS 천연펄프 3겹 롤 화장지 30m x 30롤', '3無(무향·무색·무형광)', '국내산 100% 천연펄프', '위생용품 길이 30m(1컷 95mm, 3겹) x 30롤' 표기. 쿠팡 링크는 Deeplink Redirect 안내 페이지만 열리고 상품 상세(productId 328677319)는 403으로 막혀 배송·품절 여부는 직접 확인하지 못했습니다. 할인율 42%는 8,010/18,900 계산값(42.4%)입니다."
+          }
+        },
+        {
           "id": "kurly-holidaymarket-2026",
           "image": "assets/images/library/kurly-holidaymarket.jpg",
           "image_alt": "햇살 드는 밝은 식탁 위에 놓인 연말 홀리데이 음식과 선물 상자",
@@ -213,11 +248,46 @@
             "at": "2026-12-19 06:05 KST",
             "evidence": "컬리 공식 뉴스룸 보도자료(2026.12.01) web_fetch 원문: '연말 시즌을 맞아 25일까지 홀리데이마켓 프로모션을 진행', '2,500여 개 상품을 최대 74% 할인된 가격에 판매', '홀리데이 기획전 선물 쿠폰 8만 원 이상 구매 시 15% 할인(최대 1만5,000원), 5만 원 이상 구매 시 12% 할인(최대 1만 원)', '파티 쿠폰은 5만 원 이상 구매 시 15%(최대 1만5,000원)'. kurly.com 첫 화면(2026-12-19 06:05 KST web_fetch)에서 '~74%OFF', '+15%쿠폰'과 실제 상품가 확인: 조선델리 조선호텔 홀리데이 가든 케이크 710g 45,000원 → 15% 38,250원~, KF365 1+ 한우 등심/안심/채끝 스테이크&구이류 4종 52,100원 → 40% 31,260원~, 우주인피자 허니 고르곤졸라 11,900원 → 25% 8,925원~. 공식 기획전 주소 event.kurly.com/lego/event/2026/1130/holidaymarket는 kurly.com 첫 화면에 링크된 주소입니다."
           }
+        },
+        {
+          "id": "coupang-maeil-soydrink",
+          "image": "assets/images/library/coupang-maeil-soydrink.jpg",
+          "image_alt": "매일두유 99.9 서리태 무가당 190mL 팩과 24팩 상자",
+          "store": "쿠팡",
+          "brand_line": "매일두유",
+          "title": "매일두유 99.9 서리태 무가당 190mL × 24팩",
+          "benefit": "13,990원",
+          "benefit_kind": "",
+          "glance": "17,900원 → 13,990원 (22%)",
+          "price_now": "13,990원",
+          "price_before": "17,900원",
+          "why": "매일두유 99.9 서리태 무가당 190mL × 24팩(4.56L) 구성입니다. 설탕을 넣지 않은 무가당 두유로, 식물성 단백질 9.0g과 원액두유 99.9%를 담아 아침 식사나 간식 대용으로 챙겨 마시기 좋습니다.",
+          "conditions": [
+            "쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "가격·할인율은 2026-12-19 08:26 KST 노션 오피스챗 전달값 기준이며, 쿠팡 상품 페이지는 403으로 막혀 배송·품절 여부는 직접 확인하지 못했습니다"
+          ],
+          "link": "https://link.coupang.com/a/jAYsaaKQTs",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jAYsaaKQTs",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+            "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "page": "https://link.coupang.com/a/jAYsaaKQTs",
+            "http": 403,
+            "at": "2026-12-19 08:26 KST 전달 기준",
+            "evidence": "상품명·가격·원가·할인율은 망나니가 2026-12-19 08:26 KST 노션 오피스챗에 전달한 '쿠파스 2건' 중 매일두유(정가 17,900원 → 할인가 13,990원, 약 22%, 쿠팡파트너스 링크 https://link.coupang.com/a/jAYsaaKQTs) 기준. 상품 사진은 전달된 실제 상품 사진 URL(thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/372004234278260-b3618843-c949-4f19-aea9-7964af03adda.jpg)을 800x800 크기로 내려받아 확인 — '매일두유 99.9 서리태 무가당', '식물성 단백질 9.0g', '원액두유 99.9%', '설탕무첨가', '190 mL(95 kcal) x 24팩(4.56 L / 2,280 kcal)' 표기. 쿠팡 링크는 Deeplink Redirect 안내 페이지만 열리고 상품 상세(productId 9517837745)는 403으로 막혀 배송·품절 여부는 직접 확인하지 못했습니다. 할인율 22%는 3,910/17,900 계산값(21.8%)입니다."
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-19 06:20 KST",
+        "checked_at": "2026-12-19 08:35 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
