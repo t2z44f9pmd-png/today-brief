@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-19 10:41 KST",
+  "updated_at": "2026-12-19 10:43 KST",
   "days": [
     {
       "date": "2026-12-19",
       "date_label": "2026년 12월 19일 토요일",
-      "reference_time": "2026-12-19 05:55 KST",
-      "checked_at": "2026-12-19 10:41 KST",
+      "reference_time": "2026-12-19 10:25 KST",
+      "checked_at": "2026-12-19 10:43 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
