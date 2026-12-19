@@ -53,6 +53,10 @@
       "price_now": null,
       "price_before": null,
       "why": "1947년부터 이어온 EMBORG(엠보그) 버거용 슬라이스 치즈 48매입니다. 패티 위에 올리면 잘 녹는 이지멜트(Easy Melt) 타입이라 햄버거·샌드위치 만들 때 한 장씩 꺼내 쓰기 편합니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlQpaOzWC",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -67,7 +71,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlQpaOzWC",
         "http": 403,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "상품명·가격·원가·할인율은 망나니가 2026-12-18 08:58 KST('7 슬라이스치즈 7,990원', 쿠팡파트너스 링크 https://link.coupang.com/a/jzlQpaOzWC)과 11:32 KST('7 10,480→7,990원 23%') 노션 오피스챗에 전달한 값 기준. 상품 사진은 09:01 KST 전달 이미지 URL(thumbnail8.coupangcdn.com/.../711652723374821-5e9845e1-a80f-4645-acaa-0b846be82c6a.jpg)의 800x800 이미지를 내려받아 확인 — 'EMBORG SINCE 1947 PERFECT SLICES FOR BURGER 48 SLICES EASY MELT' 표기. 쿠팡 링크는 302로 상품 페이지(productId 6701873925)로 넘어가지만 403으로 막혀 배송·품절 여부는 직접 확인하지 못했습니다."
       }
     },
@@ -120,6 +124,10 @@
       "price_now": null,
       "price_before": null,
       "why": "탐사 고양이 두부모래 오리지널 7L 구성입니다. 두부 알갱이로 만든 두부모래라 먼지가 적고, 빠른 흡수력과 냄새 흡착력이 특징이라 화장실 냄새 관리가 수월합니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlRutocwK",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -134,7 +142,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlRutocwK",
         "http": 403,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "상품명·가격·원가·할인율은 망나니가 2026-12-18 08:58 KST('8 고양이모래 21,980원', 쿠팡파트너스 링크 https://link.coupang.com/a/jzlRutocwK)과 11:32 KST('8 60,000→21,980원 63%') 노션 오피스챗에 전달한 값 기준. 상품 사진은 09:01 KST 전달 이미지 URL(thumbnail15.coupangcdn.com/.../886894950603001-a70e437a-1411-4f00-b7a3-71c533d4bed5.jpg)의 800x800 이미지를 내려받아 확인 — 'Tamsa Tofu Cat Litter 오리지널 7L', '먼지 걱정 없는 두부모래·냄새 흡착력·빠른 흡수력' 표기. 쿠팡 링크는 302로 상품 페이지(productId 201860684)로 넘어가지만 403으로 막혀 배송·품절 여부는 직접 확인하지 못했습니다."
       }
     },
@@ -187,6 +195,10 @@
       "price_now": null,
       "price_before": null,
       "why": "조지아커피 블랙, 쿠팡에서 17,480원에 판매 중입니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlu1ofxmK",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -201,7 +213,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlu1ofxmK",
         "http": 200,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '4 조지아커피 17,480원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlu1ofxmK) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/612679576866745-4943478e-3529-417a-9e9e-1f447e90c1d1.jpg)의 800x800 크기 이미지를 내려받아 확인(조지아커피 조지아 블랙). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다. 추가(11:32 KST): 원래 가격·할인율은 망나니가 2026-12-18 11:32 KST 노션 오피스챗에 전달한 값('조지아커피 원래가격' 목록) 기준이며, 쿠팡 상품 페이지는 403으로 막혀 직접 확인하지 못했습니다."
       }
     },
@@ -254,6 +266,10 @@
       "price_now": null,
       "price_before": null,
       "why": "자연퐁 스팀워시 식기세척기용 세제 55입, 쿠팡에서 17,900원에 판매 중입니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlqdtNzRA",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -268,7 +284,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlqdtNzRA",
         "http": 200,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '5 식기세제 17,900원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlqdtNzRA) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/57717028854304-5c7a6b2b-6261-48f8-8b56-8790056c08f4.jpg)의 800x800 크기 이미지를 내려받아 확인(자연퐁 스팀워시 식기세척기용 세제 55입). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다. 추가(11:32 KST): 원래 가격·할인율은 망나니가 2026-12-18 11:32 KST 노션 오피스챗에 전달한 값('식기세제 원래가격' 목록) 기준이며, 쿠팡 상품 페이지는 403으로 막혀 직접 확인하지 못했습니다."
       }
     },
@@ -285,6 +301,10 @@
       "price_now": null,
       "price_before": null,
       "why": "다우니 5성급 HOTEL 컬렉션 화이트티, 쿠팡에서 16,490원에 판매 중입니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlnMJwRCm",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -299,7 +319,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlnMJwRCm",
         "http": 200,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '6 다우니 16,490원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlnMJwRCm) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/213802933679323-888bffef-58ca-4f23-a151-ad3160c9d456.jpg)의 800x800 크기 이미지를 내려받아 확인(다우니 5성급 HOTEL 컬렉션 화이트티). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다. 추가(11:32 KST): 원래 가격·할인율은 망나니가 2026-12-18 11:32 KST 노션 오피스챗에 전달한 값('다우니 원래가격' 목록) 기준이며, 쿠팡 상품 페이지는 403으로 막혀 직접 확인하지 못했습니다."
       }
     },
@@ -352,6 +372,10 @@
       "price_now": null,
       "price_before": null,
       "why": "연세두유 무가당 국산약콩 190mL, 쿠팡에서 10,650원에 판매합니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlmR7Bf5M",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -366,7 +390,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlmR7Bf5M",
         "http": 200,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '1 연세두유 10,650원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlmR7Bf5M) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/07/03/11/3/52b52aa1-a792-4f5a-aa44-7a55beea00eb.jpg)의 800x800 크기 이미지를 내려받아 확인(연세두유 무가당 국산약콩 190mL). 09:19 KST 링크를 열면 Deeplink Redirect 안내 페이지만 나오고 상품 상세(productId 8997954886)는 403으로 막혀 배송·품절 여부는 확인하지 못했으며, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다. 추가(11:32 KST): 원래 가격·할인율은 망나니가 2026-12-18 11:32 KST 노션 오피스챗에 전달한 값('연세두유 원래가격' 목록) 기준이며, 쿠팡 상품 페이지는 403으로 막혀 직접 확인하지 못했습니다."
       }
     },
@@ -420,6 +444,10 @@
       "price_now": null,
       "price_before": null,
       "why": "더국먼 돌자반 볶음, 쿠팡에서 8,900원에 판매 중입니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlpkcqxTE",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -434,7 +462,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlpkcqxTE",
         "http": 200,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '2 돌자반 8,900원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlpkcqxTE) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/gr8fmgqu/657009b0ceca4a02aba292d23f05a944.jpg)의 800x800 크기 이미지를 내려받아 확인(더국먼 돌자반 볶음). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다. 추가(11:32 KST): 원래 가격·할인율은 망나니가 2026-12-18 11:32 KST 노션 오피스챗에 전달한 값('돌자반 원래가격' 목록) 기준이며, 쿠팡 상품 페이지는 403으로 막혀 직접 확인하지 못했습니다."
       }
     },
@@ -451,6 +479,10 @@
       "price_now": "9,990원",
       "price_before": "14,900원",
       "why": "2.5L 액체세제 4개(총 10L)를 14,900원에서 9,990원으로 내린 가격입니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzgL324WnA",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -465,7 +497,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzgL324WnA",
         "http": 403,
-        "at": "2026-12-18 07:47 KST 전달 기준",
+        "at": "2026-12-18 07:47 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 07:47 KST 노션 소재 페이지에 전달한 내용(탐사 파워워시 액체세제 2.5L 4개, 14,900원→9,990원, 쿠팡파트너스 링크 https://link.coupang.com/a/jzgL324WnA) 기준. 08:22 KST 브라우저로 링크를 열었으나 쿠팡 '요청하신 페이지의 사용권한이 없습니다' 페이지로 이동해 상품명·가격·배송·품절 여부를 직접 확인하지 못했고, 확인되지 않은 배송·재고 정보는 쓰지 않았습니다."
       }
     },
@@ -482,6 +514,10 @@
       "price_now": null,
       "price_before": null,
       "why": "곰곰 온가족 베이컨, 쿠팡에서 8,260원에 판매 중입니다.",
+      "conditions": [
+        "쿠팡 판매가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
       "link": "https://link.coupang.com/a/jzlups3J3A",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
@@ -496,7 +532,7 @@
       "verified": {
         "page": "https://link.coupang.com/a/jzlups3J3A",
         "http": 200,
-        "at": "2026-12-18 08:58 KST 전달 기준",
+        "at": "2026-12-18 08:58 KST",
         "evidence": "가격·상품명은 망나니가 2026-12-18 08:58 KST 노션 소재 페이지(올데이피드 소재)에 전달한 '3 베이컨 8,260원'(쿠팡파트너스 링크 https://link.coupang.com/a/jzlups3J3A) 기준. 상품 사진은 망나니가 09:01 KST에 전달한 실제 판매 상품 이미지 URL(t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/416038891975510-ddd85b9e-4af7-4e27-be97-adfae11fc1a5.jpg)의 800x800 크기 이미지를 내려받아 확인(곰곰 온가족 베이컨). 쿠팡파트너스 링크는 Deeplink Redirect 안내 페이지만 열려 배송·품절 여부는 확인하지 못했고, 확인되지 않은 원가·할인율·배송 정보는 쓰지 않았습니다."
       }
     }

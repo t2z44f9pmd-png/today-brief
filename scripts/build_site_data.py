@@ -381,6 +381,18 @@ def build_deals(date: str) -> tuple[list[dict], dict]:
             print(f"  ! 할인 {d.get('id')} 공식 링크 없음 → 제외", file=sys.stderr)
             continue
         d = dict(d)
+        # 공개 데이터(posts.json)에는 화면에 쓰는 값만 내보냅니다.
+        # 검증 증거(evidence·page·http)와 내부 작업 메모(affiliate.note)는 원본 deal JSON에만 둡니다.
+        verified = d.get("verified")
+        if isinstance(verified, dict):
+            d["verified"] = {"at": verified.get("at", "")} if verified.get("at") else {}
+        affiliate = d.get("affiliate")
+        if isinstance(affiliate, dict):
+            d["affiliate"] = {
+                key: affiliate.get(key)
+                for key in ("provider", "url", "cta_label", "disclosure")
+                if key in affiliate
+            }
         d["image"] = deal_image(d, date, img_dir)
         if d["image"] and not d.get("image_alt"):
             d["image_alt"] = one_line(d.get("title") or d.get("store") or "")
