@@ -200,6 +200,19 @@ main {
   font-weight: 800;
 }
 
+/* 제목 바로 아래 오늘 날짜·요일 — 검증 할인/오늘의 뉴스 두 탭이 같은 모양입니다 */
+.day-date {
+  margin: 7px 0 0;
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.day-date .weekday { color: var(--accent); }
+.day-date[hidden] { display: none; }
+
 .day-meta {
   margin: 8px 0 0;
   font-size: 12.5px;
@@ -809,6 +822,7 @@ footer p { margin: 0 0 8px; }
   :root { --pad: 28px; }
   .day-head { padding-top: 30px; }
   .day-head h1 { font-size: 30px; }
+  .day-date { font-size: 16px; }
   .headline { font-size: 24px; }
   .card-body { padding: 22px 24px 26px; }
   /* 사진은 가로가 넓어진 만큼 조금 낮게 잘라 카드가 길어지지 않게 */
@@ -825,6 +839,7 @@ footer p { margin: 0 0 8px; }
 @media (max-width: 370px) {
   :root { --pad: 16px; }
   .day-head h1 { font-size: 23px; }
+  .day-date { font-size: 14.5px; }
   .headline { font-size: 20px; }
   .deal-title { font-size: 17px; }
   .card-body { padding: 14px 15px 16px; }

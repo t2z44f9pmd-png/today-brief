@@ -55,6 +55,35 @@
     );
   }
 
+  var WEEKDAY_NAMES = ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"];
+
+  /* 날짜 + 요일 — 데이터의 date(YYYY-MM-DD)에서 요일을 계산합니다.
+     (검증 할인·오늘의 뉴스 두 탭 상단 날짜 줄에 같이 씁니다) */
+  function fmtDateWithWeekday(iso) {
+    if (!iso) return null;
+    var parts = String(iso).split("-");
+    if (parts.length !== 3) return null;
+    var y = Number(parts[0]);
+    var m = Number(parts[1]);
+    var d = Number(parts[2]);
+    var dt = new Date(Date.UTC(y, m - 1, d));
+    if (isNaN(dt.getTime())) return null;
+    return {
+      text: y + "년 " + m + "월 " + d + "일",
+      weekday: WEEKDAY_NAMES[dt.getUTCDay()],
+    };
+  }
+
+  function renderDateLine(node, iso) {
+    if (!node) return;
+    node.textContent = "";
+    var p = fmtDateWithWeekday(iso);
+    node.hidden = !p;
+    if (!p) return;
+    node.appendChild(document.createTextNode(p.text + " "));
+    node.appendChild(el("span", "weekday", p.weekday));
+  }
+
   function shortDate(iso) {
     if (!iso) return "";
     var parts = iso.split("-");
@@ -486,6 +515,8 @@
     $("datechip").textContent = day ? fmtDate(day.date) : "";
 
     if (!day) {
+      renderDateLine($("deal-date"), null);
+      renderDateLine($("day-date"), null);
       list.textContent = "";
       list.appendChild(el("p", "error", "브리핑 데이터를 찾지 못했습니다."));
       dealList.textContent = "";
@@ -493,7 +524,9 @@
       return;
     }
 
-    $("day-title").textContent = day.date_label || fmtDate(day.date);
+    // 두 탭 상단 모두 제목(오늘 검증한 할인 / 오늘 검증한 뉴스) 아래에 날짜·요일을 같은 모양으로 둡니다.
+    renderDateLine($("deal-date"), day.date);
+    renderDateLine($("day-date"), day.date);
     // 최신 회차 우선 정렬(2026-12-18 18:01 지시): 뉴스 항목에 round(예: '2026-12-19 05:55')가 있으면
     // 늦은 회차가 맨 위로 오게 합니다. 같은 회차끼리는 원래 순서를 지킵니다.
     var dayNews = (day.news || []).slice();
@@ -798,6 +831,8 @@
       box.appendChild(p.cloneNode(true));
     });
     $("datechip").textContent = "";
+    renderDateLine($("deal-date"), null);
+    renderDateLine($("day-date"), null);
   }
 
   function boot() {
