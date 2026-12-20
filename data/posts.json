@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-20 11:58 KST",
+  "updated_at": "2026-12-20 12:06 KST",
   "days": [
     {
       "date": "2026-12-20",
       "date_label": "2026년 12월 20일 일요일",
       "reference_time": "2026-12-20 10:25 KST",
-      "checked_at": "2026-12-20 11:58 KST",
+      "checked_at": "2026-12-20 12:06 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -351,7 +351,7 @@
           "title": "디어커스 원데이 수세미 에코컷\n그레이, 100매, 6팩",
           "benefit": "13,900원",
           "benefit_kind": "",
-          "glance": "13,900원",
+          "glance": "13,900원 · 선착순 특가",
           "price_now": "13,900원",
           "price_before": "",
           "period": "~12.20 자정 · 토스쇼핑",
@@ -416,7 +416,7 @@
           "title": "헬로바이오 프리미엄 효소 with 카무트 브랜드 밀\n3g, 30포, 1박스",
           "benefit": "7,800원",
           "benefit_kind": "",
-          "glance": "7,800원",
+          "glance": "7,800원 · 선착순 특가",
           "price_now": "7,800원",
           "price_before": "",
           "period": "~12.20 자정 · 토스쇼핑",
@@ -515,7 +515,7 @@
           "title": "트루나 군고구마빠\n50g, 10팩",
           "benefit": "11,490원",
           "benefit_kind": "",
-          "glance": "11,490원",
+          "glance": "11,490원 · 선착순 특가",
           "price_now": "11,490원",
           "price_before": "",
           "period": "~12.20 자정 · 토스쇼핑",
@@ -642,7 +642,7 @@
           "title": "국내산 세척사과\n5kg, 1박스",
           "benefit": "13,500원",
           "benefit_kind": "",
-          "glance": "13,500원",
+          "glance": "13,500원 · 선착순 특가",
           "price_now": "13,500원",
           "price_before": "",
           "period": "~12.20 자정 · 토스쇼핑",
