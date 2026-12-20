@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-21 07:27 KST",
+  "updated_at": "2026-12-21 07:30 KST",
   "days": [
     {
       "date": "2026-12-21",
       "date_label": "2026년 12월 21일 월요일",
       "reference_time": "2026-12-21 05:55 KST",
-      "checked_at": "2026-12-21 07:27 KST",
+      "checked_at": "2026-12-21 07:30 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -175,6 +175,39 @@
           }
         },
         {
+          "id": "coupang-highmoon-protein-balance-active-250ml18",
+          "image": "assets/images/library/coupang-highmoon-protein-balance-active-250ml18.jpg",
+          "image_alt": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개",
+          "title": "하이뮨 프로틴 밸런스 액티브 오리지널,\n250ml, 18개",
+          "benefit": "23,240원",
+          "benefit_kind": "",
+          "glance": "28,000원 → 23,240원 (17%)",
+          "price_now": "23,240원",
+          "price_before": "28,000원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘까지",
+          "why": "하이뮨 프로틴 밸런스 액티브 오리지널은 한 팩(250ml)에 단백질 20g을 담은 고단백 단백질 음료로, 18팩 묶음 구성입니다. 출근길이나 운동 후 간편하게 한 팩씩 챙겨 마시기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcCbO6ymO",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcCbO6ymO",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 07:30 KST"
+          }
+        },
+        {
           "id": "toss-dongwon-spring-water-2l6",
           "image": "images/2026-12-21/deal-toss-dongwon-spring-water-2l6.jpg",
           "image_alt": "동원샘물 생수 2L 6개 제품 사진",
@@ -207,6 +240,39 @@
           "accent": "#0064FF",
           "verified": {
             "at": "2026-12-21 06:30 KST"
+          }
+        },
+        {
+          "id": "coupang-comet-cozy-powder-tissue-30m30",
+          "image": "assets/images/library/coupang-comet-cozy-powder-tissue-30m30.jpg",
+          "image_alt": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지 30롤 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 코지 파우더 3겹 화장지 30m 30롤",
+          "title": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지,\n30m, 30롤, 1개",
+          "benefit": "10,280원",
+          "benefit_kind": "",
+          "glance": "15,000원 → 10,280원 (31%)",
+          "price_now": "10,280원",
+          "price_before": "15,000원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘까지",
+          "why": "코멧 코지 파우더 화장지는 도톰한 3겹 천연펄프에 부드러운 파우더 촉감을 살린 롤화장지입니다. 30m 30롤 구성이라 욕실·거실에 두고 오래 쓰기 좋은 실속형이에요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcEJDCg9t",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcEJDCg9t",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 07:30 KST"
           }
         },
         {
@@ -243,6 +309,39 @@
           }
         },
         {
+          "id": "coupang-gomgom-sousvide-eggs-15",
+          "image": "assets/images/library/coupang-gomgom-sousvide-eggs-15.jpg",
+          "image_alt": "곰곰 촉촉 반숙란 15구 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 촉촉 반숙란 15구",
+          "title": "곰곰 촉촉 반숙란 (냉장),\n15구, 1개",
+          "benefit": "8,390원",
+          "benefit_kind": "",
+          "glance": "10,990원 → 8,390원 (24%)",
+          "price_now": "8,390원",
+          "price_before": "10,990원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘까지",
+          "why": "곰곰 촉촉 반숙란은 노른자가 촉촉하게 익은 반숙란을 15구 팩에 담은 냉장 간편식입니다. 껍질을 벗겨 바로 먹거나 라면·덮밥·샐러드 토핑으로 활용하기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcHxYtLZQ",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcHxYtLZQ",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 07:30 KST"
+          }
+        },
+        {
           "id": "toss-victoria-lemon-350ml20",
           "image": "images/2026-12-21/deal-toss-victoria-lemon-350ml20.jpg",
           "image_alt": "더 빅토리아 레몬맛 무라벨 350ml 20개 제품 사진",
@@ -275,6 +374,39 @@
           "accent": "#0064FF",
           "verified": {
             "at": "2026-12-21 06:30 KST"
+          }
+        },
+        {
+          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g64",
+          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g64.jpg",
+          "image_alt": "곰곰 광천 도시락김 5g 64개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 광천 도시락김 5g 64봉",
+          "title": "곰곰 광천 도시락김,\n5g, 64개",
+          "benefit": "18,960원",
+          "benefit_kind": "",
+          "glance": "20,000원 → 18,960원 (5%)",
+          "price_now": "18,960원",
+          "price_before": "20,000원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘까지",
+          "why": "곰곰 광천 도시락김은 국내산 김을 바삭하게 구워낸 소포장 도시락김으로, 5g 64봉 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcJMCJOBU",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcJMCJOBU",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 07:30 KST"
           }
         },
         {
@@ -350,7 +482,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-21 06:30 KST",
+        "checked_at": "2026-12-21 06:30 KST. 07:35 KST 추가: 노션에 올라온 쿠팡 골드박스 1~4번(하이뮨 프로틴 밸런스 28,000→23,240원·코멧 코지 파우더 화장지 15,000→10,280원·곰곰 촉촉 반숙란 10,990→8,390원·곰곰 광천 도시락김 20,000→18,960원)을 일반 할인·토스 할인과 교차 배치로 추가하고, 토스 4건 한눈에 보기를 `원가 → 할인가 (할인율%) · 선착순 특가` 형식으로 수정해 재배포했습니다. 쿠팡 5~8번은 11:00 게시용으로 notes.md에 보관합니다.",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
