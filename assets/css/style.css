@@ -162,7 +162,8 @@ main {
 .headline,
 .deal-title,
 .subhead,
-.g-deal-line,
+.g-deal-benefit,
+.deal-rate .rate-num,
 .affiliate-disclosure .aff-text {
   text-wrap: balance;
 }
@@ -330,20 +331,26 @@ main {
   flex: 1 1 auto;
   min-width: 0;
 }
+/* 한눈에 보기 — 브랜드/물건 이름은 첫 줄, 가격·혜택은 아래 줄로 고정해
+   모든 항목이 같은 모양으로 줄바꿈되게 합니다(2026-12-20 지시). */
 .g-deal-line {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
   font-size: inherit;
   font-weight: 700;
   letter-spacing: -0.01em;
   line-height: 1.4;
+  min-width: 0;
+  max-width: 100%;
 }
 .g-deal-line strong { font-weight: 800; }
 .g-deal-benefit {
   font-weight: 800;
   color: var(--accent);
+  min-width: 0;
+  max-width: 100%;
 }
 .g-deal-meta {
   font-size: 12px;
@@ -567,8 +574,16 @@ main {
   line-height: 1;
   color: var(--accent);
 }
-/* "최대 80%"는 한 덩어리로 — 좁은 화면에서 "최대"와 "80%"로 갈라지지 않게 */
-.deal-rate .rate-num { white-space: nowrap; }
+/* 큰 혜택 문구는 좁은 화면에서 줄바꿈을 허용합니다.
+   (2026-12-20 지시: "최대 7,000원 할인 + 포토카드 8종" 같은 헤드라인이 한 줄로 뻗어
+   오른쪽 날짜 칩(~12.20)과 겹치던 문제 수정)
+   "최대 80%"·"(약 42% 할인)"·"+ 포토카드"처럼 붙어 있어야 하는 말은
+   app.js의 keepTogether()가 NBSP로 묶어 단어 중간에 끊기지 않게 합니다. */
+.deal-rate .rate-num {
+  white-space: normal;
+  min-width: 0;
+  max-width: 100%;
+}
 .deal-rate small {
   font-size: 12.5px;
   font-weight: 700;

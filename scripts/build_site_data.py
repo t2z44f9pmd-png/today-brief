@@ -420,7 +420,8 @@ def write_feed(posts: dict) -> None:
         if deals:
             deal_lines = []
             for x in deals:
-                bits = [x.get("store", ""), x.get("title", ""), x.get("benefit", "")]
+                # 제목·혜택에 든 표시용 줄바꿈(\n)은 RSS 한 줄 설명에서는 공백으로 펴서 씁니다.
+                bits = [x.get("store", ""), one_line(x.get("title", "")), one_line(x.get("benefit", ""))]
                 line = "· " + " ".join(b for b in bits if b)
                 if x.get("period"):
                     line += f" ({x['period']})"

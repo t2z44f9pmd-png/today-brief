@@ -46,6 +46,53 @@
     return node;
   }
 
+  /* 줄바꿈 없는 공백(NBSP)으로 붙여 둘 말 묶음.
+     예: "최대 7,000원 할인 + 포토카드 8종" → "최대 7,000원" / "할인" / "+ 포토카드" / "8종"
+     좁은 모바일에서 그 줄을 넘칠 때 단어 중간이나 괄호 안에서 끊기지 않고,
+     "최대 80%"처럼 앞말과 떨어지면 어색한 표현이 갈라지지 않게 합니다. */
+  function keepTogether(text) {
+    var NB = "\u00A0";
+    var words = String(text || "")
+      .split(/\s+/)
+      .filter(function (w) {
+        return w.length > 0;
+      });
+    var out = [];
+    var i = 0;
+    while (i < words.length) {
+      var w = words[i];
+      // 괄호 묶음: "(약 42% 할인)" 은 통째로 한 덩어리
+      if (w.charAt(0) === "(" && w.indexOf(")") === -1) {
+        var group = [w];
+        i += 1;
+        while (i < words.length) {
+          group.push(words[i]);
+          i += 1;
+          if (group[group.length - 1].indexOf(")") !== -1) break;
+        }
+        out.push(group.join(NB));
+        continue;
+      }
+      // "최대 80%", "총 100만원", "약 42%", "+ 포토카드" 처럼 앞/뒤 말에 붙는 표현
+      if ((w === "최대" || w === "총" || w === "약" || w.charAt(0) === "+") && i + 1 < words.length) {
+        out.push(w + NB + words[i + 1]);
+        i += 2;
+        continue;
+      }
+      out.push(w);
+      i += 1;
+    }
+    return out.join(" ");
+  }
+
+  // 데이터의 줄바꿈(\n)은 그대로 두고, 각 줄 안의 말 묶음만 NBSP로 붙입니다.
+  function keepLinesTogether(text) {
+    return String(text || "")
+      .split("\n")
+      .map(keepTogether)
+      .join("\n");
+  }
+
   function fmtDate(iso) {
     if (!iso) return "";
     var parts = iso.split("-");
@@ -299,8 +346,8 @@
     var head = el("div", "deal-head");
     var left = el("div", "deal-head-left");
     var rate = el("div", "deal-rate");
-    // "최대 80%"처럼 할인율이 단어 중간에서 끊기지 않도록 한 덩어리로 둡니다.
-    rate.appendChild(el("span", "rate-num", deal.benefit || "할인"));
+    // "최대 80%"처럼 붙어야 하는 말은 NBSP로 묶고, 긴 혜택 문구는 좁은 화면에서 줄바꿈되게 합니다.
+    rate.appendChild(el("span", "rate-num", keepLinesTogether(deal.benefit || "할인")));
     if (deal.benefit_kind) rate.appendChild(el("small", null, deal.benefit_kind));
     left.appendChild(rate);
     // 상호와 브랜드 줄은 모바일에서 한 줄로 합칩니다(카드를 짧게).
@@ -315,7 +362,8 @@
     }
     body.appendChild(head);
 
-    body.appendChild(el("h2", "deal-title", deal.title || ""));
+    // 상품 제목도 데이터의 줄바꿈(\n)을 살려 의미 단위에서 두 줄로 나눕니다.
+    body.appendChild(multiline("h2", "deal-title", deal.title || ""));
 
     if (deal.price_now) {
       var price = el("p", "price");
@@ -325,9 +373,10 @@
       }
       price.appendChild(el("span", "now", deal.price_now));
       body.appendChild(price);
-      if (deal.price_note) body.appendChild(el("p", "price-note", deal.price_note));
+      // 가격 안내도 데이터의 줄바꿈(\n)을 살려 문장·목록 경계에서 줄을 나눕니다.
+      if (deal.price_note) body.appendChild(multiline("p", "price-note", deal.price_note));
     } else if (deal.price_note) {
-      body.appendChild(el("p", "price-note", deal.price_note));
+      body.appendChild(multiline("p", "price-note", deal.price_note));
     }
 
     if (deal.why) body.appendChild(el("p", "why", deal.why));
@@ -444,7 +493,7 @@
     line.appendChild(el("strong", null, dealBrandName(deal)));
     // 예: "14,900원 → 9,990원 (33%)" — 원래 금액·할인가·할인율만 한 줄로.
     var glanceText = dealGlanceBenefit(deal);
-    if (glanceText) line.appendChild(el("span", "g-deal-benefit", glanceText));
+    if (glanceText) line.appendChild(multiline("span", "g-deal-benefit", keepLinesTogether(glanceText)));
     body.appendChild(line);
     a.appendChild(body);
 
@@ -452,7 +501,7 @@
 
     a.setAttribute(
       "aria-label",
-      [dealBrandName(deal), glanceText].filter(Boolean).join(" ") +
+      [dealBrandName(deal), glanceText.replace(/\s+/g, " ")].filter(Boolean).join(" ") +
         " — 이 페이지의 할인 카드로 이동"
     );
 
