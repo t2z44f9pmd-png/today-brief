@@ -6,7 +6,7 @@
     "base_url": "https://t2z44f9pmd-png.github.io/today-brief/",
     "description": "출처를 확인한 오늘의 뉴스 3건과, 기간·조건까지 직접 확인한 공식 할인만 모아 아침에 읽는 모바일 브리핑.",
     "footer_note": "뉴스는 원문 기사(SBS·연합뉴스 등)를 요약하고 원문 링크를 함께 제공합니다. 할인은 공식 페이지·보도자료 또는 전달받은 제휴 상품 정보 기준이며, 가격·기간·재고는 판매처 사정으로 바뀔 수 있습니다.",
-    "affiliate_note": "일부 할인 카드에는 쿠팡파트너스 제휴 링크가 포함되며, 해당 카드에는 '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.' 문구를 표시합니다. 제휴 링크가 없는 카드는 판매처 공식 페이지로 연결됩니다.",
+    "affiliate_note": "일부 할인 카드에는 쿠팡파트너스·토스쇼핑 쉐어링크 제휴 링크가 포함되며, 해당 카드에는 각각 '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.' 또는 '이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.' 문구를 표시합니다. 제휴 링크가 없는 카드는 판매처 공식 페이지로 연결됩니다.",
     "monetization": {
       "adsense": {
         "enabled": false,
@@ -23,18 +23,18 @@
         "note": "data/deals/<날짜>.json 의 affiliate.url·affiliate.disclosure를 채우면 버튼이 제휴 링크로 바뀌고, 카드 전용 영역에 제휴 문구가 표시됩니다. 사이트 하단 안내(site.affiliate_note)도 함께 갱신합니다."
       },
       "toss_sharelink": {
-        "enabled": false,
-        "note": "토스 쉐어링크도 같은 방식(affiliate.url). 링크가 준비되면 그날 할인 카드에만 넣습니다."
+        "enabled": true,
+        "note": "토스쇼핑 쉐어링크도 같은 방식(affiliate.url·affiliate.disclosure)으로 표시합니다. 2026-12-20 토스 선착순특가 4건부터 적용."
       }
     }
   },
-  "updated_at": "2026-12-20 11:29 KST",
+  "updated_at": "2026-12-20 11:50 KST",
   "days": [
     {
       "date": "2026-12-20",
       "date_label": "2026년 12월 20일 일요일",
       "reference_time": "2026-12-20 10:25 KST",
-      "checked_at": "2026-12-20 11:29 KST",
+      "checked_at": "2026-12-20 11:50 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -343,6 +343,42 @@
           }
         },
         {
+          "id": "toss-dearcus-scrubber-eco-100x6",
+          "image": "images/2026-12-20/deal-toss-dearcus-scrubber.jpg",
+          "image_alt": "회색 수세미 롤 6개가 나란히 놓인 디어커스 원데이 수세미 에코컷 6팩",
+          "store": "토스쇼핑",
+          "brand_line": "디어커스 원데이 수세미 에코컷",
+          "title": "디어커스 원데이 수세미 에코컷\n그레이, 100매, 6팩",
+          "benefit": "13,900원",
+          "benefit_kind": "",
+          "glance": "13,900원",
+          "price_now": "13,900원",
+          "price_before": "",
+          "price_note": "원래가격은 확인되지 않았습니다.\n토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "period": "~12.20 자정 · 토스쇼핑",
+          "period_short": "오늘 자정",
+          "why": "토스쇼핑 선착순 특가로 디어커스 원데이 수세미 에코컷(그레이, 100매, 6팩)을 13,900원에 판매합니다. 선착순 특가라 조기 품절될 수 있으며, 13,900원은 최근 표기 기준이라 원래가격은 확인되지 않았습니다. 토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "conditions": [
+            "선착순 특가로 조기 품절될 수 있습니다",
+            "토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요",
+            "12월 20일 자정까지 진행되는 오늘 마감 특가입니다",
+            "원래가격이 확인되지 않아 할인율은 표시하지 않았습니다"
+          ],
+          "link": "https://toss.shopping/_m/X6I4WtBg",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/X6I4WtBg",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-20 11:50 KST"
+          }
+        },
+        {
           "id": "coupang-kleenex-ultraclean-4ply-30",
           "image": "assets/images/library/coupang-kleenex-ultraclean-4ply-30.jpg",
           "image_alt": "크리넥스 울트라클린 스트롱 4겹 고급롤화장지 25m 30롤 포장",
@@ -371,6 +407,42 @@
           "accent": "#1F6FD0",
           "verified": {
             "at": "2026-12-20 09:10 KST"
+          }
+        },
+        {
+          "id": "toss-hellobio-enzyme-kamut-30",
+          "image": "images/2026-12-20/deal-toss-hellobio-enzyme.jpg",
+          "image_alt": "헬로바이오 프리미엄 효소 with 카무트 브랜드 밀 30포 박스와 개별 스틱 포장",
+          "store": "토스쇼핑",
+          "brand_line": "헬로바이오 프리미엄 효소",
+          "title": "헬로바이오 프리미엄 효소 with 카무트 브랜드 밀\n3g, 30포, 1박스",
+          "benefit": "7,800원",
+          "benefit_kind": "",
+          "glance": "7,800원",
+          "price_now": "7,800원",
+          "price_before": "",
+          "price_note": "원래가격은 확인되지 않았습니다.\n토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "period": "~12.20 자정 · 토스쇼핑",
+          "period_short": "오늘 자정",
+          "why": "토스쇼핑 선착순 특가로 헬로바이오 프리미엄 효소 with 카무트 브랜드 밀(3g, 30포, 1박스)을 7,800원에 판매합니다. 선착순 특가라 조기 품절될 수 있으며, 7,800원은 최근 표기 기준이라 원래가격은 확인되지 않았습니다. 토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "conditions": [
+            "선착순 특가로 조기 품절될 수 있습니다",
+            "토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요",
+            "12월 20일 자정까지 진행되는 오늘 마감 특가입니다",
+            "원래가격이 확인되지 않아 할인율은 표시하지 않았습니다"
+          ],
+          "link": "https://toss.shopping/_m/p9fJSw79",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/p9fJSw79",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-20 11:50 KST"
           }
         },
         {
@@ -436,6 +508,42 @@
           "accent": "#C0392B",
           "verified": {
             "at": "2026-12-20 06:00 KST"
+          }
+        },
+        {
+          "id": "toss-truena-gungoguma-ppang-10",
+          "image": "images/2026-12-20/deal-toss-truena-gungoguma.jpg",
+          "image_alt": "노란 포장의 트루나 군고구마빠 50g 낱개 포장 여러 개",
+          "store": "토스쇼핑",
+          "brand_line": "트루나 군고구마빠",
+          "title": "트루나 군고구마빠\n50g, 10팩",
+          "benefit": "11,490원",
+          "benefit_kind": "",
+          "glance": "11,490원",
+          "price_now": "11,490원",
+          "price_before": "",
+          "price_note": "2026-12-20 토스쇼핑 표기 기준입니다.\n토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "period": "~12.20 자정 · 토스쇼핑",
+          "period_short": "오늘 자정",
+          "why": "토스쇼핑 선착순 특가로 트루나 군고구마빠(50g, 10팩)를 11,490원에 판매합니다. 선착순 특가라 조기 품절될 수 있으며, 토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "conditions": [
+            "선착순 특가로 조기 품절될 수 있습니다",
+            "토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요",
+            "12월 20일 자정까지 진행되는 오늘 마감 특가입니다",
+            "원래가격이 확인되지 않아 할인율은 표시하지 않았습니다"
+          ],
+          "link": "https://toss.shopping/_m/X84sEv59",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/X84sEv59",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-20 11:50 KST"
           }
         },
         {
@@ -529,6 +637,42 @@
           "accent": "#1F6FD0",
           "verified": {
             "at": "2026-12-20 09:10 KST"
+          }
+        },
+        {
+          "id": "toss-apple-washed-5kg",
+          "image": "images/2026-12-20/deal-toss-apple-5kg.jpg",
+          "image_alt": "상자에 담긴 국내산 세척사과 낱개 포장",
+          "store": "토스쇼핑",
+          "brand_line": "국내산 세척사과 5kg",
+          "title": "국내산 세척사과\n5kg, 1박스",
+          "benefit": "13,500원",
+          "benefit_kind": "",
+          "glance": "13,500원",
+          "price_now": "13,500원",
+          "price_before": "",
+          "price_note": "2026-12-20 토스쇼핑 표기 기준입니다.\n토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "period": "~12.20 자정 · 토스쇼핑",
+          "period_short": "오늘 자정",
+          "why": "토스쇼핑 선착순 특가로 국내산 세척사과(5kg, 1박스)를 13,500원에 판매합니다. 선착순 특가라 조기 품절될 수 있으며, 토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
+          "conditions": [
+            "선착순 특가로 조기 품절될 수 있습니다",
+            "토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요",
+            "12월 20일 자정까지 진행되는 오늘 마감 특가입니다",
+            "원래가격이 확인되지 않아 할인율은 표시하지 않았습니다"
+          ],
+          "link": "https://toss.shopping/_m/H6djBI7j",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/H6djBI7j",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-20 11:50 KST"
           }
         },
         {
@@ -629,7 +773,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-20 10:40 KST",
+        "checked_at": "2026-12-20 11:50 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }

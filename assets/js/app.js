@@ -320,8 +320,16 @@
     var card = el("article", "card");
     card.id = dealCardId(deal, i);
 
+    // 마감 날짜 칩은 헤드라인 옆이 아니라 사진 오른쪽 위(1시 방향)에 얹습니다.
+    // (2026-12-20 사장님 지시: 헤드라인 폭을 날짜 칩이 좁히지 않게)
+    var periodBadge = null;
+    if (deal.period_short) {
+      periodBadge = el("span", "deal-period-badge", deal.period_short);
+    }
+
     var media = cardMedia(deal, "deal-media");
     if (media) {
+      if (periodBadge) media.appendChild(periodBadge);
       // 제휴 링크(쿠팡파트너스 등)가 있으면 상품 사진도 같은 링크로 연결합니다.
       var mediaAff = deal.affiliate || {};
       if (mediaAff.url) {
@@ -357,8 +365,16 @@
     if (tail) storeLine.appendChild(el("span", "deal-brand", " · " + tail));
     left.appendChild(storeLine);
     head.appendChild(left);
-    if (deal.period_short) {
+    // 사진이 없는 카드(과거 데이터 포함)나 사진을 불러오지 못한 카드는
+    // 예전처럼 헤드라인 옆에 같은 날짜 칩을 둡니다(폴백).
+    function putPeriodInHead() {
+      if (!deal.period_short || head.querySelector(".period")) return;
       head.appendChild(el("span", "period", deal.period_short));
+    }
+    if (deal.period_short && !media) putPeriodInHead();
+    if (media) {
+      var mediaImg = media.querySelector("img");
+      if (mediaImg) mediaImg.addEventListener("error", putPeriodInHead);
     }
     body.appendChild(head);
 
