@@ -1,9 +1,114 @@
 {
   "date": "2026-12-20",
-  "checked_at": "2026-12-20 06:00 KST",
-  "checked_by": "2026-12-20 05:55 아침 회차: 노션 2026-12-20 오전 6시 회차 할인 후보 3개(롯데마트 행복생생란·이마트 삼삼초월·에잇세컨즈) 중 이마트 삼삼초월은 12-18 점심, 에잇세컨즈는 12-17 점심과 중복이라 제외하고, 롯데마트 행복생생란은 전단 정리 블로그·요약 사이트 외에 롯데마트 공식 전단/앱 가격(5,990원)을 직접 확인하지 못해 제외했습니다. 대신 1차 출처로 가격·기간·조건이 확인되는 두 건을 새로 선정했습니다: 크리스피크림 도넛 공식 블로그의 홀리데이 프렌즈 더즌 롯데잇츠 쿠폰(26,000→21,000원 19.2%, ~12.20)과 파파이스 공식 이벤트 페이지의 루이 통 버거+루이 치킨휠레 버거 2종 7,900원(12.7~12.20). 두 건 모두 오늘 12월 20일 마감입니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 음식 이미지를 새로 만들어 사용했습니다.",
+  "checked_at": "2026-12-20 09:10 KST",
+  "checked_by": "2026-12-20 05:55 아침 회차: 노션 2026-12-20 오전 6시 회차 할인 후보 3개(롯데마트 행복생생란·이마트 삼삼초월·에잇세컨즈) 중 이마트 삼삼초월은 12-18 점심, 에잇세컨즈는 12-17 점심과 중복이라 제외하고, 롯데마트 행복생생란은 전단 정리 블로그·요약 사이트 외에 롯데마트 공식 전단/앱 가격(5,990원)을 직접 확인하지 못해 제외했습니다. 대신 1차 출처로 가격·기간·조건이 확인되는 두 건을 새로 선정했습니다: 크리스피크림 도넛 공식 블로그의 홀리데이 프렌즈 더즌 롯데잇츠 쿠폰(26,000→21,000원 19.2%, ~12.20)과 파파이스 공식 이벤트 페이지의 루이 통 버거+루이 치킨휠레 버거 2종 7,900원(12.7~12.20). 두 건 모두 오늘 12월 20일 마감입니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 음식 이미지를 새로 만들어 사용했습니다. 추가(2026-12-20 09:10 KST): 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 식품·생필품 8건(다우니 미스틱 리필 4.1L·크리넥스 울트라클린 4겹 30롤·신라면 120g 15개·곰곰 맥반석 구운란 15구·평창수 무라벨 생수 2L 24개·홈스타 락스와세제 3X 폼스프레이 900mL 2개·고산지 재배 당도선별 사과 1.5kg·아이깨끗해 핸드워시 순 파우더향 리필 450mL 3개)을 실제 상품 사진으로 반영했습니다. 사진은 전달된 212x212ex 썸네일 주소를 800x800ex 크기로 내려받아 패키지 표기를 한 장씩 눈으로 확인하고 1400×612 카드 비율로 여백 확장 처리했습니다. 쿠팡파트너스 링크 8개 모두 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 기존 크리스피크림·파파이스 2건은 그대로 두고, 새 8건을 위와 교차 배치했습니다(다우니→크리넥스→신라면→크리스피크림→곰곰 구운란→평창수→홈스타→파파이스→사과→아이깨끗해).",
   "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
   "deals": [
+    {
+      "id": "coupang-downy-hotel-mystique-refill",
+      "image": "assets/images/library/coupang-downy-hotel-mystique-refill.jpg",
+      "image_alt": "다우니 5성급 호텔 컬렉션 미스틱 초고농축 섬유유연제 4.1L 리필 파우치",
+      "store": "쿠팡",
+      "brand_line": "다우니 미스틱 리필",
+      "title": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스틱 리필, 4.1L, 1개",
+      "benefit": "17,900원",
+      "benefit_kind": "",
+      "glance": "22,900원 → 17,900원 (21%)",
+      "price_now": "17,900원",
+      "price_before": "22,900원",
+      "why": "다우니 5성급 HOTEL 컬렉션 미스틱 향의 초고농축 섬유유연제 4.1L 리필 1개 구성입니다. 건조기 사용 후에도 오래 지속되는 향을 담은 대용량 실속팩(기존 대비 5.8배 더 커진 용량)이라 빨래가 많은 집에 넉넉하게 쓰기 좋아요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxFlsgQw0",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxFlsgQw0",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxFlsgQw0",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/267412639637201-3ba7c867-7a4b-4a16-86ce-79e344486453.jpg)을 800x800ex 크기로 내려받아 확인 — 패키지에 '대용량 5.8배 더 커진 실속팩', '건조기 사용 후에도 오래오래 지속되는 향', 'Downy 5성급 HOTEL 컬렉션 미스틱', '초고농축' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxFlsgQw0 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 5,000/22,900=21.8% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "coupang-kleenex-ultraclean-4ply-30",
+      "image": "assets/images/library/coupang-kleenex-ultraclean-4ply-30.jpg",
+      "image_alt": "크리넥스 울트라클린 스트롱 4겹 고급롤화장지 25m 30롤 포장",
+      "store": "쿠팡",
+      "brand_line": "크리넥스 울트라클린",
+      "title": "크리넥스 4겹 천연펄프 울트라클린 고급롤화장지, 25m, 30개입, 1개",
+      "benefit": "17,180원",
+      "benefit_kind": "",
+      "glance": "22,900원 → 17,180원 (24%)",
+      "price_now": "17,180원",
+      "price_before": "22,900원",
+      "why": "크리넥스 울트라클린 스트롱 4겹 고급롤화장지 25m×30롤입니다. 도톰한 4겹 에어쿠션 엠보싱에 무형광 100% 천연펄프를 써 부드럽고, 물에 잘 풀려 아쿠아 사용도 가능해요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxHnnDPbw",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxHnnDPbw",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxHnnDPbw",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/7353963470973-6b9e0e2b-4f02-42ce-8898-63f42a38186b.png)을 800x800ex 크기로 내려받아 확인 — 패키지에 '크리넥스 울트라클린 스트롱 ULTRA CLEAN STRONG 4겹', '도톰한 4겹의 에어쿠션 엠보싱으로 깨끗한 마무리', '무형광 100% 천연펄프', '아쿠아 사용 가능', '원단 강도 99% UP', '4겹 30 ROLLS' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxHnnDPbw 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 5,720/22,900=25.0% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "coupang-shinramyun-120g-15",
+      "image": "assets/images/library/coupang-shinramyun-120g-15.jpg",
+      "image_alt": "농심 신라면 120g 5개입 3묶음, 총 15개",
+      "store": "쿠팡",
+      "brand_line": "신라면 15개",
+      "title": "신라면 120g, 15개",
+      "benefit": "11,110원",
+      "benefit_kind": "",
+      "glance": "12,440원 → 11,110원 (10%)",
+      "price_now": "11,110원",
+      "price_before": "12,440원",
+      "why": "농심 신라면 120g 5개입 묶음 3개, 총 15개 구성입니다. 매콤하고 얼큰한 국물로 꾸준히 사랑받는 스테디셀러 라면이라 집에 쟁여 두고 끓여 먹기 좋아요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxJxnO3zM",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxJxnO3zM",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxJxnO3zM",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/177371624961544-9c3eac69-bed3-43a1-b290-0ef01f5b134c.jpg)을 800x800ex 크기로 내려받아 확인 — 사진에 농심 신라면 120g 5개입 묶음 3개가 확인되어 총 15개 구성임을 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxJxnO3zM 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 1,330/12,440=10.7% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
     {
       "id": "krispykreme-holiday-friends-dozen",
       "image": "assets/images/library/krispykreme-holiday-dozen.jpg",
@@ -43,6 +148,111 @@
       }
     },
     {
+      "id": "coupang-gomgom-macbanseok-eggs-15",
+      "image": "assets/images/library/coupang-gomgom-macbanseok-eggs-15.jpg",
+      "image_alt": "곰곰 맥반석 구운란 15구 포장 용기",
+      "store": "쿠팡",
+      "brand_line": "곰곰 구운란 15구",
+      "title": "곰곰 맥반석 구운란, 15구, 1개",
+      "benefit": "7,090원",
+      "benefit_kind": "",
+      "glance": "7,990원 → 7,090원 (11%)",
+      "price_now": "7,090원",
+      "price_before": "7,990원",
+      "why": "곰곰 맥반석 구운란 15구(35g×15구, 525g) 구성입니다. 달걀 100% 국산으로 맥반석에서 구워내 폭신하고 고소한 맛이라 아침 식사나 간식으로 간편하게 챙겨 먹기 좋아요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxKBqoMSq",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxKBqoMSq",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxKBqoMSq",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/75313751686346-3073f2b3-0b15-45d2-9342-9ba8976263f5.jpg)을 800x800ex 크기로 내려받아 확인 — 패키지에 'gomegom 곰곰 맥반석 구운란', '폭신하고 고소해서 맛있는', '달걀 100% | 525 g(815 kcal / 35 g x 15구) | 서늘한 곳에 보관 | 국산', HACCP·15구 마크 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxKBqoMSq 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 900/7,990=11.3% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "coupang-pyeongchangsu-unlabeled-2l-24",
+      "image": "assets/images/library/coupang-pyeongchangsu-unlabeled-2l-24.jpg",
+      "image_alt": "강원 평창수 무라벨 생수 2L 24개 묶음",
+      "store": "쿠팡",
+      "brand_line": "평창수 생수 24개",
+      "title": "평창수 무라벨 생수, 2L, 24개",
+      "benefit": "13,090원",
+      "benefit_kind": "",
+      "glance": "21,200원 → 13,090원 (38%)",
+      "price_now": "13,090원",
+      "price_before": "21,200원",
+      "why": "강원도 평창에서 나오는 평창수 무라벨 먹는샘물 2L 24개 구성입니다. 라벨을 뗀 무라벨 PET병이라 분리배출이 간편하고, 2L 대용량이라 온 가족이 두고 마시기 좋아요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxL6JxBo4",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxL6JxBo4",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxL6JxBo4",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/459497738488671-4b23932d-51a4-449e-a8d8-548412b51aae.jpg)을 800x800ex 크기로 내려받아 확인 — 패키지에 '무라벨 낱개제품에 한함', '먹는샘물', '강원 평창수', '2L PET X 6개입', '24개', '강원도 평창군 봉평면 진조리222번지' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxL6JxBo4 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 8,110/21,200=38.3% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "coupang-homestar-bleach-cleaner-3x-2",
+      "image": "assets/images/library/coupang-homestar-bleach-cleaner-3x-2.jpg",
+      "image_alt": "홈스타 락스와세제 3X 폼스프레이 욕실청소용 900mL 2개",
+      "store": "쿠팡",
+      "brand_line": "홈스타 락스와세제",
+      "title": "홈스타 락스와세제 3X 폼스프레이 후로랄 욕실청소용, 900ml, 2개",
+      "benefit": "6,490원",
+      "benefit_kind": "",
+      "glance": "7,500원 → 6,490원 (13%)",
+      "price_now": "6,490원",
+      "price_before": "7,500원",
+      "why": "LG생활건강 홈스타 락스와세제 3X 폼스프레이 욕실청소용 900mL 2개 구성입니다. 99.99% 살균·세정 효과를 표기한 폼 타입 분무형에 세정성분을 3배 강화했고, 청소 후 후로랄 향이 남아요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxNdjk3XM",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxNdjk3XM",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxNdjk3XM",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/263898297285483-909859c8-18d8-45b7-96b6-0bf75f1f7abe.jpg)을 800x800ex 크기로 내려받아 확인 — 패키지에 'LG생활건강', '홈스타 락스와세제 3X 폼스프레이', '욕실청소용', '99.99% 살균 *세정 효과', '세정성분 3배', '후로랄', '900 mL', '어린이보호포장' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxNdjk3XM 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 1,010/7,500=13.5% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
       "id": "popeyes-louis-burger-duo-7900",
       "image": "assets/images/library/popeyes-louis-burger.jpg",
       "image_alt": "햇살 드는 창가 나무 식탁 위 접시에 놓인 치킨버거 두 개와 감자튀김 바구니",
@@ -77,6 +287,76 @@
         "http": 200,
         "at": "2026-12-20 06:00 KST",
         "evidence": "파파이스 공식 이벤트 페이지 '루이 통 버거+루이 치킨휠레 버거 2종 7,900원!' 원문 확인(2026-12-20 06:00 KST): 행사 적용 일자 2026-12-07(월)~2026-12-20(일), 행사 채널 매장식사·포장·앱(배달 제외), 루이 통 버거 + 루이 치킨휠레 버거 = 7,900원, 3천원 추가 시 케이준후라이M+탄산음료M 세트 UP, 재고 소진 시 조기 종료, 매장별 영업마감 시간 상이. 공식 페이지에는 단품 정가가 없어 정가 합계 13,700원은 루이 통 버거 7,800원·루이 치킨휠레 버거 5,900원을 안내한 2차 메뉴 가격 정리(루리웹 핫딜 2026.12.07·핫꿀딜·메뉴 가격표) 기준입니다. 할인율 42%는 (13,700-7,900)/13,700 계산값(42.3%)입니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 치킨버거 이미지를 새로 만들어 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-gosanji-apple-1-5kg",
+      "image": "assets/images/library/coupang-gosanji-apple-1-5kg.jpg",
+      "image_alt": "고산지 재배 당도선별 사과 1.5kg 봉지 포장",
+      "store": "쿠팡",
+      "brand_line": "고산지 당도선별 사과",
+      "title": "고산지 재배 당도선별 사과, 1.5kg(중과), 1봉",
+      "benefit": "10,890원",
+      "benefit_kind": "",
+      "glance": "23,900원 → 10,890원 (54%)",
+      "price_now": "10,890원",
+      "price_before": "23,900원",
+      "why": "경북 청송·봉화·안동 등 일교차가 큰 고산지에서 재배한 사과를 당도 선별해 1.5kg(중과) 1봉으로 담았습니다. 아삭함과 맛이 좋은 고랭지 사과라 식탁 위에 두고 하나씩 꺼내 먹기 좋아요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxOlc0S4G",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxOlc0S4G",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxOlc0S4G",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2881650750369639-7474526b-53d8-4924-92b7-eede329c178c.jpg)을 800x800ex 크기로 내려받아 확인 — 패키지에 'PREMIUM SWEET Fresh Apple', '고산지 재배 당도선별 사과', '사과의 유명산지인 경북 청송, 봉화, 안동 등 일교차가 큰 고랭지에서 재배하여 아삭함과 맛이 우수합니다', '1.5 kg' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxOlc0S4G 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 13,010/23,900=54.4% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "coupang-ikekkushae-powder-handwash-3",
+      "image": "assets/images/library/coupang-ikekkushae-powder-handwash-3.jpg",
+      "image_alt": "아이깨끗해 핸드워시 순 파우더향 리필 450mL 3개",
+      "store": "쿠팡",
+      "brand_line": "아이깨끗해 핸드워시",
+      "title": "아이깨끗해 핸드워시 순 파우더향 리필용, 450ml, 3개",
+      "benefit": "7,980원",
+      "benefit_kind": "",
+      "glance": "10,500원 → 7,980원 (24%)",
+      "price_now": "7,980원",
+      "price_before": "10,500원",
+      "why": "LION 아이깨끗해 핸드워시 순 파우더향 리필 450mL 3개 구성입니다. 항균 99.9%와 피부 저자극을 표기한 순한 핸드워시에 보솜보솜 파우더향이 어우러져, 전용 용기에 덜어 쓰는 리필형이라 오래 넉넉하게 쓸 수 있어요.",
+      "conditions": [
+        "12월 20일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jCxPuMqf00",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jCxPuMqf00",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jCxPuMqf00",
+        "http": 200,
+        "at": "2026-12-20 09:10 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-20 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/792324356323897-387e9c80-2bca-40af-95f6-8487331a8083.png)을 800x800ex 크기로 내려받아 확인 — 패키지에 'LION', '아이깨끗해 Hand Soap 순', '항균 99.9%', '피부 저자극', '보솜보솜 파우더향', '450 mL', '반드시 전용 용기에 덜어서 사용해 주십시오' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jCxPuMqf00 는 'Deeplink Redirect' 안내 페이지만 열려(HTTP 200) 상품 상세는 접근이 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 2,520/10,500=24.0% 계산값을 쿠팡 표기처럼 내림한 값입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 여백 확장 처리해 저장했습니다."
       }
     }
   ]
