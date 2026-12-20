@@ -768,8 +768,30 @@
      · 'today-brief-YYYY-MM-DD' — 한국 시간(KST) 자정마다 새 키로 초기화되는 오늘 방문자.
      · 'today-brief-total' — 2026-12-18 집계 시작 시점의 오늘 수치에서 이어 쌓는 누적 방문자.
      · 같은 탭 세션에서 새로고침해도 sessionStorage 때문에 각 키가 중복으로 오르지 않습니다.
+     · 자동화 브라우저(navigator.webdriver === true)나 미리보기 주소(?preview=1, ?no_count=1)에서는
+       /hit로 세지 않고 /get으로 현재 숫자만 읽어 표시합니다(숫자가 1도 오르지 않음).
      · 실패하면 숫자를 지어내지 않고 그 항목만 숨깁니다(하나만 성공하면 그것만 표시). */
   var VISIT_NAMESPACE = "today-brief-t2z44f9pmd";
+  var ABACUS_BASE = "https://abacus.jasoncameron.dev/";
+
+  // 자동화(Playwright 등)이거나 미리보기·검증용 주소면 방문자 수를 올리지 않습니다.
+  function isNoCountVisit() {
+    try {
+      if (navigator.webdriver === true) return true;
+    } catch (e) {
+      /* navigator를 못 읽으면 아래 주소 검사로 이어갑니다 */
+    }
+    try {
+      var search = location.search || "";
+      if (typeof URLSearchParams === "function") {
+        var q = new URLSearchParams(search);
+        return q.get("preview") === "1" || q.get("no_count") === "1";
+      }
+      return /[?&](preview|no_count)=1(&|$)/.test(search);
+    } catch (e) {
+      return false;
+    }
+  }
 
   function kstDateKey() {
     try {
@@ -793,16 +815,20 @@
   }
 
   // 한 키를 세션당 한 번만 올리고, 화면에 쓸 숫자를 돌려줍니다(실패하면 null).
+  // 집계 제외 대상(자동화·미리보기)은 /get으로 읽기만 하고 sessionStorage에도 쓰지 않습니다.
   function countVisit(job) {
     return new Promise(function (resolve) {
-      try {
-        var saved = window.sessionStorage.getItem(job.store);
-        if (saved && /^\d+$/.test(saved)) {
-          resolve(Number(saved));
-          return;
+      var noCount = isNoCountVisit();
+      if (!noCount) {
+        try {
+          var saved = window.sessionStorage.getItem(job.store);
+          if (saved && /^\d+$/.test(saved)) {
+            resolve(Number(saved));
+            return;
+          }
+        } catch (e) {
+          /* sessionStorage를 못 쓰면 이번 방문에서 한 번 집계합니다 */
         }
-      } catch (e) {
-        /* sessionStorage를 못 쓰면 이번 방문에서 한 번 집계합니다 */
       }
       if (typeof fetch !== "function" || typeof AbortController === "undefined") {
         resolve(null);
@@ -813,7 +839,8 @@
         ctrl.abort();
       }, 7000);
       fetch(
-        "https://abacus.jasoncameron.dev/hit/" +
+        ABACUS_BASE +
+          (noCount ? "get/" : "hit/") +
           encodeURIComponent(VISIT_NAMESPACE) +
           "/" +
           encodeURIComponent(job.counter),
@@ -828,10 +855,12 @@
           var value = data ? Number(data.value) : NaN;
           if (!isFinite(value) || value < 1) throw new Error("invalid count");
           value = Math.floor(value);
-          try {
-            window.sessionStorage.setItem(job.store, String(value));
-          } catch (e) {
-            /* 저장 실패해도 표시는 그대로 */
+          if (!noCount) {
+            try {
+              window.sessionStorage.setItem(job.store, String(value));
+            } catch (e) {
+              /* 저장 실패해도 표시는 그대로 */
+            }
           }
           resolve(value);
         })
