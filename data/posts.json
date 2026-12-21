@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-21 11:07 KST",
+  "updated_at": "2026-12-21 11:25 KST",
   "days": [
     {
       "date": "2026-12-21",
       "date_label": "2026년 12월 21일 월요일",
       "reference_time": "2026-12-21 10:25 KST",
-      "checked_at": "2026-12-21 11:07 KST",
+      "checked_at": "2026-12-21 11:25 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -243,6 +243,138 @@
         }
       ],
       "deals": [
+        {
+          "id": "musinsa-used-festival-garage-sale-2026",
+          "image": "assets/images/library/musinsa-winter-fashion.jpg",
+          "image_alt": "햇살 드는 밝은 매장에 걸린 겨울 코트와 패딩",
+          "store": "무신사 유즈드",
+          "brand_line": "무신사 유즈드 · 유즈드 페스티벌 개러지 세일",
+          "title": "무신사 유즈드\n개러지 세일",
+          "benefit": "최대 90% 할인",
+          "benefit_kind": "",
+          "glance": "최대 90% 할인",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.21 11:00 ~ 12.30 11:00 · 무신사 유즈드",
+          "period_short": "12.30까지",
+          "why": "무신사가 12월 21일 오전 11시부터 30일 오전 11시까지 '무신사 유즈드 페스티벌'을 열고, 9개 브랜드의 이월·역시즌 재고를 판매하는 '유즈드 개러지 세일'을 처음 진행합니다. 매일 오후 5시 한 브랜드씩 판매를 시작하며 정가 대비 최대 90% 할인합니다.",
+          "conditions": [
+            "12.21 11:00~12.30 11:00 · 9개 브랜드 참여 · 매일 오후 5시 한 브랜드씩 순차 오픈",
+            "정가 대비 최대 90% 할인(이월·역시즌 재고) · 매일 오전 11시 선착순 1만원 쿠폰",
+            "오전 11시·오후 5시 9,900원 선착순 특가 · 첫 구매 50% 쿠폰 · 3개 이상 10만원 이상 구매 시 1만원 쿠폰"
+          ],
+          "link": "https://corp.musinsa.com/newsroom/press/detail/1799",
+          "link_label": "무신사 뉴스룸 보도자료 보기",
+          "link_note": "무신사 공식 뉴스룸 보도자료로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#1F2937",
+          "verified": {
+            "at": "2026-12-21 10:40 KST"
+          }
+        },
+        {
+          "id": "lottemart-zeta-monthly-2026-12",
+          "image": "assets/images/library/lottemart-zeta-hanwoo.jpg",
+          "image_alt": "햇살 드는 창가 도마 위의 한우 등심 스테이크",
+          "store": "롯데마트 제타",
+          "brand_line": "롯데마트 제타 · 12월 월간제타",
+          "title": "롯데마트 제타\n12월 월간제타",
+          "benefit": "최대 50% 할인",
+          "benefit_kind": "",
+          "glance": "최대 50% 할인",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.21 ~ 12.23 · 롯데마트 제타(온라인 전용)",
+          "period_short": "12.23까지",
+          "why": "롯데마트 온라인 그로서리 플랫폼 '롯데마트 제타'가 12월 21일부터 23일까지 3일간 올해 마지막 '월간제타'를 진행합니다. 한우 등심 구이·스테이크는 행사카드 결제 시 50% 할인, 정다운 북경식 오리구이(400g)는 엘포인트 회원 반값입니다.",
+          "conditions": [
+            "온라인 전용 행사(롯데마트 제타) · 12.21~12.23 3일간",
+            "한우 등심·스테이크 행사카드 50% · 정다운 북경식 오리구이(400g) 엘포인트 50% · 팩 딸기 2개 이상 각 2,000원 할인 · 세제류 최대 50%",
+            "할인코드 zetta12 7만원 이상 10%(최대 1만원) · 네이버페이·엘페이 10만원 이상 결제 시 5,000원 추가 · 첫 구매 고객 인기 300종 중 1개 반값"
+          ],
+          "link": "https://www.viva100.com/article/20261221500040",
+          "link_label": "브릿지경제 보도 보기",
+          "link_note": "롯데마트 제타 월간제타 보도로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#E60013",
+          "verified": {
+            "at": "2026-12-21 10:40 KST"
+          }
+        },
+        {
+          "id": "emart-ssg-seollal-giftset-2026",
+          "image": "assets/images/library/emart-ssg-seollal-giftset-2026.jpg",
+          "image_alt": "햇살 드는 매장에 진열된 과일 선물세트와 리본 포장 선물 상자",
+          "store": "이마트 · SSG닷컴",
+          "brand_line": "이마트·SSG닷컴 설 선물세트 · 2027년 사전예약",
+          "title": "이마트·SSG닷컴\n2027 설 선물세트 사전예약",
+          "benefit": "최대 50% 할인",
+          "benefit_kind": "",
+          "glance": "최대 50% 할인",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.17 ~ 2027.1.27 · 이마트·SSG닷컴",
+          "period_short": "01.27까지",
+          "why": "이마트와 SSG닷컴이 12월 17일부터 내년 1월 27일까지 42일간 2027년 설 선물세트 사전예약을 진행합니다. 행사카드 결제 시 상품별 최대 50% 할인되고 구매 금액대별 상품권·SSG머니 혜택도 제공됩니다.",
+          "conditions": [
+            "행사카드 결제 시 상품별 최대 50% 할인 · 사전예약 2026.12.17~2027.1.27",
+            "이마트 구매 금액대별 신세계상품권 최대 600만원 (1월 15일까지 최대 12%, 이후 8%·5%)",
+            "SSG닷컴 구매 금액대별 SSG머니 최대 120만원 적립 · 대상 상품·카드 조건 확인"
+          ],
+          "link": "https://www.shinsegaegroupnewsroom.com/e-mart-pre-orders-for-lunar-new-year-gift-sets-2/",
+          "link_label": "신세계그룹 뉴스룸 보도자료 보기",
+          "link_note": "신세계그룹 공식 뉴스룸 보도자료로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#D9492F",
+          "verified": {
+            "at": "2026-12-21 06:00 KST"
+          }
+        },
+        {
+          "id": "amore-winter-sale-festa-2026",
+          "image": "assets/images/library/amore-winter-sale-festa-2026.jpg",
+          "image_alt": "햇살 드는 밝은 화장대 위의 화장품병과 리본 선물상자",
+          "store": "아모레몰",
+          "brand_line": "아모레몰 · 2026 Winter 아모레 세일 페스타",
+          "title": "아모레몰 2026 Winter\n아모레 세일 페스타",
+          "benefit": "쿠폰 최대 25%",
+          "benefit_kind": "",
+          "glance": "아세페 쿠폰 최대 25%",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.7 ~ 12.22 · 아모레몰 공식 기획전",
+          "period_short": "12.22까지",
+          "why": "아모레몰이 12월 7일부터 22일까지 '2026 Winter 아모레 세일 페스타'를 진행합니다. 매일 4종 쿠폰팩으로 최대 25% 할인되고 토스페이·국민카드 결제 할인도 받을 수 있습니다.",
+          "conditions": [
+            "기간 2026.12.7~12.22 · 아모레몰 공식 기획전",
+            "쿠폰팩: 20만원 이상 25% · 10만원 이상 20% · 7만원 이상 15% · 5만원 이상 10%",
+            "토스페이 15만원 이상 결제 시 7천원 · 국민카드 8만원 이상 결제 시 7천원 할인"
+          ],
+          "link": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15274",
+          "link_label": "아모레몰 공식 기획전 보기",
+          "link_note": "아모레몰 공식 행사 페이지로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#E0457B",
+          "verified": {
+            "at": "2026-12-21 06:00 KST"
+          }
+        },
         {
           "id": "coupang-comet-premium-soft-tissue-280x6",
           "image": "assets/images/library/coupang-comet-premium-soft-tissue-280x6.jpg",
@@ -516,138 +648,6 @@
           }
         },
         {
-          "id": "musinsa-used-festival-garage-sale-2026",
-          "image": "assets/images/library/musinsa-winter-fashion.jpg",
-          "image_alt": "햇살 드는 밝은 매장에 걸린 겨울 코트와 패딩",
-          "store": "무신사 유즈드",
-          "brand_line": "무신사 유즈드 · 유즈드 페스티벌 개러지 세일",
-          "title": "무신사 유즈드\n개러지 세일",
-          "benefit": "최대 90% 할인",
-          "benefit_kind": "",
-          "glance": "최대 90% 할인",
-          "price_now": "",
-          "price_before": "",
-          "price_note": "",
-          "period": "12.21 11:00 ~ 12.30 11:00 · 무신사 유즈드",
-          "period_short": "12.30까지",
-          "why": "무신사가 12월 21일 오전 11시부터 30일 오전 11시까지 '무신사 유즈드 페스티벌'을 열고, 9개 브랜드의 이월·역시즌 재고를 판매하는 '유즈드 개러지 세일'을 처음 진행합니다. 매일 오후 5시 한 브랜드씩 판매를 시작하며 정가 대비 최대 90% 할인합니다.",
-          "conditions": [
-            "12.21 11:00~12.30 11:00 · 9개 브랜드 참여 · 매일 오후 5시 한 브랜드씩 순차 오픈",
-            "정가 대비 최대 90% 할인(이월·역시즌 재고) · 매일 오전 11시 선착순 1만원 쿠폰",
-            "오전 11시·오후 5시 9,900원 선착순 특가 · 첫 구매 50% 쿠폰 · 3개 이상 10만원 이상 구매 시 1만원 쿠폰"
-          ],
-          "link": "https://corp.musinsa.com/newsroom/press/detail/1799",
-          "link_label": "무신사 뉴스룸 보도자료 보기",
-          "link_note": "무신사 공식 뉴스룸 보도자료로 이동",
-          "affiliate": {
-            "provider": null,
-            "url": null
-          },
-          "accent": "#1F2937",
-          "verified": {
-            "at": "2026-12-21 10:40 KST"
-          }
-        },
-        {
-          "id": "lottemart-zeta-monthly-2026-12",
-          "image": "assets/images/library/lottemart-zeta-hanwoo.jpg",
-          "image_alt": "햇살 드는 창가 도마 위의 한우 등심 스테이크",
-          "store": "롯데마트 제타",
-          "brand_line": "롯데마트 제타 · 12월 월간제타",
-          "title": "롯데마트 제타\n12월 월간제타",
-          "benefit": "최대 50% 할인",
-          "benefit_kind": "",
-          "glance": "최대 50% 할인",
-          "price_now": "",
-          "price_before": "",
-          "price_note": "",
-          "period": "12.21 ~ 12.23 · 롯데마트 제타(온라인 전용)",
-          "period_short": "12.23까지",
-          "why": "롯데마트 온라인 그로서리 플랫폼 '롯데마트 제타'가 12월 21일부터 23일까지 3일간 올해 마지막 '월간제타'를 진행합니다. 한우 등심 구이·스테이크는 행사카드 결제 시 50% 할인, 정다운 북경식 오리구이(400g)는 엘포인트 회원 반값입니다.",
-          "conditions": [
-            "온라인 전용 행사(롯데마트 제타) · 12.21~12.23 3일간",
-            "한우 등심·스테이크 행사카드 50% · 정다운 북경식 오리구이(400g) 엘포인트 50% · 팩 딸기 2개 이상 각 2,000원 할인 · 세제류 최대 50%",
-            "할인코드 zetta12 7만원 이상 10%(최대 1만원) · 네이버페이·엘페이 10만원 이상 결제 시 5,000원 추가 · 첫 구매 고객 인기 300종 중 1개 반값"
-          ],
-          "link": "https://www.viva100.com/article/20261221500040",
-          "link_label": "브릿지경제 보도 보기",
-          "link_note": "롯데마트 제타 월간제타 보도로 이동",
-          "affiliate": {
-            "provider": null,
-            "url": null
-          },
-          "accent": "#E60013",
-          "verified": {
-            "at": "2026-12-21 10:40 KST"
-          }
-        },
-        {
-          "id": "emart-ssg-seollal-giftset-2026",
-          "image": "assets/images/library/emart-ssg-seollal-giftset-2026.jpg",
-          "image_alt": "햇살 드는 매장에 진열된 과일 선물세트와 리본 포장 선물 상자",
-          "store": "이마트 · SSG닷컴",
-          "brand_line": "이마트·SSG닷컴 설 선물세트 · 2027년 사전예약",
-          "title": "이마트·SSG닷컴\n2027 설 선물세트 사전예약",
-          "benefit": "최대 50% 할인",
-          "benefit_kind": "",
-          "glance": "최대 50% 할인",
-          "price_now": "",
-          "price_before": "",
-          "price_note": "",
-          "period": "12.17 ~ 2027.1.27 · 이마트·SSG닷컴",
-          "period_short": "01.27까지",
-          "why": "이마트와 SSG닷컴이 12월 17일부터 내년 1월 27일까지 42일간 2027년 설 선물세트 사전예약을 진행합니다. 행사카드 결제 시 상품별 최대 50% 할인되고 구매 금액대별 상품권·SSG머니 혜택도 제공됩니다.",
-          "conditions": [
-            "행사카드 결제 시 상품별 최대 50% 할인 · 사전예약 2026.12.17~2027.1.27",
-            "이마트 구매 금액대별 신세계상품권 최대 600만원 (1월 15일까지 최대 12%, 이후 8%·5%)",
-            "SSG닷컴 구매 금액대별 SSG머니 최대 120만원 적립 · 대상 상품·카드 조건 확인"
-          ],
-          "link": "https://www.shinsegaegroupnewsroom.com/e-mart-pre-orders-for-lunar-new-year-gift-sets-2/",
-          "link_label": "신세계그룹 뉴스룸 보도자료 보기",
-          "link_note": "신세계그룹 공식 뉴스룸 보도자료로 이동",
-          "affiliate": {
-            "provider": null,
-            "url": null
-          },
-          "accent": "#D9492F",
-          "verified": {
-            "at": "2026-12-21 06:00 KST"
-          }
-        },
-        {
-          "id": "coupang-highmoon-protein-balance-active-250ml18",
-          "image": "assets/images/library/coupang-highmoon-protein-balance-active-250ml18.jpg",
-          "image_alt": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개입 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개",
-          "title": "하이뮨 프로틴 밸런스 액티브 오리지널,\n250ml, 18개",
-          "benefit": "23,240원",
-          "benefit_kind": "",
-          "glance": "28,000원 → 23,240원 (17%)",
-          "price_now": "23,240원",
-          "price_before": "28,000원",
-          "period": "12.21 · 쿠팡 골드박스 특가",
-          "period_short": "오늘 자정까지",
-          "why": "하이뮨 프로틴 밸런스 액티브 오리지널은 한 팩(250ml)에 단백질 20g을 담은 고단백 단백질 음료로, 18팩 묶음 구성입니다. 출근길이나 운동 후 간편하게 한 팩씩 챙겨 마시기 좋아요.",
-          "conditions": [
-            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jEcCbO6ymO",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcCbO6ymO",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
-          "verified": {
-            "at": "2026-12-21 07:30 KST"
-          }
-        },
-        {
           "id": "toss-dongwon-spring-water-2l6",
           "image": "images/2026-12-21/deal-toss-dongwon-spring-water-2l6.jpg",
           "image_alt": "동원샘물 생수 2L 6개 제품 사진",
@@ -683,96 +683,30 @@
           }
         },
         {
-          "id": "coupang-comet-cozy-powder-tissue-30m30",
-          "image": "assets/images/library/coupang-comet-cozy-powder-tissue-30m30.jpg",
-          "image_alt": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지 30롤 제품 사진",
+          "id": "coupang-highmoon-protein-balance-active-250ml18",
+          "image": "assets/images/library/coupang-highmoon-protein-balance-active-250ml18.jpg",
+          "image_alt": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개입 제품 사진",
           "store": "쿠팡",
-          "brand_line": "코멧 코지 파우더 3겹 화장지 30m 30롤",
-          "title": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지,\n30m, 30롤, 1개",
-          "benefit": "10,280원",
+          "brand_line": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개",
+          "title": "하이뮨 프로틴 밸런스 액티브 오리지널,\n250ml, 18개",
+          "benefit": "23,240원",
           "benefit_kind": "",
-          "glance": "15,000원 → 10,280원 (31%)",
-          "price_now": "10,280원",
-          "price_before": "15,000원",
+          "glance": "28,000원 → 23,240원 (17%)",
+          "price_now": "23,240원",
+          "price_before": "28,000원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "코멧 코지 파우더 화장지는 도톰한 3겹 천연펄프에 부드러운 파우더 촉감을 살린 롤화장지입니다. 30m 30롤 구성이라 욕실·거실에 두고 오래 쓰기 좋은 실속형이에요.",
+          "why": "하이뮨 프로틴 밸런스 액티브 오리지널은 한 팩(250ml)에 단백질 20g을 담은 고단백 단백질 음료로, 18팩 묶음 구성입니다. 출근길이나 운동 후 간편하게 한 팩씩 챙겨 마시기 좋아요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcEJDCg9t",
+          "link": "https://link.coupang.com/a/jEcCbO6ymO",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcEJDCg9t",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
-          "verified": {
-            "at": "2026-12-21 07:30 KST"
-          }
-        },
-        {
-          "id": "amore-winter-sale-festa-2026",
-          "image": "assets/images/library/amore-winter-sale-festa-2026.jpg",
-          "image_alt": "햇살 드는 밝은 화장대 위의 화장품병과 리본 선물상자",
-          "store": "아모레몰",
-          "brand_line": "아모레몰 · 2026 Winter 아모레 세일 페스타",
-          "title": "아모레몰 2026 Winter\n아모레 세일 페스타",
-          "benefit": "쿠폰 최대 25%",
-          "benefit_kind": "",
-          "glance": "아세페 쿠폰 최대 25%",
-          "price_now": "",
-          "price_before": "",
-          "price_note": "",
-          "period": "12.7 ~ 12.22 · 아모레몰 공식 기획전",
-          "period_short": "12.22까지",
-          "why": "아모레몰이 12월 7일부터 22일까지 '2026 Winter 아모레 세일 페스타'를 진행합니다. 매일 4종 쿠폰팩으로 최대 25% 할인되고 토스페이·국민카드 결제 할인도 받을 수 있습니다.",
-          "conditions": [
-            "기간 2026.12.7~12.22 · 아모레몰 공식 기획전",
-            "쿠폰팩: 20만원 이상 25% · 10만원 이상 20% · 7만원 이상 15% · 5만원 이상 10%",
-            "토스페이 15만원 이상 결제 시 7천원 · 국민카드 8만원 이상 결제 시 7천원 할인"
-          ],
-          "link": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15274",
-          "link_label": "아모레몰 공식 기획전 보기",
-          "link_note": "아모레몰 공식 행사 페이지로 이동",
-          "affiliate": {
-            "provider": null,
-            "url": null
-          },
-          "accent": "#E0457B",
-          "verified": {
-            "at": "2026-12-21 06:00 KST"
-          }
-        },
-        {
-          "id": "coupang-gomgom-sousvide-eggs-15",
-          "image": "assets/images/library/coupang-gomgom-sousvide-eggs-15.jpg",
-          "image_alt": "곰곰 촉촉 반숙란 15구 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "곰곰 촉촉 반숙란 15구",
-          "title": "곰곰 촉촉 반숙란 (냉장),\n15구, 1개",
-          "benefit": "8,390원",
-          "benefit_kind": "",
-          "glance": "10,990원 → 8,390원 (24%)",
-          "price_now": "8,390원",
-          "price_before": "10,990원",
-          "period": "12.21 · 쿠팡 골드박스 특가",
-          "period_short": "오늘 자정까지",
-          "why": "곰곰 촉촉 반숙란은 노른자가 촉촉하게 익은 반숙란을 15구 팩에 담은 냉장 간편식입니다. 껍질을 벗겨 바로 먹거나 라면·덮밥·샐러드 토핑으로 활용하기 좋아요.",
-          "conditions": [
-            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jEcHxYtLZQ",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcHxYtLZQ",
+            "url": "https://link.coupang.com/a/jEcCbO6ymO",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -817,30 +751,30 @@
           }
         },
         {
-          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g64",
-          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g64.jpg",
-          "image_alt": "곰곰 광천 도시락김 5g 64개입 제품 사진",
+          "id": "coupang-comet-cozy-powder-tissue-30m30",
+          "image": "assets/images/library/coupang-comet-cozy-powder-tissue-30m30.jpg",
+          "image_alt": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지 30롤 제품 사진",
           "store": "쿠팡",
-          "brand_line": "곰곰 광천 도시락김 5g 64봉",
-          "title": "곰곰 광천 도시락김,\n5g, 64개",
-          "benefit": "18,960원",
+          "brand_line": "코멧 코지 파우더 3겹 화장지 30m 30롤",
+          "title": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지,\n30m, 30롤, 1개",
+          "benefit": "10,280원",
           "benefit_kind": "",
-          "glance": "20,000원 → 18,960원 (5%)",
-          "price_now": "18,960원",
-          "price_before": "20,000원",
+          "glance": "15,000원 → 10,280원 (31%)",
+          "price_now": "10,280원",
+          "price_before": "15,000원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "곰곰 광천 도시락김은 국내산 김을 바삭하게 구워낸 소포장 도시락김으로, 5g 64봉 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
+          "why": "코멧 코지 파우더 화장지는 도톰한 3겹 천연펄프에 부드러운 파우더 촉감을 살린 롤화장지입니다. 30m 30롤 구성이라 욕실·거실에 두고 오래 쓰기 좋은 실속형이에요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcJMCJOBU",
+          "link": "https://link.coupang.com/a/jEcEJDCg9t",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcJMCJOBU",
+            "url": "https://link.coupang.com/a/jEcEJDCg9t",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -885,6 +819,39 @@
           }
         },
         {
+          "id": "coupang-gomgom-sousvide-eggs-15",
+          "image": "assets/images/library/coupang-gomgom-sousvide-eggs-15.jpg",
+          "image_alt": "곰곰 촉촉 반숙란 15구 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 촉촉 반숙란 15구",
+          "title": "곰곰 촉촉 반숙란 (냉장),\n15구, 1개",
+          "benefit": "8,390원",
+          "benefit_kind": "",
+          "glance": "10,990원 → 8,390원 (24%)",
+          "price_now": "8,390원",
+          "price_before": "10,990원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 촉촉 반숙란은 노른자가 촉촉하게 익은 반숙란을 15구 팩에 담은 냉장 간편식입니다. 껍질을 벗겨 바로 먹거나 라면·덮밥·샐러드 토핑으로 활용하기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcHxYtLZQ",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcHxYtLZQ",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 07:30 KST"
+          }
+        },
+        {
           "id": "toss-cheongsong-apple-3kg",
           "image": "images/2026-12-21/deal-toss-cheongsong-apple-3kg.jpg",
           "image_alt": "한입과득 청송 부사사과 가정용 3kg 1박스 제품 사진",
@@ -918,11 +885,44 @@
           "verified": {
             "at": "2026-12-21 06:30 KST"
           }
+        },
+        {
+          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g64",
+          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g64.jpg",
+          "image_alt": "곰곰 광천 도시락김 5g 64개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 광천 도시락김 5g 64봉",
+          "title": "곰곰 광천 도시락김,\n5g, 64개",
+          "benefit": "18,960원",
+          "benefit_kind": "",
+          "glance": "20,000원 → 18,960원 (5%)",
+          "price_now": "18,960원",
+          "price_before": "20,000원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 광천 도시락김은 국내산 김을 바삭하게 구워낸 소포장 도시락김으로, 5g 64봉 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcJMCJOBU",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcJMCJOBU",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 07:30 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-21 11:10 KST",
+        "checked_at": "2026-12-21 11:25 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
