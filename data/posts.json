@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-21 10:43 KST",
+  "updated_at": "2026-12-21 11:07 KST",
   "days": [
     {
       "date": "2026-12-21",
       "date_label": "2026년 12월 21일 월요일",
       "reference_time": "2026-12-21 10:25 KST",
-      "checked_at": "2026-12-21 10:43 KST",
+      "checked_at": "2026-12-21 11:07 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -243,6 +243,278 @@
         }
       ],
       "deals": [
+        {
+          "id": "coupang-comet-premium-soft-tissue-280x6",
+          "image": "assets/images/library/coupang-comet-premium-soft-tissue-280x6.jpg",
+          "image_alt": "코멧 프리미엄 부드러운 천연펄프 미용티슈 280매 6개입 포장 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 프리미엄 미용티슈 280매 6개",
+          "title": "코멧 프리미엄 부드러운 천연펄프 미용티슈,\n280매, 6개",
+          "benefit": "8,470원",
+          "benefit_kind": "",
+          "glance": "14,900원 → 8,470원 (43%)",
+          "price_now": "8,470원",
+          "price_before": "14,900원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 프리미엄 부드러운 천연펄프 미용티슈는 280매입 미용티슈 6박스 구성입니다. 천연펄프 원단이라 얼굴·손 주변에 부드럽게 쓰기 좋고, 선인장 일러스트가 들어간 3색 박스라 욕실·거실·차 안에 두고 꺼내 쓰기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcLVuqGse",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcLVuqGse",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "toss-spaceman-pajama-3pcs-free",
+          "image": "images/2026-12-21/deal-toss-spaceman-pajama-3pcs-free.jpg",
+          "image_alt": "3피스 우주인 잠옷 세트 원컬러 FREE 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "3피스 우주인 잠옷 세트 원컬러 FREE",
+          "title": "3피스 우주인 잠옷 세트\n원컬러 FREE 1개",
+          "benefit": "8,400원 (74% 할인)",
+          "benefit_kind": "",
+          "glance": "32,900원 → 8,400원 (74%) · 선착순 특가",
+          "price_now": "8,400원",
+          "price_before": "32,900원",
+          "price_note": "",
+          "period": "~12.21 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 3피스 우주인 잠옷 세트(원컬러, FREE, 1개)를 32,900원에서 8,400원(74% 할인)에 판매합니다. 초록 우주인 캐릭터 프린트가 들어간 반팔 셔츠형 상의와 바지를 포함한 3피스 홈웨어 세트이며 무료배송, 하루 최대 1개까지 구매할 수 있습니다.",
+          "conditions": [
+            "무료배송 · 하루 최대 1개 구매 가능 (토스 앱 기준)",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 21일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/R6bCQA89",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/R6bCQA89",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "coupang-almond-breeze-unsweet-190ml24",
+          "image": "assets/images/library/coupang-almond-breeze-unsweet-190ml24.jpg",
+          "image_alt": "아몬드브리즈 언스위트 190ml 24개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "아몬드브리즈 언스위트 190ml 24개",
+          "title": "아몬드브리즈 언스위트,\n190ml, 24개",
+          "benefit": "14,310원",
+          "benefit_kind": "",
+          "glance": "26,400원 → 14,310원 (45%)",
+          "price_now": "14,310원",
+          "price_before": "26,400원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "블루다이아몬드 아몬드브리즈 언스위트는 아몬드액 95%를 담은 190ml 팩 24개 구성입니다. 당 0g(ZERO Sugar)에 한 팩 30kcal라 부담 없이 마시기 좋고, 무당 타입이라 그대로 마시거나 커피·시리얼에 곁들이기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcNaWgXBI",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcNaWgXBI",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "toss-hanyeji-perni-toilet-paper-30m30roll",
+          "image": "images/2026-12-21/deal-toss-hanyeji-perni-toilet-paper-30m30roll.jpg",
+          "image_alt": "한예지 페르니 도톰 순수 3겹 화장지 30m 30롤입 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "한예지 페르니 도톰 순수 3겹 화장지 30m 30롤",
+          "title": "한예지 페르니 도톰 순수 3겹 화장지\n30m 30롤입 1개",
+          "benefit": "11,000원 (55% 할인)",
+          "benefit_kind": "",
+          "glance": "24,900원 → 11,000원 (55%) · 선착순 특가",
+          "price_now": "11,000원",
+          "price_before": "24,900원",
+          "price_note": "",
+          "period": "~12.21 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 한예지 페르니 도톰 순수 3겹 화장지(30m, 30롤입, 1개)를 24,900원에서 11,000원(55% 할인)에 판매합니다. 10m당 123원이며 도톰한 3겹 원단에 꽃무늬 포장을 입힌 30롤 대용량 구성이라 무료배송, 하루 최대 1개까지 구매할 수 있습니다.",
+          "conditions": [
+            "무료배송 · 하루 최대 1개 구매 가능 (토스 앱 기준)",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 21일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/1lwZ66Nr",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/1lwZ66Nr",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "coupang-tamsa-haedalbyeol-papercup-185ml2000",
+          "image": "assets/images/library/coupang-tamsa-haedalbyeol-papercup-185ml2000.jpg",
+          "image_alt": "탐사 해달별 종이컵 185ml 2000개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "탐사 해달별 종이컵 185ml 2000개",
+          "title": "탐사 해달별 종이컵 185ml,\n1개, 2000개입",
+          "benefit": "19,990원",
+          "benefit_kind": "",
+          "glance": "34,900원 → 19,990원 (42%)",
+          "price_now": "19,990원",
+          "price_before": "34,900원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "탐사 해달별 종이컵은 웃는 해·달·별 캐릭터가 그려진 185ml 종이컵 2,000개입 대용량 구성입니다. 손님이 많은 모임·매장·사무실에서 부담 없이 꺼내 쓰기 좋고, 2,000개가 한 번에 들어와 자주 사러 가지 않아도 돼요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcPDozo16",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcPDozo16",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "toss-billis-home-perfect-capsule-detergent-100x2",
+          "image": "images/2026-12-21/deal-toss-billis-home-perfect-capsule-detergent-100x2.jpg",
+          "image_alt": "빌리스 홈 퍼펙트 듀얼 클린 캡슐세제 플로럴 8g 100개입 2개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "빌리스 홈 퍼펙트 듀얼 클린 캡슐세제 100개입 2개",
+          "title": "빌리스 홈 퍼펙트 듀얼 클린\n캡슐세제 플로럴 8g 100개입 2개",
+          "benefit": "10,700원 (73% 할인)",
+          "benefit_kind": "",
+          "glance": "40,000원 → 10,700원 (73%) · 선착순 특가",
+          "price_now": "10,700원",
+          "price_before": "40,000원",
+          "price_note": "",
+          "period": "~12.21 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 빌리스 홈 퍼펙트 듀얼 클린 캡슐세제 플로럴(8g, 100개입, 2개)을 40,000원에서 10,700원(73% 할인)에 판매합니다. 일반·드럼 겸용 캡슐세제 100개입을 2봉(총 200개입)으로 보내줘 한 알씩 넣어 간편하게 빨래하기 좋습니다. 무료배송, 하루 최대 1개까지 구매할 수 있습니다.",
+          "conditions": [
+            "무료배송 · 하루 최대 1개 구매 가능 (토스 앱 기준)",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 21일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/V80KLz4D",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/V80KLz4D",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "coupang-wonnongsan-singo-pear-2pc-1kg",
+          "image": "assets/images/library/coupang-wonnongsan-singo-pear-2pc-1kg.jpg",
+          "image_alt": "원농산 당도선별 신고배 2입 1kg 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "원농산 당도선별 신고배 2입 1kg",
+          "title": "원농산 당도선별 신고배 2입,\n1kg, 1개",
+          "benefit": "6,890원",
+          "benefit_kind": "",
+          "glance": "7,890원 → 6,890원 (12%)",
+          "price_now": "6,890원",
+          "price_before": "7,890원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "원농산 당도선별 신고배는 당도를 선별해 고른 신고배 2입, 1kg 구성입니다. 아삭하고 시원한 맛의 신고배를 두 알 받아볼 수 있어 제사·선물용이나 가족 간식으로 쓰기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcQVxM6ns",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcQVxM6ns",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "toss-hanip-castella-strawberry-1kg",
+          "image": "images/2026-12-21/deal-toss-hanip-castella-strawberry-1kg.jpg",
+          "image_alt": "한입 카스테라 딸기 딸기맛 1kg 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "한입 카스테라 딸기 딸기맛 1kg",
+          "title": "한입 카스테라 딸기\n딸기맛 1kg 1개",
+          "benefit": "12,500원 (44% 할인)",
+          "benefit_kind": "",
+          "glance": "22,500원 → 12,500원 (44%) · 선착순 특가",
+          "price_now": "12,500원",
+          "price_before": "22,500원",
+          "price_note": "",
+          "period": "~12.21 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 한입 카스테라 딸기(딸기맛, 1kg, 1개)를 22,500원에서 12,500원(44% 할인)에 판매합니다. 딸기 그림이 들어간 개별 포장 한입 카스테라가 1kg 박스에 담겨 있어 간식으로 먹거나 주변에 나눠 주기 좋습니다. 무료배송, 하루 최대 1개까지 구매할 수 있습니다.",
+          "conditions": [
+            "무료배송 · 하루 최대 1개 구매 가능 (토스 앱 기준)",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 21일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/TkeAtNPw",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/TkeAtNPw",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
         {
           "id": "musinsa-used-festival-garage-sale-2026",
           "image": "assets/images/library/musinsa-winter-fashion.jpg",
@@ -650,7 +922,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-21 10:40 KST",
+        "checked_at": "2026-12-21 11:10 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
