@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-21 10:40 KST",
+  "updated_at": "2026-12-21 10:43 KST",
   "days": [
     {
       "date": "2026-12-21",
       "date_label": "2026년 12월 21일 월요일",
       "reference_time": "2026-12-21 10:25 KST",
-      "checked_at": "2026-12-21 10:40 KST",
+      "checked_at": "2026-12-21 10:43 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -248,11 +248,11 @@
           "image": "assets/images/library/musinsa-winter-fashion.jpg",
           "image_alt": "햇살 드는 밝은 매장에 걸린 겨울 코트와 패딩",
           "store": "무신사 유즈드",
-          "brand_line": "무신사 유즈드 페스티벌 · 유즈드 개러지 세일",
+          "brand_line": "무신사 유즈드 · 유즈드 페스티벌 개러지 세일",
           "title": "무신사 유즈드\n개러지 세일",
           "benefit": "최대 90% 할인",
           "benefit_kind": "",
-          "glance": "무신사 유즈드 최대 90% 할인",
+          "glance": "최대 90% 할인",
           "price_now": "",
           "price_before": "",
           "price_note": "",
@@ -285,7 +285,7 @@
           "title": "롯데마트 제타\n12월 월간제타",
           "benefit": "최대 50% 할인",
           "benefit_kind": "",
-          "glance": "롯데마트 제타 최대 50% 할인",
+          "glance": "최대 50% 할인",
           "price_now": "",
           "price_before": "",
           "price_note": "",
