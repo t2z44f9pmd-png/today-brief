@@ -28,15 +28,117 @@
       }
     }
   },
-  "updated_at": "2026-12-21 11:40 KST",
+  "updated_at": "2026-12-21 17:39 KST",
   "days": [
     {
       "date": "2026-12-21",
       "date_label": "2026년 12월 21일 월요일",
-      "reference_time": "2026-12-21 10:25 KST",
-      "checked_at": "2026-12-21 11:40 KST",
+      "reference_time": "2026-12-21 17:25 KST",
+      "checked_at": "2026-12-21 17:39 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
+        {
+          "id": "set7",
+          "round": "2026-12-21 17:25",
+          "category": "지원금 · 농식품",
+          "accent": "#57B894",
+          "headline": "농식품 바우처 25% 인상 오늘부터 신청",
+          "sub": "4인 가구 월 12만5천 원 · 국산 수산물 추가",
+          "image": "images/2026-12-21/set7-cover.jpg",
+          "image_alt": "햇살 드는 밝은 주방 식탁 위의 신선한 채소·과일과 수산물",
+          "lead": "4인 가구 월 12만5천 원 · 국산 수산물 추가",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "지원금 평균 25% 인상\n4인 가구 12만5,000원",
+              "text": "농림축산식품부가 내년 농식품 바우처 지원금을 평균 25% 인상 · 1인 가구 4만 원→5만 원, 4인 가구 10만 원→12만5,000원 · 지원 대상은 생계급여 수급 가구 가운데 임산부·영유아·아동과 34세 이하 청년이 포함된 18만여 가구로 올해보다 2만여 가구 확대"
+            },
+            {
+              "label": "포인트 2",
+              "title": "국산 수산물 추가\n이월 한도 20%로 확대",
+              "text": "기존 지원 품목인 국산 과일·채소·육류·잡곡·임산물 등에 어류·패류·갑각류·해조류 등 국산 수산물이 추가 · 지원금 잔액의 다음 달 이월 한도는 기존 10% 미만에서 20%로 확대(잔액이 한도를 초과해도 월 지원금의 20%까지 이월) · 신청 기간 2026년 12월 21일~2027년 12월 10일, 주소지 관할 행정복지센터·농식품바우처 홈페이지에서 신청"
+            }
+          ],
+          "tips": [
+            "올해 바우처를 이용 중인 가구는 별도 신청 없이 자격 확인을 거쳐 지원받아요",
+            "내년 사업 예산은 올해보다 126억 원 늘어난 866억 원이에요"
+          ],
+          "source": {
+            "media": "연합뉴스(농림축산식품부)",
+            "title": "연합뉴스 '내년 농식품바우처 지원금 25% 인상…품목에 국산 수산물 추가'(2026.12.21 11:26)",
+            "url": "https://www.yna.co.kr/view/AKR20261221051400030",
+            "published": "2026.12.21",
+            "extra": "농림축산식품부 2026.12.21 발표 · 신청 12.21~2027.12.10"
+          }
+        },
+        {
+          "id": "set8",
+          "round": "2026-12-21 17:25",
+          "category": "소비자 · 정책",
+          "accent": "#6C9BF2",
+          "headline": "가전 렌탈도 총비용 표시 중고 전기차 배터리 보증",
+          "sub": "소비자정책위 제18차 회의 권고 · 제도 의무화 아직",
+          "image": "images/2026-12-21/set8-cover.jpg",
+          "image_alt": "햇살 드는 밝은 거실의 가전제품과 소파",
+          "lead": "소비자정책위 제18차 회의 권고 · 제도 의무화 아직",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "모든 가전 렌탈에\n총비용·판매가격 표시 권고",
+              "text": "소비자정책위원회는 가전 렌탈 시장 확대에 맞춰 모든 가전 렌탈 서비스 품목에 렌탈 '총비용'과 '소비자판매가격'을 표시하도록 공정거래위원회에 권고 · 현재는 정수기·비데·공기청정기 등 7개 제품에만 표시·광고 의무가 부과됨"
+            },
+            {
+              "label": "포인트 2",
+              "title": "중고 전기차 점검기록부 신설\n배터리 보증기준 마련 권고",
+              "text": "올해 상반기 중고 전기차 거래가 전년 동기 대비 57% 늘고 관련 소비자피해 상담도 47.9% 증가 · 전기차 전용 성능·상태 점검기록부를 신설하고 고압 배터리 등 주요 부품의 성능·상태 보증 기준을 마련하도록 국토교통부에 권고 · 공정위는 단체소송 손해배상청구 기능 도입 등 입법 논의를 지원하겠다고 보고"
+            }
+          ],
+          "tips": [
+            "'권고·보고' 단계로 아직 의무화된 제도가 아니에요",
+            "소비자정책위원회는 19개 중앙행정기관·16개 광역자치단체의 내년 소비자정책 추진과제 152개도 의결했어요"
+          ],
+          "source": {
+            "media": "연합뉴스(공정거래위원회)",
+            "title": "연합뉴스 '\"모든 가전 구독·렌탈 총비용 표시해야\"…소비자정책위 권고'(2026.12.21 15:41)",
+            "url": "https://www.yna.co.kr/view/AKR20261221121900002",
+            "published": "2026.12.21",
+            "extra": "연합뉴스 2026.12.21 15:41 · 제18차 소비자정책위원회"
+          }
+        },
+        {
+          "id": "set9",
+          "round": "2026-12-21 17:25",
+          "category": "금융 · 복지",
+          "accent": "#B39DFF",
+          "headline": "월 50만원 소액 신용카드 추진…주거복지 연계",
+          "sub": "금융위 2027년 복합지원 업무계획 · 추진·검토 단계",
+          "image": "images/2026-12-21/set9-cover.jpg",
+          "image_alt": "햇살 드는 밝은 겨울 아파트 단지",
+          "lead": "금융위 2027년 복합지원 업무계획 · 추진·검토 단계",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "서민금융 복합지원\n주거복지까지 확대",
+              "text": "금융위원회가 21일 발표한 '2027년 복합지원 업무계획'에 따라 내년부터 기존 금융·고용·복지 연계에 공공임대·전월세 지원 등 주거복지서비스가 공식 연계됨 · 한국주택금융공사 특례전세자금보증 상담을 확대하고 서민금융이용자에 대한 전세자금 보증 한도 단계적 상향도 검토 · 복합지원 이용자의 주거 형태는 월세 57.3%로 가장 많음"
+            },
+            {
+              "label": "포인트 2",
+              "title": "월 50만 원 소액 신용카드\n무료 보험 제공 추진",
+              "text": "일반 신용카드와 햇살론카드 모두 발급이 어려운 복합지원 이용자를 대상으로 월 50만 원 한도 소액 신용카드 출시를 추진 · 사이버 금융범죄, 상해·질병, 신용 상해 등에 대비한 무료 보험 제공도 추진 · '모두의 AI'와 연계한 채무조정 자가 진단 서비스 도입 · 대전 센터 개소로 전국 복합지원센터는 부산·전남광주에 이어 3곳이 됨"
+            }
+          ],
+          "tips": [
+            "'추진·검토' 단계로 확정된 제도가 아니에요",
+            "올해 3분기까지 서민금융이용자 약 14만 명을 고용·복지 서비스로 연계했어요"
+          ],
+          "source": {
+            "media": "연합뉴스(금융위원회)",
+            "title": "연합뉴스 '서민금융에 주거복지까지…월 50만원 신용카드도 추진'(2026.12.21 10:40)",
+            "url": "https://www.yna.co.kr/view/AKR20261221055800002",
+            "published": "2026.12.21",
+            "extra": "연합뉴스 2026.12.21 10:40 · 금융위원회 '2027년 복합지원 업무계획'"
+          }
+        },
         {
           "id": "set4",
           "round": "2026-12-21 10:25",
@@ -244,6 +346,208 @@
       ],
       "deals": [
         {
+          "id": "wconcept-year-end-sale-2026",
+          "image": "assets/images/library/wconcept-year-end-sale.jpg",
+          "image_alt": "햇살 드는 밝은 매장에 걸린 겨울 코트와 패딩",
+          "store": "W컨셉",
+          "brand_line": "W컨셉 · 연말결산 시즌오프",
+          "title": "W컨셉\n연말결산 시즌오프",
+          "benefit": "최대 30% 할인 + 20% 쿠폰",
+          "benefit_kind": "",
+          "glance": "최대 48% 특가",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.17 10:00 ~ 12.31 10:00 · W컨셉",
+          "period_short": "12.31까지",
+          "why": "W컨셉이 12월 17일 오전 10시부터 31일 오전 10시까지 '연말결산 시즌오프' 기획전을 진행합니다. 최대 30% 할인에 20% 쿠폰을 더하며, 르하스 구스다운 자켓·더블 피 코트 등 시즌오프 특가 상품은 최대 48%까지 할인합니다.",
+          "conditions": [
+            "12.17 10:00~12.31 10:00 · 최대 30% 할인 + 20% 쿠폰",
+            "단독 특가 최대 48% · 르하스 하이넥 구스다운 자켓 498,000원 → 338,640원(32%)",
+            "오버사이즈 더블 피 코트 48% 할인 227,760원 · 일부 품목 조기 품절 가능"
+          ],
+          "link": "https://event.wconcept.co.kr/event/137117",
+          "link_label": "W컨셉 기획전 보기",
+          "link_note": "W컨셉 공식 기획전 페이지로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#1F2937",
+          "verified": {
+            "at": "2026-12-21 17:40 KST"
+          }
+        },
+        {
+          "id": "coupang-comet-premium-soft-tissue-280x6",
+          "image": "assets/images/library/coupang-comet-premium-soft-tissue-280x6.jpg",
+          "image_alt": "코멧 프리미엄 부드러운 천연펄프 미용티슈 280매 6개입 포장 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 프리미엄 미용티슈 280매 6개",
+          "title": "코멧 프리미엄 부드러운 천연펄프 미용티슈,\n280매, 6개",
+          "benefit": "8,470원",
+          "benefit_kind": "",
+          "glance": "14,900원 → 8,470원 (43%)",
+          "price_now": "8,470원",
+          "price_before": "14,900원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 프리미엄 부드러운 천연펄프 미용티슈는 280매입 미용티슈 6박스 구성입니다. 천연펄프 원단이라 얼굴·손 주변에 부드럽게 쓰기 좋고, 선인장 일러스트가 들어간 3색 박스라 욕실·거실·차 안에 두고 꺼내 쓰기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcLVuqGse",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcLVuqGse",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "toss-cheol-ine-jeju-tangerine-8kg",
+          "image": "images/2026-12-21/deal-toss-cheol-ine-jeju-tangerine-8kg.jpg",
+          "image_alt": "철이네 제주 조생 감귤 중대과 8kg 1박스 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "철이네 제주 조생 감귤 중대과 8kg 1박스",
+          "title": "철이네 제주 조생 감귤\n중대과 8kg 1박스",
+          "benefit": "11,700원 (76% 할인)",
+          "benefit_kind": "",
+          "glance": "50,000원 → 11,700원 (76%) · 선착순 특가",
+          "price_now": "11,700원",
+          "price_before": "50,000원",
+          "price_note": "",
+          "period": "~12.21 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 철이네 제주 조생 감귤(중대과, 8kg, 1박스)을 50,000원에서 11,700원(76% 할인)에 판매합니다. 100g당 147원이며 무료배송, 하루 최대 1개까지 구매할 수 있습니다.",
+          "conditions": [
+            "무료배송 · 하루 최대 1개 구매 가능 (토스 앱 기준)",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 21일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/t/2711687299",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/t/2711687299",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-21 17:40 KST"
+          }
+        },
+        {
+          "id": "shinsegae-simon-christmas-holiday-festa-2026",
+          "image": "assets/images/library/shinsegae-simon-christmas-festa.jpg",
+          "image_alt": "햇살 드는 겨울 프리미엄 아울렛 거리와 크리스마스 장식",
+          "store": "신세계사이먼 프리미엄 아울렛",
+          "brand_line": "신세계사이먼 프리미엄 아울렛 · CHRISTMAS HOLIDAY FESTA",
+          "title": "신세계사이먼 아울렛\nCHRISTMAS HOLIDAY FESTA",
+          "benefit": "최대 80% 시즌오프 + 추가 할인",
+          "benefit_kind": "",
+          "glance": "최대 80% 할인",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.17 ~ 12.27 · 여주·파주·부산·시흥·제주",
+          "period_short": "12.27까지",
+          "why": "신세계사이먼 프리미엄 아울렛이 12월 17일부터 27일까지 'CHRISTMAS HOLIDAY FESTA'를 엽니다. 마이클코어스 핸드백·월릿 75~80% 할인, 뉴에라 거위털 다운 점퍼 70% 할인, 버버리 20~50% 할인 등 브랜드별 시즌오프와 추가 할인을 진행합니다.",
+          "conditions": [
+            "12.17~12.27 · 여주·파주·부산·시흥·제주 프리미엄 아울렛",
+            "마이클코어스 핸드백·월릿 75~80% · 뉴에라 거위털 다운 점퍼 70%",
+            "버버리 20~50% + 추가 할인(~12/24) · 아울렛 가격 기준, 한정수량 조기 소진 가능"
+          ],
+          "link": "https://app.premiumoutlets.co.kr/rpage/shopping-info/news/special-detail/01/20985",
+          "link_label": "신세계사이먼 공식 안내 보기",
+          "link_note": "신세계사이먼 프리미엄 아울렛 공식 페이지로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#6D28D9",
+          "verified": {
+            "at": "2026-12-21 17:40 KST"
+          }
+        },
+        {
+          "id": "coupang-almond-breeze-unsweet-190ml24",
+          "image": "assets/images/library/coupang-almond-breeze-unsweet-190ml24.jpg",
+          "image_alt": "아몬드브리즈 언스위트 190ml 24개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "아몬드브리즈 언스위트 190ml 24개",
+          "title": "아몬드브리즈 언스위트,\n190ml, 24개",
+          "benefit": "14,310원",
+          "benefit_kind": "",
+          "glance": "26,400원 → 14,310원 (45%)",
+          "price_now": "14,310원",
+          "price_before": "26,400원",
+          "period": "12.21 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "블루다이아몬드 아몬드브리즈 언스위트는 아몬드액 95%를 담은 190ml 팩 24개 구성입니다. 당 0g(ZERO Sugar)에 한 팩 30kcal라 부담 없이 마시기 좋고, 무당 타입이라 그대로 마시거나 커피·시리얼에 곁들이기 좋아요.",
+          "conditions": [
+            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jEcNaWgXBI",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jEcNaWgXBI",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-21 11:05 KST"
+          }
+        },
+        {
+          "id": "toss-pulmuwon-spring-water-500ml20",
+          "image": "images/2026-12-21/deal-toss-pulmuwon-spring-water-500ml20.jpg",
+          "image_alt": "풀무원샘물 라벨랜덤 500ml 20개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "풀무원샘물 라벨랜덤 500ml 20개",
+          "title": "풀무원샘물 라벨랜덤\n500ml 20개",
+          "benefit": "4,591원 (48% 할인)",
+          "benefit_kind": "",
+          "glance": "9,000원 → 4,591원 (48%) · 선착순 특가",
+          "price_now": "4,591원",
+          "price_before": "9,000원",
+          "price_note": "",
+          "period": "~12.21 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 풀무원샘물 라벨랜덤(500ml, 20개)을 9,000원에서 4,591원(48% 할인)에 판매합니다. 100ml당 46원이며 무료배송, 하루 최대 1개까지 구매할 수 있습니다.",
+          "conditions": [
+            "무료배송 · 하루 최대 1개 구매 가능 (토스 앱 기준)",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 21일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/NsvF9Sou",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/NsvF9Sou",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-21 17:40 KST"
+          }
+        },
+        {
           "id": "musinsa-used-festival-garage-sale-2026",
           "image": "assets/images/library/musinsa-winter-fashion.jpg",
           "image_alt": "햇살 드는 밝은 매장에 걸린 겨울 코트와 패딩",
@@ -277,30 +581,30 @@
           }
         },
         {
-          "id": "coupang-comet-premium-soft-tissue-280x6",
-          "image": "assets/images/library/coupang-comet-premium-soft-tissue-280x6.jpg",
-          "image_alt": "코멧 프리미엄 부드러운 천연펄프 미용티슈 280매 6개입 포장 사진",
+          "id": "coupang-tamsa-haedalbyeol-papercup-185ml2000",
+          "image": "assets/images/library/coupang-tamsa-haedalbyeol-papercup-185ml2000.jpg",
+          "image_alt": "탐사 해달별 종이컵 185ml 2000개입 제품 사진",
           "store": "쿠팡",
-          "brand_line": "코멧 프리미엄 미용티슈 280매 6개",
-          "title": "코멧 프리미엄 부드러운 천연펄프 미용티슈,\n280매, 6개",
-          "benefit": "8,470원",
+          "brand_line": "탐사 해달별 종이컵 185ml 2000개",
+          "title": "탐사 해달별 종이컵 185ml,\n1개, 2000개입",
+          "benefit": "19,990원",
           "benefit_kind": "",
-          "glance": "14,900원 → 8,470원 (43%)",
-          "price_now": "8,470원",
-          "price_before": "14,900원",
+          "glance": "34,900원 → 19,990원 (42%)",
+          "price_now": "19,990원",
+          "price_before": "34,900원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "코멧 프리미엄 부드러운 천연펄프 미용티슈는 280매입 미용티슈 6박스 구성입니다. 천연펄프 원단이라 얼굴·손 주변에 부드럽게 쓰기 좋고, 선인장 일러스트가 들어간 3색 박스라 욕실·거실·차 안에 두고 꺼내 쓰기 좋아요.",
+          "why": "탐사 해달별 종이컵은 웃는 해·달·별 캐릭터가 그려진 185ml 종이컵 2,000개입 대용량 구성입니다. 손님이 많은 모임·매장·사무실에서 부담 없이 꺼내 쓰기 좋고, 2,000개가 한 번에 들어와 자주 사러 가지 않아도 돼요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcLVuqGse",
+          "link": "https://link.coupang.com/a/jEcPDozo16",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcLVuqGse",
+            "url": "https://link.coupang.com/a/jEcPDozo16",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -378,30 +682,30 @@
           }
         },
         {
-          "id": "coupang-almond-breeze-unsweet-190ml24",
-          "image": "assets/images/library/coupang-almond-breeze-unsweet-190ml24.jpg",
-          "image_alt": "아몬드브리즈 언스위트 190ml 24개입 제품 사진",
+          "id": "coupang-wonnongsan-singo-pear-2pc-1kg",
+          "image": "assets/images/library/coupang-wonnongsan-singo-pear-2pc-1kg.jpg",
+          "image_alt": "원농산 당도선별 신고배 2입 1kg 제품 사진",
           "store": "쿠팡",
-          "brand_line": "아몬드브리즈 언스위트 190ml 24개",
-          "title": "아몬드브리즈 언스위트,\n190ml, 24개",
-          "benefit": "14,310원",
+          "brand_line": "원농산 당도선별 신고배 2입 1kg",
+          "title": "원농산 당도선별 신고배 2입,\n1kg, 1개",
+          "benefit": "6,890원",
           "benefit_kind": "",
-          "glance": "26,400원 → 14,310원 (45%)",
-          "price_now": "14,310원",
-          "price_before": "26,400원",
+          "glance": "7,890원 → 6,890원 (12%)",
+          "price_now": "6,890원",
+          "price_before": "7,890원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "블루다이아몬드 아몬드브리즈 언스위트는 아몬드액 95%를 담은 190ml 팩 24개 구성입니다. 당 0g(ZERO Sugar)에 한 팩 30kcal라 부담 없이 마시기 좋고, 무당 타입이라 그대로 마시거나 커피·시리얼에 곁들이기 좋아요.",
+          "why": "원농산 당도선별 신고배는 당도를 선별해 고른 신고배 2입, 1kg 구성입니다. 아삭하고 시원한 맛의 신고배를 두 알 받아볼 수 있어 제사·선물용이나 가족 간식으로 쓰기 좋아요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcNaWgXBI",
+          "link": "https://link.coupang.com/a/jEcQVxM6ns",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcNaWgXBI",
+            "url": "https://link.coupang.com/a/jEcQVxM6ns",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -479,36 +783,36 @@
           }
         },
         {
-          "id": "coupang-tamsa-haedalbyeol-papercup-185ml2000",
-          "image": "assets/images/library/coupang-tamsa-haedalbyeol-papercup-185ml2000.jpg",
-          "image_alt": "탐사 해달별 종이컵 185ml 2000개입 제품 사진",
+          "id": "coupang-highmoon-protein-balance-active-250ml18",
+          "image": "assets/images/library/coupang-highmoon-protein-balance-active-250ml18.jpg",
+          "image_alt": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개입 제품 사진",
           "store": "쿠팡",
-          "brand_line": "탐사 해달별 종이컵 185ml 2000개",
-          "title": "탐사 해달별 종이컵 185ml,\n1개, 2000개입",
-          "benefit": "19,990원",
+          "brand_line": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개",
+          "title": "하이뮨 프로틴 밸런스 액티브 오리지널,\n250ml, 18개",
+          "benefit": "23,240원",
           "benefit_kind": "",
-          "glance": "34,900원 → 19,990원 (42%)",
-          "price_now": "19,990원",
-          "price_before": "34,900원",
+          "glance": "28,000원 → 23,240원 (17%)",
+          "price_now": "23,240원",
+          "price_before": "28,000원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "탐사 해달별 종이컵은 웃는 해·달·별 캐릭터가 그려진 185ml 종이컵 2,000개입 대용량 구성입니다. 손님이 많은 모임·매장·사무실에서 부담 없이 꺼내 쓰기 좋고, 2,000개가 한 번에 들어와 자주 사러 가지 않아도 돼요.",
+          "why": "하이뮨 프로틴 밸런스 액티브 오리지널은 한 팩(250ml)에 단백질 20g을 담은 고단백 단백질 음료로, 18팩 묶음 구성입니다. 출근길이나 운동 후 간편하게 한 팩씩 챙겨 마시기 좋아요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcPDozo16",
+          "link": "https://link.coupang.com/a/jEcCbO6ymO",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcPDozo16",
+            "url": "https://link.coupang.com/a/jEcCbO6ymO",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-21 11:05 KST"
+            "at": "2026-12-21 07:30 KST"
           }
         },
         {
@@ -580,36 +884,36 @@
           }
         },
         {
-          "id": "coupang-wonnongsan-singo-pear-2pc-1kg",
-          "image": "assets/images/library/coupang-wonnongsan-singo-pear-2pc-1kg.jpg",
-          "image_alt": "원농산 당도선별 신고배 2입 1kg 제품 사진",
+          "id": "coupang-comet-cozy-powder-tissue-30m30",
+          "image": "assets/images/library/coupang-comet-cozy-powder-tissue-30m30.jpg",
+          "image_alt": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지 30롤 제품 사진",
           "store": "쿠팡",
-          "brand_line": "원농산 당도선별 신고배 2입 1kg",
-          "title": "원농산 당도선별 신고배 2입,\n1kg, 1개",
-          "benefit": "6,890원",
+          "brand_line": "코멧 코지 파우더 3겹 화장지 30m 30롤",
+          "title": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지,\n30m, 30롤, 1개",
+          "benefit": "10,280원",
           "benefit_kind": "",
-          "glance": "7,890원 → 6,890원 (12%)",
-          "price_now": "6,890원",
-          "price_before": "7,890원",
+          "glance": "15,000원 → 10,280원 (31%)",
+          "price_now": "10,280원",
+          "price_before": "15,000원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "원농산 당도선별 신고배는 당도를 선별해 고른 신고배 2입, 1kg 구성입니다. 아삭하고 시원한 맛의 신고배를 두 알 받아볼 수 있어 제사·선물용이나 가족 간식으로 쓰기 좋아요.",
+          "why": "코멧 코지 파우더 화장지는 도톰한 3겹 천연펄프에 부드러운 파우더 촉감을 살린 롤화장지입니다. 30m 30롤 구성이라 욕실·거실에 두고 오래 쓰기 좋은 실속형이에요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcQVxM6ns",
+          "link": "https://link.coupang.com/a/jEcEJDCg9t",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcQVxM6ns",
+            "url": "https://link.coupang.com/a/jEcEJDCg9t",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-21 11:05 KST"
+            "at": "2026-12-21 07:30 KST"
           }
         },
         {
@@ -648,30 +952,30 @@
           }
         },
         {
-          "id": "coupang-highmoon-protein-balance-active-250ml18",
-          "image": "assets/images/library/coupang-highmoon-protein-balance-active-250ml18.jpg",
-          "image_alt": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개입 제품 사진",
+          "id": "coupang-gomgom-sousvide-eggs-15",
+          "image": "assets/images/library/coupang-gomgom-sousvide-eggs-15.jpg",
+          "image_alt": "곰곰 촉촉 반숙란 15구 제품 사진",
           "store": "쿠팡",
-          "brand_line": "하이뮨 프로틴 밸런스 액티브 오리지널 250ml 18개",
-          "title": "하이뮨 프로틴 밸런스 액티브 오리지널,\n250ml, 18개",
-          "benefit": "23,240원",
+          "brand_line": "곰곰 촉촉 반숙란 15구",
+          "title": "곰곰 촉촉 반숙란 (냉장),\n15구, 1개",
+          "benefit": "8,390원",
           "benefit_kind": "",
-          "glance": "28,000원 → 23,240원 (17%)",
-          "price_now": "23,240원",
-          "price_before": "28,000원",
+          "glance": "10,990원 → 8,390원 (24%)",
+          "price_now": "8,390원",
+          "price_before": "10,990원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "하이뮨 프로틴 밸런스 액티브 오리지널은 한 팩(250ml)에 단백질 20g을 담은 고단백 단백질 음료로, 18팩 묶음 구성입니다. 출근길이나 운동 후 간편하게 한 팩씩 챙겨 마시기 좋아요.",
+          "why": "곰곰 촉촉 반숙란은 노른자가 촉촉하게 익은 반숙란을 15구 팩에 담은 냉장 간편식입니다. 껍질을 벗겨 바로 먹거나 라면·덮밥·샐러드 토핑으로 활용하기 좋아요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcCbO6ymO",
+          "link": "https://link.coupang.com/a/jEcHxYtLZQ",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcCbO6ymO",
+            "url": "https://link.coupang.com/a/jEcHxYtLZQ",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -716,30 +1020,30 @@
           }
         },
         {
-          "id": "coupang-comet-cozy-powder-tissue-30m30",
-          "image": "assets/images/library/coupang-comet-cozy-powder-tissue-30m30.jpg",
-          "image_alt": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지 30롤 제품 사진",
+          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g64",
+          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g64.jpg",
+          "image_alt": "곰곰 광천 도시락김 5g 64개입 제품 사진",
           "store": "쿠팡",
-          "brand_line": "코멧 코지 파우더 3겹 화장지 30m 30롤",
-          "title": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지,\n30m, 30롤, 1개",
-          "benefit": "10,280원",
+          "brand_line": "곰곰 광천 도시락김 5g 64봉",
+          "title": "곰곰 광천 도시락김,\n5g, 64개",
+          "benefit": "18,960원",
           "benefit_kind": "",
-          "glance": "15,000원 → 10,280원 (31%)",
-          "price_now": "10,280원",
-          "price_before": "15,000원",
+          "glance": "20,000원 → 18,960원 (5%)",
+          "price_now": "18,960원",
+          "price_before": "20,000원",
           "period": "12.21 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "코멧 코지 파우더 화장지는 도톰한 3겹 천연펄프에 부드러운 파우더 촉감을 살린 롤화장지입니다. 30m 30롤 구성이라 욕실·거실에 두고 오래 쓰기 좋은 실속형이에요.",
+          "why": "곰곰 광천 도시락김은 국내산 김을 바삭하게 구워낸 소포장 도시락김으로, 5g 64봉 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
           "conditions": [
             "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jEcEJDCg9t",
+          "link": "https://link.coupang.com/a/jEcJMCJOBU",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcEJDCg9t",
+            "url": "https://link.coupang.com/a/jEcJMCJOBU",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -784,39 +1088,6 @@
           }
         },
         {
-          "id": "coupang-gomgom-sousvide-eggs-15",
-          "image": "assets/images/library/coupang-gomgom-sousvide-eggs-15.jpg",
-          "image_alt": "곰곰 촉촉 반숙란 15구 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "곰곰 촉촉 반숙란 15구",
-          "title": "곰곰 촉촉 반숙란 (냉장),\n15구, 1개",
-          "benefit": "8,390원",
-          "benefit_kind": "",
-          "glance": "10,990원 → 8,390원 (24%)",
-          "price_now": "8,390원",
-          "price_before": "10,990원",
-          "period": "12.21 · 쿠팡 골드박스 특가",
-          "period_short": "오늘 자정까지",
-          "why": "곰곰 촉촉 반숙란은 노른자가 촉촉하게 익은 반숙란을 15구 팩에 담은 냉장 간편식입니다. 껍질을 벗겨 바로 먹거나 라면·덮밥·샐러드 토핑으로 활용하기 좋아요.",
-          "conditions": [
-            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jEcHxYtLZQ",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcHxYtLZQ",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
-          "verified": {
-            "at": "2026-12-21 07:30 KST"
-          }
-        },
-        {
           "id": "toss-handon-pork-500g2",
           "image": "images/2026-12-21/deal-toss-handon-pork-500g2.jpg",
           "image_alt": "한돈 뒷고기 1+등급 국내산 500g 2개 제품 사진",
@@ -849,39 +1120,6 @@
           "accent": "#0064FF",
           "verified": {
             "at": "2026-12-21 06:30 KST"
-          }
-        },
-        {
-          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g64",
-          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g64.jpg",
-          "image_alt": "곰곰 광천 도시락김 5g 64개입 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "곰곰 광천 도시락김 5g 64봉",
-          "title": "곰곰 광천 도시락김,\n5g, 64개",
-          "benefit": "18,960원",
-          "benefit_kind": "",
-          "glance": "20,000원 → 18,960원 (5%)",
-          "price_now": "18,960원",
-          "price_before": "20,000원",
-          "period": "12.21 · 쿠팡 골드박스 특가",
-          "period_short": "오늘 자정까지",
-          "why": "곰곰 광천 도시락김은 국내산 김을 바삭하게 구워낸 소포장 도시락김으로, 5g 64봉 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
-          "conditions": [
-            "12월 21일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jEcJMCJOBU",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jEcJMCJOBU",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
-          "verified": {
-            "at": "2026-12-21 07:30 KST"
           }
         },
         {
@@ -922,7 +1160,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-21 11:40 KST",
+        "checked_at": "2026-12-21 17:45 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
