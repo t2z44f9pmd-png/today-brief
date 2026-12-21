@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-22 06:17 KST",
+  "updated_at": "2026-12-22 07:28 KST",
   "days": [
     {
       "date": "2026-12-22",
       "date_label": "2026년 12월 22일 화요일",
       "reference_time": "2026-12-22 05:55 KST",
-      "checked_at": "2026-12-22 06:17 KST",
+      "checked_at": "2026-12-22 07:28 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -176,36 +176,36 @@
           }
         },
         {
-          "id": "shinsegae-mall-year-end-sale-2026",
-          "image": "assets/images/library/shinsegae-mall-year-end-sale-2026.jpg",
-          "image_alt": "햇살 드는 밝은 백화점 매장의 겨울 코트·패딩과 겨울 침구",
-          "store": "신세계몰",
-          "brand_line": "신세계몰 · 연말결산",
-          "title": "신세계몰\n연말결산",
-          "benefit": "최대 75% 할인 · 7~8% 쿠폰",
+          "id": "coupang-bebeen-120-wipes-120x10",
+          "image": "assets/images/library/coupang-bebeen-120-wipes-120x10.jpg",
+          "image_alt": "Bebeen 120 유아물티슈 캡형 50g 120매 10개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "Bebeen 120 유아물티슈 캡형 120매 10개",
+          "title": "Bebeen 120 유아물티슈 캡형,\n50g, 120매, 10개",
+          "benefit": "9,600원",
           "benefit_kind": "",
-          "glance": "최대 75% 할인 · 7~8% 쿠폰",
-          "price_now": "",
-          "price_before": "",
-          "price_note": "",
-          "period": "12.21~12.27 · 신세계몰",
-          "period_short": "12.27까지",
-          "why": "신세계몰이 12월 27일까지 연말결산 행사를 진행합니다. K2·아이더·보브·어그·크록스 겨울 의류와 방한화를 최대 55%, 포렌 겨울 침구는 최대 65%, 놋담 방짜유기는 최대 75% 할인하고, 7%·8% 할인 쿠폰을 횟수 제한 없이 제공합니다.",
+          "glance": "25,900원 → 9,600원 (62%)",
+          "price_now": "9,600원",
+          "price_before": "25,900원",
+          "period": "12.22 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "Bebeen 120 유아물티슈 캡형은 120매입 물티슈 10개 묶음 구성입니다. 뚜껑이 달린 캡형 포장이라 한 장씩 뽑아 쓰기 간편하고, 아기 엉덩이·손·얼굴을 닦는 데 두고 쓰기 좋아요.",
           "conditions": [
-            "12.21~12.27 · 해외 프리미엄 코트·패딩, K2·아이더·보브·어그·크록스 겨울 의류·방한화 최대 55%",
-            "포렌 겨울 침구 최대 65% · 놋담 방짜유기 최대 75% · 톰포드 신제품 향수 '모던 트로픽' 단독 선출시",
-            "신세계몰 7%·신세계백화점몰 8% 할인 쿠폰 횟수 제한 없이 제공(1만 원 이상 구매 시)"
+            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://www.yna.co.kr/view/AKR20261221017500030",
-          "link_label": "연합뉴스 기사로 보기",
-          "link_note": "신세계몰 발표를 인용한 연합뉴스 기사로 이동",
+          "link": "https://link.coupang.com/a/jFRxxpi7mC",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
-            "provider": null,
-            "url": null
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jFRxxpi7mC",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
-          "accent": "#1F2937",
+          "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-22 06:05 KST"
+            "at": "2026-12-22 07:40 KST"
           }
         },
         {
@@ -244,6 +244,72 @@
           }
         },
         {
+          "id": "shinsegae-mall-year-end-sale-2026",
+          "image": "assets/images/library/shinsegae-mall-year-end-sale-2026.jpg",
+          "image_alt": "햇살 드는 밝은 백화점 매장의 겨울 코트·패딩과 겨울 침구",
+          "store": "신세계몰",
+          "brand_line": "신세계몰 · 연말결산",
+          "title": "신세계몰\n연말결산",
+          "benefit": "최대 75% 할인 · 7~8% 쿠폰",
+          "benefit_kind": "",
+          "glance": "최대 75% 할인 · 7~8% 쿠폰",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.21~12.27 · 신세계몰",
+          "period_short": "12.27까지",
+          "why": "신세계몰이 12월 27일까지 연말결산 행사를 진행합니다. K2·아이더·보브·어그·크록스 겨울 의류와 방한화를 최대 55%, 포렌 겨울 침구는 최대 65%, 놋담 방짜유기는 최대 75% 할인하고, 7%·8% 할인 쿠폰을 횟수 제한 없이 제공합니다.",
+          "conditions": [
+            "12.21~12.27 · 해외 프리미엄 코트·패딩, K2·아이더·보브·어그·크록스 겨울 의류·방한화 최대 55%",
+            "포렌 겨울 침구 최대 65% · 놋담 방짜유기 최대 75% · 톰포드 신제품 향수 '모던 트로픽' 단독 선출시",
+            "신세계몰 7%·신세계백화점몰 8% 할인 쿠폰 횟수 제한 없이 제공(1만 원 이상 구매 시)"
+          ],
+          "link": "https://www.yna.co.kr/view/AKR20261221017500030",
+          "link_label": "연합뉴스 기사로 보기",
+          "link_note": "신세계몰 발표를 인용한 연합뉴스 기사로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#1F2937",
+          "verified": {
+            "at": "2026-12-22 06:05 KST"
+          }
+        },
+        {
+          "id": "coupang-coca-cola-original-unlabeled-370ml24",
+          "image": "assets/images/library/coupang-coca-cola-original-unlabeled-370ml24.jpg",
+          "image_alt": "코카콜라 오리지널 무라벨 370ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코카콜라 오리지널 무라벨 370ml 24개",
+          "title": "코카콜라 오리지널 무라벨,\n370ml, 24개",
+          "benefit": "16,990원",
+          "benefit_kind": "",
+          "glance": "28,600원 → 16,990원 (40%)",
+          "price_now": "16,990원",
+          "price_before": "28,600원",
+          "period": "12.22 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코카콜라 오리지널 무라벨은 370ml 페트병 24개 묶음 구성입니다. 라벨을 뺀 라벨프리(무라벨) 포장이라 분리배출이 간편하고, 24개를 한 번에 받아 두고 마시기 좋아요.",
+          "conditions": [
+            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jFRArRXUfk",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jFRArRXUfk",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-22 07:40 KST"
+          }
+        },
+        {
           "id": "toss-jeju-tangerine-5kg",
           "image": "images/2026-12-22/deal-toss-jeju-tangerine-5kg.jpg",
           "image_alt": "제주 노지 조생 감귤 중대과 5kg 1박스 제품 사진",
@@ -279,6 +345,39 @@
           }
         },
         {
+          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g32",
+          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g32.jpg",
+          "image_alt": "곰곰 광천 도시락김 5g 32개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 광천 도시락김 5g 32봉",
+          "title": "곰곰 광천 도시락김,\n5g, 32개",
+          "benefit": "9,490원",
+          "benefit_kind": "",
+          "glance": "12,900원 → 9,490원 (26%)",
+          "price_now": "9,490원",
+          "price_before": "12,900원",
+          "period": "12.22 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 광천 도시락김은 재래김을 바삭하게 구운 소포장 도시락김으로, 5g 32봉(총 160g) 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
+          "conditions": [
+            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jFRCmdwHPo",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jFRCmdwHPo",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-22 07:40 KST"
+          }
+        },
+        {
           "id": "toss-maxnmax-container-350ml8",
           "image": "images/2026-12-22/deal-toss-maxnmax-container-350ml8.jpg",
           "image_alt": "맥스앤맥스 냉동밥 소분 밀폐용기 350ml 8개(베이지 4개+그린 4개) 제품 사진",
@@ -311,6 +410,39 @@
           "accent": "#0064FF",
           "verified": {
             "at": "2026-12-22 05:10 KST"
+          }
+        },
+        {
+          "id": "coupang-ikekkushae-handwash-refill-1-8l2",
+          "image": "assets/images/library/coupang-ikekkushae-handwash-refill-1-8l2.jpg",
+          "image_alt": "아이깨끗해 핸드워시 순 파우더향 리필용 1.8L 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "아이깨끗해 핸드워시 순 파우더향 리필 1.8L 2개",
+          "title": "아이깨끗해 핸드워시 순 파우더향 리필용,\n1.8L, 2개",
+          "benefit": "14,920원",
+          "benefit_kind": "",
+          "glance": "29,800원 → 14,920원 (49%)",
+          "price_now": "14,920원",
+          "price_before": "29,800원",
+          "period": "12.22 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "아이깨끗해 핸드워시 순 파우더향 리필용은 1.8L 대용량 리필 파우치 2개 구성입니다. 다 쓴 핸드워시 용기에 리필해 쓰는 타입이라 욕실·주방에 두고 부담 없이 쓸 수 있어요.",
+          "conditions": [
+            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jFRDxdJINo",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jFRDxdJINo",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-22 07:40 KST"
           }
         },
         {
@@ -351,7 +483,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-22 06:10 KST",
+        "checked_at": "2026-12-22 07:40 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
