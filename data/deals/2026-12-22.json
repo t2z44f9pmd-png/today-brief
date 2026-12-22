@@ -1,9 +1,238 @@
 {
   "date": "2026-12-22",
-  "checked_at": "2026-12-22 11:05 KST",
-  "checked_by": "2026-12-22 11:05 KST 쿠파스 게시 회차 추가: 쿠팡 골드박스 5~8번(4건)·토스 선착순특가 5~8번(4건)을 추가하고, 기존 12건은 내용 그대로 유지한 채 전체 20건을 맨 위 일반 할인 → 쿠파스 → 토스 교차 순으로 정렬했습니다. 오늘 검증 할인 20건(일반 4·쿠팡 8·토스 8).",
+  "checked_at": "2026-12-22 17:40 KST",
+  "checked_by": "2026-12-22 17:40 KST 저녁 회차 추가: 세븐일레븐·이마트24 일반 할인 2건과 토스 선착순특가 9~10번(경북 홍로사과·미니과자 세트)을 더하고, 기존 20건은 내용 그대로 유지한 채 전체 24건을 맨 위 일반 할인 → 쿠파스 → 토스 교차 순으로 정렬했습니다. 오늘 검증 할인 24건(일반 6·쿠팡 8·토스 10).",
   "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
   "deals": [
+    {
+      "id": "seveneleven-christmas-chicken-2026",
+      "image": "assets/images/library/seveneleven-christmas-chicken-2026.jpg",
+      "image_alt": "햇살 드는 밝은 주방 식탁 위의 통닭튀김 종이 상자와 크리스피 치킨",
+      "store": "세븐일레븐",
+      "brand_line": "세븐일레븐 · 크리스마스 치킨 홈파티 행사",
+      "title": "세븐일레븐\n크리스마스 치킨 홈파티",
+      "benefit": "옛날통닭 12,900원 → 8,720원",
+      "benefit_kind": "",
+      "glance": "옛날통닭 12,900원 → 8,720원",
+      "price_now": "",
+      "price_before": "",
+      "price_note": "",
+      "period": "12.24~12.31 · 세븐일레븐 매장·세븐앱",
+      "period_short": "12.31까지",
+      "why": "세븐일레븐이 크리스마스와 연말 홈파티 수요를 겨냥해 12월 24일부터 31일까지 '크리스마스 치킨 홈파티 행사'를 진행합니다. 정가 1만2,900원인 '옛날통닭한마리'(750g)를 1만900원에 판매하고, 세븐앱 당일픽업 예약이나 매장 네이버페이 결제를 더하면 8,720원까지 내려갑니다.",
+      "conditions": [
+        "'옛날통닭한마리'(750g) 정가 12,900원 → 행사가 10,900원(2,000원 할인)",
+        "세븐앱 당일픽업 예약 시 2,000원 추가 할인 → 8,900원",
+        "매장에서 네이버페이 포인트·머니로 결제 시 8,720원",
+        "'크리스피순살치킨버켓' 정가 9,900원 → 같은 방식으로 7,900원대",
+        "12월 24일~31일 행사 · 점포별 재고에 따라 다를 수 있음"
+      ],
+      "link": "https://www.mk.co.kr/news/business/12239056",
+      "link_label": "매일경제 기사로 보기",
+      "link_note": "세븐일레븐 행사를 소개한 매일경제 기사로 이동",
+      "affiliate": {
+        "provider": null,
+        "url": null,
+        "note": "공식 발표를 인용한 기사 링크입니다."
+      },
+      "accent": "#E8682B",
+      "verified": {
+        "page": "https://www.mk.co.kr/news/business/12239056",
+        "http": 200,
+        "at": "2026-12-22 17:40 KST",
+        "evidence": "매일경제 '마트도 편의점도 홈파티 공략…크리스마스 먹거리 경쟁'(2026.12.21 10:38)과 연합뉴스 '편의점업계, 크리스마스·연말 모임 공략…먹거리·주류 할인'(2026.12.21 09:45) 원문 교차 확인: 12월 24일부터 31일까지 '크리스마스 치킨 홈파티 행사', 옛날통닭한마리(750g) 정가 12,900원 → 10,900원(2,000원 할인), 세븐앱 당일픽업 예약 시 2,000원 추가 할인으로 8,900원, 매장 네이버페이 포인트·머니 결제 시 8,720원, 크리스피순살치킨버켓 정가 9,900원 → 같은 방식 7,900원대. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-bebeen-120-wipes-120x10",
+      "image": "assets/images/library/coupang-bebeen-120-wipes-120x10.jpg",
+      "image_alt": "Bebeen 120 유아물티슈 캡형 50g 120매 10개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "Bebeen 120 유아물티슈 캡형 120매 10개",
+      "title": "Bebeen 120 유아물티슈 캡형,\n50g, 120매, 10개",
+      "benefit": "9,600원",
+      "benefit_kind": "",
+      "glance": "25,900원 → 9,600원 (62%)",
+      "price_now": "9,600원",
+      "price_before": "25,900원",
+      "period": "12.22 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "Bebeen 120 유아물티슈 캡형은 120매입 물티슈 10개 묶음 구성입니다. 뚜껑이 달린 캡형 포장이라 한 장씩 뽑아 쓰기 간편하고, 아기 엉덩이·손·얼굴을 닦는 데 두고 쓰기 좋아요.",
+      "conditions": [
+        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jFRxxpi7mC",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jFRxxpi7mC",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jFRxxpi7mC",
+        "http": 200,
+        "at": "2026-12-22 07:30 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 1번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1423721803262108-18b9773d-b5e2-4ccc-b3c7-cb3ed11ad1af.jpg)을 800x800ex 크기로 내려받아 확인 — 'Bébéen 120' 표기와 캡형 물티슈 10개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRxxpi7mC 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 8548508229로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 16,300/25,900=62.9% 계산값을 쿠팡 표기처럼 내림한 62%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "toss-gyeongbuk-hongro-apple-2kg",
+      "image": "images/2026-12-22/deal-toss-gyeongbuk-hongro-apple-2kg.jpg",
+      "image_alt": "국내산 경북 홍로사과 18과내외 2kg 1박스 제품 사진",
+      "store": "토스쇼핑",
+      "brand_line": "국내산 경북 홍로사과, 18과내외, 2kg, 1박스",
+      "title": "국내산 경북 홍로사과,\n18과내외, 2kg, 1박스",
+      "benefit": "7,600원 (48% 할인)",
+      "benefit_kind": "",
+      "glance": "14,900원 → 7,600원 (48%) · 선착순 특가",
+      "price_now": "7,600원",
+      "price_before": "14,900원",
+      "price_note": "",
+      "period": "~12.22 자정 · 토스쇼핑",
+      "period_short": "오늘 자정까지",
+      "why": "토스쇼핑 선착순 특가로 국내산 경북 홍로사과(18과내외, 2kg, 1박스)를 14,900원에서 7,600원(48% 할인)에 판매합니다. 아삭하고 단맛이 좋은 홍로사과 2kg 한 박스 구성이라 온 가족 간식으로 두고 먹기 좋습니다.",
+      "conditions": [
+        "2kg · 18과내외 · 1박스 구성",
+        "선착순 특가로 조기 품절될 수 있습니다.",
+        "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+      ],
+      "link": "https://toss.shopping/_m/fGIUzT9a",
+      "link_label": "토스쇼핑에서 보기",
+      "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+      "affiliate": {
+        "provider": "토스쇼핑 쉐어링크",
+        "url": "https://toss.shopping/_m/fGIUzT9a",
+        "cta_label": "토스쇼핑에서 보기",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "토스쇼핑 쉐어링크 필수 고지 문구를 카드 전용 영역에 표시합니다."
+      },
+      "accent": "#0064FF",
+      "verified": {
+        "page": "https://toss.shopping/_m/fGIUzT9a",
+        "http": 200,
+        "at": "2026-12-22 17:40 KST",
+        "evidence": "가격은 2026-12-22 토스 선착순특가 안내의 원가·할인가(14,900원 → 7,600원) 기준이며, 할인율은 (1-7,600/14,900) 계산값을 내림한 48%입니다. 쉐어링크 링크 https://toss.shopping/_m/fGIUzT9a 는 2026-12-22 17:30 KST HTTP 200으로 열리며 상품 페이지 제목 '국내산 경북 홍로사과, 18과내외, 2kg, 1박스 | 토스쇼핑'을 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
+    {
+      "id": "emart24-year-end-chef-2026",
+      "image": "assets/images/library/emart24-year-end-chef-2026.jpg",
+      "image_alt": "햇살 드는 밝은 홈파티 식탁 위의 로제마라샹궈와 김밥, 에그샌드위치, 와인",
+      "store": "이마트24",
+      "brand_line": "이마트24 · 연말 박은영 셰프 협업 신제품 3종·와인/맥주 할인",
+      "title": "이마트24\n연말 먹거리·주류 할인",
+      "benefit": "셰프 협업 3종 30% · 와인 최대 31%",
+      "benefit_kind": "",
+      "glance": "셰프 협업 3종 30% · 와인 최대 31%",
+      "price_now": "",
+      "price_before": "",
+      "price_note": "",
+      "period": "12월 한 달·12.31까지 · 이마트24 매장",
+      "period_short": "12.31까지",
+      "why": "이마트24가 연말 모임 수요를 겨냥해 박은영 셰프와 협업한 신제품 3종과 와인·맥주 할인 행사를 진행합니다. 셰프 협업 상품은 행사 카드로 결제하면 30% 할인되고, 자체 와인 브랜드 '꼬모' 11종은 최대 31% 저렴해집니다.",
+      "conditions": [
+        "박은영 셰프 협업 3종('여신로제마라샹궈', '여신고추잡채김밥', '칠리새우 에그샌드위치') · KB국민·NH농협·삼성·우리카드 결제 시 30% 할인",
+        "자체 와인 '꼬모(COMO)' 11종 19~31% 할인(12월 한 달간)",
+        "500ml 맥주 4입 번들 11종 1만 원 · 카카오페이·네이버페이 등 일부 간편결제 시 30% 추가 페이백",
+        "개별 정가와 할인 후 금액은 매장·앱에서 확인 · 점포별 재고 상이"
+      ],
+      "link": "https://www.yna.co.kr/view/AKR20261221017600030",
+      "link_label": "연합뉴스 기사로 보기",
+      "link_note": "이마트24 행사를 소개한 연합뉴스 기사로 이동",
+      "affiliate": {
+        "provider": null,
+        "url": null,
+        "note": "공식 발표를 인용한 기사 링크입니다."
+      },
+      "accent": "#2E7D5B",
+      "verified": {
+        "page": "https://www.yna.co.kr/view/AKR20261221017600030",
+        "http": 200,
+        "at": "2026-12-22 17:40 KST",
+        "evidence": "연합뉴스 '편의점업계, 크리스마스·연말 모임 공략…먹거리·주류 할인'(2026.12.21 09:45)과 매일경제 '마트도 편의점도 홈파티 공략…크리스마스 먹거리 경쟁'(2026.12.21 10:38) 원문 교차 확인: 박은영 셰프 협업 신제품 3종(여신로제마라샹궈·여신고추잡채김밥·칠리새우 에그샌드위치) 이달 말까지 국민·농협·삼성·우리카드 결제 시 30% 할인, 자체 와인 '꼬모(COMO)' 11종 19~31% 할인, 500ml 맥주 4입 번들 11종 1만 원·카카오페이·네이버페이 등 일부 간편결제 시 30% 추가 페이백. 개별 정가는 기사에 나오지 않아 매장·앱 확인으로 안내합니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-coca-cola-original-unlabeled-370ml24",
+      "image": "assets/images/library/coupang-coca-cola-original-unlabeled-370ml24.jpg",
+      "image_alt": "코카콜라 오리지널 무라벨 370ml 24개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코카콜라 오리지널 무라벨 370ml 24개",
+      "title": "코카콜라 오리지널 무라벨,\n370ml, 24개",
+      "benefit": "16,990원",
+      "benefit_kind": "",
+      "glance": "28,600원 → 16,990원 (40%)",
+      "price_now": "16,990원",
+      "price_before": "28,600원",
+      "period": "12.22 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코카콜라 오리지널 무라벨은 370ml 페트병 24개 묶음 구성입니다. 라벨을 뺀 라벨프리(무라벨) 포장이라 분리배출이 간편하고, 24개를 한 번에 받아 두고 마시기 좋아요.",
+      "conditions": [
+        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jFRArRXUfk",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jFRArRXUfk",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jFRArRXUfk",
+        "http": 200,
+        "at": "2026-12-22 07:30 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 2번 값 기준입니다. 전달된 사진 URL의 호스트(thumbnail4c.coupangcdn.com)는 이름이 해석되지 않아 같은 경로를 thumbnail4.coupangcdn.com으로 800x800ex 크기로 내려받아 확인 — 'Coca-Cola ORIGINAL TASTE', '라벨프리' 표기와 370ml 페트병 24개 묶음 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRArRXUfk 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 7310929139로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,610/28,600=40.6% 계산값을 쿠팡 표기처럼 내림한 40%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "toss-mini-snack-set-11-637g",
+      "image": "images/2026-12-22/deal-toss-mini-snack-set-11-637g.jpg",
+      "image_alt": "미니과자 세트 11종 637g 1세트 제품 사진",
+      "store": "토스쇼핑",
+      "brand_line": "미니과자 세트, 11종, 637g, 1세트",
+      "title": "미니과자 세트,\n11종, 637g, 1세트",
+      "benefit": "12,900원 (27% 할인)",
+      "benefit_kind": "",
+      "glance": "17,900원 → 12,900원 (27%) · 선착순 특가",
+      "price_now": "12,900원",
+      "price_before": "17,900원",
+      "price_note": "",
+      "period": "~12.22 자정 · 토스쇼핑",
+      "period_short": "오늘 자정까지",
+      "why": "토스쇼핑 선착순 특가로 미니과자 세트(11종, 637g, 1세트)를 17,900원에서 12,900원(27% 할인)에 판매합니다. 11가지 미니 과자와 초콜릿을 한 상자에 담은 구성이라 연말 간식이나 선물용으로 나누어 먹기 좋습니다.",
+      "conditions": [
+        "11종 · 637g · 1세트 구성",
+        "선착순 특가로 조기 품절될 수 있습니다.",
+        "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+      ],
+      "link": "https://toss.shopping/_m/3eo9Hobp",
+      "link_label": "토스쇼핑에서 보기",
+      "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+      "affiliate": {
+        "provider": "토스쇼핑 쉐어링크",
+        "url": "https://toss.shopping/_m/3eo9Hobp",
+        "cta_label": "토스쇼핑에서 보기",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "토스쇼핑 쉐어링크 필수 고지 문구를 카드 전용 영역에 표시합니다."
+      },
+      "accent": "#0064FF",
+      "verified": {
+        "page": "https://toss.shopping/_m/3eo9Hobp",
+        "http": 200,
+        "at": "2026-12-22 17:40 KST",
+        "evidence": "가격은 2026-12-22 토스 선착순특가 안내의 원가·할인가(17,900원 → 12,900원) 기준이며, 할인율은 (1-12,900/17,900) 계산값을 내림한 27%입니다. 쉐어링크 링크 https://toss.shopping/_m/3eo9Hobp 는 2026-12-22 17:30 KST HTTP 200으로 열리며 상품 페이지 제목 '미니과자 세트, 11종, 637g, 1세트 | 토스쇼핑'을 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
     {
       "id": "parisbaguette-christmas-store-2026",
       "image": "assets/images/library/parisbaguette-christmas-store-2026.jpg",
@@ -44,40 +273,40 @@
       }
     },
     {
-      "id": "coupang-bebeen-120-wipes-120x10",
-      "image": "assets/images/library/coupang-bebeen-120-wipes-120x10.jpg",
-      "image_alt": "Bebeen 120 유아물티슈 캡형 50g 120매 10개 제품 사진",
+      "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g32",
+      "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g32.jpg",
+      "image_alt": "곰곰 광천 도시락김 5g 32개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "Bebeen 120 유아물티슈 캡형 120매 10개",
-      "title": "Bebeen 120 유아물티슈 캡형,\n50g, 120매, 10개",
-      "benefit": "9,600원",
+      "brand_line": "곰곰 광천 도시락김 5g 32봉",
+      "title": "곰곰 광천 도시락김,\n5g, 32개",
+      "benefit": "9,490원",
       "benefit_kind": "",
-      "glance": "25,900원 → 9,600원 (62%)",
-      "price_now": "9,600원",
-      "price_before": "25,900원",
+      "glance": "12,900원 → 9,490원 (26%)",
+      "price_now": "9,490원",
+      "price_before": "12,900원",
       "period": "12.22 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "Bebeen 120 유아물티슈 캡형은 120매입 물티슈 10개 묶음 구성입니다. 뚜껑이 달린 캡형 포장이라 한 장씩 뽑아 쓰기 간편하고, 아기 엉덩이·손·얼굴을 닦는 데 두고 쓰기 좋아요.",
+      "why": "곰곰 광천 도시락김은 재래김을 바삭하게 구운 소포장 도시락김으로, 5g 32봉(총 160g) 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
       "conditions": [
         "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jFRxxpi7mC",
+      "link": "https://link.coupang.com/a/jFRCmdwHPo",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRxxpi7mC",
+        "url": "https://link.coupang.com/a/jFRCmdwHPo",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jFRxxpi7mC",
+        "page": "https://link.coupang.com/a/jFRCmdwHPo",
         "http": 200,
         "at": "2026-12-22 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 1번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1423721803262108-18b9773d-b5e2-4ccc-b3c7-cb3ed11ad1af.jpg)을 800x800ex 크기로 내려받아 확인 — 'Bébéen 120' 표기와 캡형 물티슈 10개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRxxpi7mC 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 8548508229로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 16,300/25,900=62.9% 계산값을 쿠팡 표기처럼 내림한 62%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 3번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2103892798958148-0a1e71dc-9d14-4854-9c03-e7b13c2ab4ed.jpg)을 800x800ex 크기로 내려받아 확인 — '곰곰 광천 도시락김', '재래김 52%', '160 g', '5 g (31 kcal)' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRCmdwHPo 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 266254917로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 3,410/12,900=26.4% 계산값을 쿠팡 표기처럼 내림한 26%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {
@@ -159,40 +388,40 @@
       }
     },
     {
-      "id": "coupang-coca-cola-original-unlabeled-370ml24",
-      "image": "assets/images/library/coupang-coca-cola-original-unlabeled-370ml24.jpg",
-      "image_alt": "코카콜라 오리지널 무라벨 370ml 24개 제품 사진",
+      "id": "coupang-ikekkushae-handwash-refill-1-8l2",
+      "image": "assets/images/library/coupang-ikekkushae-handwash-refill-1-8l2.jpg",
+      "image_alt": "아이깨끗해 핸드워시 순 파우더향 리필용 1.8L 2개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "코카콜라 오리지널 무라벨 370ml 24개",
-      "title": "코카콜라 오리지널 무라벨,\n370ml, 24개",
-      "benefit": "16,990원",
+      "brand_line": "아이깨끗해 핸드워시 순 파우더향 리필 1.8L 2개",
+      "title": "아이깨끗해 핸드워시 순 파우더향 리필용,\n1.8L, 2개",
+      "benefit": "14,920원",
       "benefit_kind": "",
-      "glance": "28,600원 → 16,990원 (40%)",
-      "price_now": "16,990원",
-      "price_before": "28,600원",
+      "glance": "29,800원 → 14,920원 (49%)",
+      "price_now": "14,920원",
+      "price_before": "29,800원",
       "period": "12.22 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "코카콜라 오리지널 무라벨은 370ml 페트병 24개 묶음 구성입니다. 라벨을 뺀 라벨프리(무라벨) 포장이라 분리배출이 간편하고, 24개를 한 번에 받아 두고 마시기 좋아요.",
+      "why": "아이깨끗해 핸드워시 순 파우더향 리필용은 1.8L 대용량 리필 파우치 2개 구성입니다. 다 쓴 핸드워시 용기에 리필해 쓰는 타입이라 욕실·주방에 두고 부담 없이 쓸 수 있어요.",
       "conditions": [
         "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jFRArRXUfk",
+      "link": "https://link.coupang.com/a/jFRDxdJINo",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRArRXUfk",
+        "url": "https://link.coupang.com/a/jFRDxdJINo",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jFRArRXUfk",
+        "page": "https://link.coupang.com/a/jFRDxdJINo",
         "http": 200,
         "at": "2026-12-22 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 2번 값 기준입니다. 전달된 사진 URL의 호스트(thumbnail4c.coupangcdn.com)는 이름이 해석되지 않아 같은 경로를 thumbnail4.coupangcdn.com으로 800x800ex 크기로 내려받아 확인 — 'Coca-Cola ORIGINAL TASTE', '라벨프리' 표기와 370ml 페트병 24개 묶음 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRArRXUfk 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 7310929139로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,610/28,600=40.6% 계산값을 쿠팡 표기처럼 내림한 40%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 4번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/943976918757108-379f34b2-ab8d-426d-9172-13a692f83766.png)을 800x800ex 크기로 내려받아 확인 — '아이! 깨끗해 Hand Soap 순 파우더향' 표기와 리필 파우치 2개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRDxdJINo 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 8802041287로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 14,880/29,800=49.9% 계산값을 쿠팡 표기처럼 내림한 49%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {
@@ -273,40 +502,40 @@
       }
     },
     {
-      "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g32",
-      "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g32.jpg",
-      "image_alt": "곰곰 광천 도시락김 5g 32개 제품 사진",
+      "id": "coupang-woosamgyeop-roll-800g",
+      "image": "assets/images/library/coupang-woosamgyeop-roll-800g.jpg",
+      "image_alt": "미국산 돌돌말이 우삼겹(냉동) 800g 1개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "곰곰 광천 도시락김 5g 32봉",
-      "title": "곰곰 광천 도시락김,\n5g, 32개",
-      "benefit": "9,490원",
+      "brand_line": "미국산 돌돌말이 우삼겹 800g 1개",
+      "title": "미국산 돌돌말이 우삼겹(냉동),\n800g, 1개",
+      "benefit": "12,770원",
       "benefit_kind": "",
-      "glance": "12,900원 → 9,490원 (26%)",
-      "price_now": "9,490원",
-      "price_before": "12,900원",
+      "glance": "23,900원 → 12,770원 (46%)",
+      "price_now": "12,770원",
+      "price_before": "23,900원",
       "period": "12.22 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "곰곰 광천 도시락김은 재래김을 바삭하게 구운 소포장 도시락김으로, 5g 32봉(총 160g) 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
+      "why": "미국산 돌돌말이 우삼겹은 얇게 돌돌 말아 놓은 냉동 우삼겹 800g 구성입니다. 구이나 샤브샤브, 볶음 요리 등에 냉동고에서 바로 꺼내 쓰기 좋아요.",
       "conditions": [
         "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jFRCmdwHPo",
+      "link": "https://link.coupang.com/a/jFREuGTUL6",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRCmdwHPo",
+        "url": "https://link.coupang.com/a/jFREuGTUL6",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jFRCmdwHPo",
+        "page": "https://link.coupang.com/a/jFREuGTUL6",
         "http": 200,
-        "at": "2026-12-22 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 3번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2103892798958148-0a1e71dc-9d14-4854-9c03-e7b13c2ab4ed.jpg)을 800x800ex 크기로 내려받아 확인 — '곰곰 광천 도시락김', '재래김 52%', '160 g', '5 g (31 kcal)' 표기 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRCmdwHPo 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 266254917로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 3,410/12,900=26.4% 계산값을 쿠팡 표기처럼 내림한 26%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 5번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/346706185055194-c097c6fb-bc84-41e3-aa75-bbe570722a7d.jpg)을 800x800ex 크기로 내려받아 확인 — '냉동' 표기와 돌돌 말린 우삼겹 접시 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFREuGTUL6 는 2026-12-22 11:01 KST HTTP 302로 상품번호 6442038712로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,130/23,900=46.6% 계산값을 쿠팡 표기처럼 내림한 46%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {
@@ -386,40 +615,40 @@
       }
     },
     {
-      "id": "coupang-ikekkushae-handwash-refill-1-8l2",
-      "image": "assets/images/library/coupang-ikekkushae-handwash-refill-1-8l2.jpg",
-      "image_alt": "아이깨끗해 핸드워시 순 파우더향 리필용 1.8L 2개 제품 사진",
+      "id": "coupang-shisler-liquid-detergent-april-3-05l2",
+      "image": "assets/images/library/coupang-shisler-liquid-detergent-april-3-05l2.jpg",
+      "image_alt": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "아이깨끗해 핸드워시 순 파우더향 리필 1.8L 2개",
-      "title": "아이깨끗해 핸드워시 순 파우더향 리필용,\n1.8L, 2개",
-      "benefit": "14,920원",
+      "brand_line": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개",
+      "title": "쉬슬러 액체세제 에이프릴 본품,\n3.05L, 2개",
+      "benefit": "10,200원",
       "benefit_kind": "",
-      "glance": "29,800원 → 14,920원 (49%)",
-      "price_now": "14,920원",
-      "price_before": "29,800원",
+      "glance": "23,900원 → 10,200원 (57%)",
+      "price_now": "10,200원",
+      "price_before": "23,900원",
       "period": "12.22 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "아이깨끗해 핸드워시 순 파우더향 리필용은 1.8L 대용량 리필 파우치 2개 구성입니다. 다 쓴 핸드워시 용기에 리필해 쓰는 타입이라 욕실·주방에 두고 부담 없이 쓸 수 있어요.",
+      "why": "쉬슬러 액체세제 에이프릴 본품은 3.05L 대용량 2개 구성입니다. 한 통이 커서 오래 두고 쓰기 좋고, 본품 두 통을 한 번에 받아볼 수 있어요.",
       "conditions": [
         "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jFRDxdJINo",
+      "link": "https://link.coupang.com/a/jFRFqWVyW4",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRDxdJINo",
+        "url": "https://link.coupang.com/a/jFRFqWVyW4",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jFRDxdJINo",
+        "page": "https://link.coupang.com/a/jFRFqWVyW4",
         "http": 200,
-        "at": "2026-12-22 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 4번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/943976918757108-379f34b2-ab8d-426d-9172-13a692f83766.png)을 800x800ex 크기로 내려받아 확인 — '아이! 깨끗해 Hand Soap 순 파우더향' 표기와 리필 파우치 2개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRDxdJINo 는 HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 8802041287로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 14,880/29,800=49.9% 계산값을 쿠팡 표기처럼 내림한 49%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 6번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1035786741690245-070f308e-5264-4205-866c-1540f2e445d8.jpeg)을 800x800ex 크기로 내려받아 확인 — 'Shesler' 표기와 파란색 세제 통 2개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRFqWVyW4 는 2026-12-22 11:01 KST HTTP 302로 상품번호 1443576519로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 13,700/23,900=57.3% 계산값을 쿠팡 표기처럼 내림한 57%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {
@@ -462,40 +691,40 @@
       }
     },
     {
-      "id": "coupang-woosamgyeop-roll-800g",
-      "image": "assets/images/library/coupang-woosamgyeop-roll-800g.jpg",
-      "image_alt": "미국산 돌돌말이 우삼겹(냉동) 800g 1개 제품 사진",
+      "id": "coupang-toreta-zero-ion-500ml24",
+      "image": "assets/images/library/coupang-toreta-zero-ion-500ml24.jpg",
+      "image_alt": "토레타 제로 이온음료 500ml 24개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "미국산 돌돌말이 우삼겹 800g 1개",
-      "title": "미국산 돌돌말이 우삼겹(냉동),\n800g, 1개",
-      "benefit": "12,770원",
+      "brand_line": "토레타 제로 이온음료 500ml 24개",
+      "title": "토레타 제로 이온음료,\n500ml, 24개",
+      "benefit": "14,360원",
       "benefit_kind": "",
-      "glance": "23,900원 → 12,770원 (46%)",
-      "price_now": "12,770원",
-      "price_before": "23,900원",
+      "glance": "24,200원 → 14,360원 (40%)",
+      "price_now": "14,360원",
+      "price_before": "24,200원",
       "period": "12.22 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "미국산 돌돌말이 우삼겹은 얇게 돌돌 말아 놓은 냉동 우삼겹 800g 구성입니다. 구이나 샤브샤브, 볶음 요리 등에 냉동고에서 바로 꺼내 쓰기 좋아요.",
+      "why": "토레타 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 이온음료로, 24개를 한 번에 받아 두고 마시기 좋아요.",
       "conditions": [
         "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jFREuGTUL6",
+      "link": "https://link.coupang.com/a/jFRGrGMHYW",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFREuGTUL6",
+        "url": "https://link.coupang.com/a/jFRGrGMHYW",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jFREuGTUL6",
+        "page": "https://link.coupang.com/a/jFRGrGMHYW",
         "http": 200,
         "at": "2026-12-22 11:05 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 5번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/346706185055194-c097c6fb-bc84-41e3-aa75-bbe570722a7d.jpg)을 800x800ex 크기로 내려받아 확인 — '냉동' 표기와 돌돌 말린 우삼겹 접시 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFREuGTUL6 는 2026-12-22 11:01 KST HTTP 302로 상품번호 6442038712로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,130/23,900=46.6% 계산값을 쿠팡 표기처럼 내림한 46%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 7번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/531156914724635-1634eb00-f21e-4a0f-b1f7-159ee8f76e76.jpg)을 800x800ex 크기로 내려받아 확인 — '토레타! 제로' 표기와 500ml 페트병 24개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRGrGMHYW 는 2026-12-22 11:01 KST HTTP 302로 상품번호 7961386819로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 9,840/24,200=40.6% 계산값을 쿠팡 표기처럼 내림한 40%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {
@@ -538,40 +767,40 @@
       }
     },
     {
-      "id": "coupang-shisler-liquid-detergent-april-3-05l2",
-      "image": "assets/images/library/coupang-shisler-liquid-detergent-april-3-05l2.jpg",
-      "image_alt": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개 제품 사진",
+      "id": "coupang-victoria-sparkling-water-500ml20",
+      "image": "assets/images/library/coupang-victoria-sparkling-water-500ml20.jpg",
+      "image_alt": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개",
-      "title": "쉬슬러 액체세제 에이프릴 본품,\n3.05L, 2개",
-      "benefit": "10,200원",
+      "brand_line": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개",
+      "title": "웅진빅토리아 더 빅토리아\n플레인 탄산수 500ml, 20개",
+      "benefit": "8,530원",
       "benefit_kind": "",
-      "glance": "23,900원 → 10,200원 (57%)",
-      "price_now": "10,200원",
-      "price_before": "23,900원",
+      "glance": "20,000원 → 8,530원 (57%)",
+      "price_now": "8,530원",
+      "price_before": "20,000원",
       "period": "12.22 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "쉬슬러 액체세제 에이프릴 본품은 3.05L 대용량 2개 구성입니다. 한 통이 커서 오래 두고 쓰기 좋고, 본품 두 통을 한 번에 받아볼 수 있어요.",
+      "why": "웅진빅토리아 더 빅토리아 플레인 탄산수는 500ml 페트병 20개 구성입니다. 플레인(무향) 탄산수라 그대로 마시거나 음료 베이스로 활용하기 좋아요.",
       "conditions": [
         "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jFRFqWVyW4",
+      "link": "https://link.coupang.com/a/jFRHq2P9e8",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRFqWVyW4",
+        "url": "https://link.coupang.com/a/jFRHq2P9e8",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jFRFqWVyW4",
+        "page": "https://link.coupang.com/a/jFRHq2P9e8",
         "http": 200,
         "at": "2026-12-22 11:05 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 6번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1035786741690245-070f308e-5264-4205-866c-1540f2e445d8.jpeg)을 800x800ex 크기로 내려받아 확인 — 'Shesler' 표기와 파란색 세제 통 2개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRFqWVyW4 는 2026-12-22 11:01 KST HTTP 302로 상품번호 1443576519로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 13,700/23,900=57.3% 계산값을 쿠팡 표기처럼 내림한 57%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 8번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/e549/f08adff32d07619eec4befc1e1f81d88ebceaa5a57ceec7b20577963ffa9.jpg)을 800x800ex 크기로 내려받아 확인 — 'THE VICTORIA' 표기와 500ml 페트병 20개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRHq2P9e8 는 2026-12-22 11:01 KST HTTP 302로 상품번호 7107842144로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,470/20,000=57.3% 계산값을 쿠팡 표기처럼 내림한 57%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {
@@ -614,43 +843,6 @@
       }
     },
     {
-      "id": "coupang-toreta-zero-ion-500ml24",
-      "image": "assets/images/library/coupang-toreta-zero-ion-500ml24.jpg",
-      "image_alt": "토레타 제로 이온음료 500ml 24개 제품 사진",
-      "store": "쿠팡",
-      "brand_line": "토레타 제로 이온음료 500ml 24개",
-      "title": "토레타 제로 이온음료,\n500ml, 24개",
-      "benefit": "14,360원",
-      "benefit_kind": "",
-      "glance": "24,200원 → 14,360원 (40%)",
-      "price_now": "14,360원",
-      "price_before": "24,200원",
-      "period": "12.22 · 쿠팡 골드박스 특가",
-      "period_short": "오늘 자정까지",
-      "why": "토레타 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 이온음료로, 24개를 한 번에 받아 두고 마시기 좋아요.",
-      "conditions": [
-        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-      ],
-      "link": "https://link.coupang.com/a/jFRGrGMHYW",
-      "link_label": "쿠팡에서 보기",
-      "link_note": "쿠팡파트너스 제휴 링크로 이동",
-      "affiliate": {
-        "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRGrGMHYW",
-        "cta_label": "쿠팡에서 보기",
-        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
-      },
-      "accent": "#1F6FD0",
-      "verified": {
-        "page": "https://link.coupang.com/a/jFRGrGMHYW",
-        "http": 200,
-        "at": "2026-12-22 11:05 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 7번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/531156914724635-1634eb00-f21e-4a0f-b1f7-159ee8f76e76.jpg)을 800x800ex 크기로 내려받아 확인 — '토레타! 제로' 표기와 500ml 페트병 24개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRGrGMHYW 는 2026-12-22 11:01 KST HTTP 302로 상품번호 7961386819로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 9,840/24,200=40.6% 계산값을 쿠팡 표기처럼 내림한 40%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
-      }
-    },
-    {
       "id": "toss-sento-junior-toothbrush-step3-12x2",
       "image": "images/2026-12-22/deal-toss-sento-junior-toothbrush-step3-12x2.jpg",
       "image_alt": "센토 주니어 세이프 딥클린 초미세모 어린이 칫솔 STEP 3 혼합구성 12개입 2세트 제품 사진",
@@ -687,43 +879,6 @@
         "http": 200,
         "at": "2026-12-22 11:05 KST",
         "evidence": "원가·할인가는 2026-12-22 05:04 KST 토스 앱 실측 스크린샷 확인값(39,800원 → 13,900원) 기준이며, 할인율은 (1-13,900/39,800) 계산값을 내림한 65%입니다. 쉐어링크 링크 https://toss.shopping/_m/RhQ7pwBm 는 2026-12-22 11:01 KST HTTP 200으로 열리며 상품 페이지 제목 '센토 주니어 세이프 딥클린 초미세모 어린이 칫솔, STEP 3, 혼합구성, 12개입, 2세트 | 토스쇼핑', 리뷰 286개·평점 4.9점·유아칫솔 2위·내일 도착 예정 표시를 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
-      }
-    },
-    {
-      "id": "coupang-victoria-sparkling-water-500ml20",
-      "image": "assets/images/library/coupang-victoria-sparkling-water-500ml20.jpg",
-      "image_alt": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개 제품 사진",
-      "store": "쿠팡",
-      "brand_line": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개",
-      "title": "웅진빅토리아 더 빅토리아\n플레인 탄산수 500ml, 20개",
-      "benefit": "8,530원",
-      "benefit_kind": "",
-      "glance": "20,000원 → 8,530원 (57%)",
-      "price_now": "8,530원",
-      "price_before": "20,000원",
-      "period": "12.22 · 쿠팡 골드박스 특가",
-      "period_short": "오늘 자정까지",
-      "why": "웅진빅토리아 더 빅토리아 플레인 탄산수는 500ml 페트병 20개 구성입니다. 플레인(무향) 탄산수라 그대로 마시거나 음료 베이스로 활용하기 좋아요.",
-      "conditions": [
-        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-      ],
-      "link": "https://link.coupang.com/a/jFRHq2P9e8",
-      "link_label": "쿠팡에서 보기",
-      "link_note": "쿠팡파트너스 제휴 링크로 이동",
-      "affiliate": {
-        "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jFRHq2P9e8",
-        "cta_label": "쿠팡에서 보기",
-        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
-      },
-      "accent": "#1F6FD0",
-      "verified": {
-        "page": "https://link.coupang.com/a/jFRHq2P9e8",
-        "http": 200,
-        "at": "2026-12-22 11:05 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 8번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/e549/f08adff32d07619eec4befc1e1f81d88ebceaa5a57ceec7b20577963ffa9.jpg)을 800x800ex 크기로 내려받아 확인 — 'THE VICTORIA' 표기와 500ml 페트병 20개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRHq2P9e8 는 2026-12-22 11:01 KST HTTP 302로 상품번호 7107842144로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,470/20,000=57.3% 계산값을 쿠팡 표기처럼 내림한 57%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
       }
     },
     {

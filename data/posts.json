@@ -28,15 +28,117 @@
       }
     }
   },
-  "updated_at": "2026-12-22 11:04 KST",
+  "updated_at": "2026-12-22 17:36 KST",
   "days": [
     {
       "date": "2026-12-22",
       "date_label": "2026년 12월 22일 화요일",
-      "reference_time": "2026-12-22 10:25 KST",
-      "checked_at": "2026-12-22 11:04 KST",
+      "reference_time": "2026-12-22 17:25 KST",
+      "checked_at": "2026-12-22 17:36 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
+        {
+          "id": "set7",
+          "round": "2026-12-22 17:25",
+          "category": "사회 · 일자리",
+          "accent": "#5B8DEF",
+          "headline": "국민 40% \"AI가 일자리 줄일 것\"…절반은 \"신입 채용 유지해야\"",
+          "sub": "동아일보·공공의창 공동설문 · 20~69세 1,000명 대상",
+          "image": "images/2026-12-22/set7-cover.jpg",
+          "image_alt": "햇살 드는 밝은 사무실의 책상과 모니터, 큰 창으로 들어오는 아침 자연광",
+          "lead": "동아일보·공공의창 공동설문 · 20~69세 1,000명 대상",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "'일자리 감소' 39.1%\n'효율 증가·편리함' 18.8%",
+              "text": "동아일보가 비영리 공공조사 네트워크 '공공의창'과 함께 진행한 설문조사에서 응답자의 39.1%가 AI 확산에 따라 가장 두드러질 변화로 '사람이 하던 일자리 감소'를 꼽았어요 · '일의 효율이 증가하고 생활이 더 편리해질 것' 18.8%, '새로운 산업과 일자리가 생겨날 것' 8.6%, '일하는 시간이 줄고 여가와 돌봄에 쓰는 시간이 늘어날 것' 8.1% 순이었습니다 · 이번 조사는 지난달 20~25일 여론조사기관 서던포스트가 전국 만 20~69세 남녀 1,000명을 대상으로 사회기여조사 방식으로 진행했습니다 · 최근 도입 논의가 활발한 '피지컬 AI'와 관련해서는 41.4%가 '학습에 기여한 노동자의 일자리가 줄어드는 것'을 가장 우려되는 부분으로 꼽았습니다"
+            },
+            {
+              "label": "포인트 2",
+              "title": "신입 채용 유지해야 51.2%\n20·30대는 절반 미만",
+              "text": "응답자의 절반 이상(51.2%)은 전체적인 일자리 파이가 감소하더라도 기업이 기존 직원의 근로시간이나 임금을 조정해 신입 채용을 유지해야 한다고 답했어요 · '신입 채용을 줄이더라도 기존 직원의 고용을 지켜야 한다'는 응답은 13.9%에 그쳤습니다 · 연령대별로는 50대 60.1%와 60대 65.5%가 과반수 동의한 반면 20대 48.3%와 30대 34.8%는 절반도 동의하지 않았습니다 · 정부가 AI 확산으로 일자리를 잃게 될 취약계층을 위해 우선 추진해야 할 지원으로는 49.6%가 직무 전환과 재취업 지원을 꼽았고, AI로 늘어난 경제적 이익을 임금과 근로조건 개선에 우선 활용해야 한다는 응답은 33.8%였습니다"
+            }
+          ],
+          "tips": [
+            "설문조사 결과로 확정된 정책은 아니에요",
+            "서던포스트가 11월 20~25일 전국 만 20~69세 남녀 1,000명을 대상으로 조사했어요"
+          ],
+          "source": {
+            "media": "동아일보·공공의창",
+            "title": "동아일보·공공의창 '국민 40% \"AI가 일자리 줄일 것\"…절반은 \"신입 채용 유지해야\"'(2026.12.22 04:30)",
+            "url": "https://www.donga.com/news/Society/article/all/20261222/135242077/2",
+            "published": "2026.12.22",
+            "extra": "동아일보·공공의창 공동설문 · 서던포스트 11월 20~25일 전국 20~69세 1,000명"
+          }
+        },
+        {
+          "id": "set8",
+          "round": "2026-12-22 17:25",
+          "category": "경제 · 전망",
+          "accent": "#57B894",
+          "headline": "한은 \"내년 美 경제 2%대 성장…AI 투자 위축·고금리는 변수\"",
+          "sub": "한국은행 뉴욕사무소 전망 · 잠재성장률 웃도는 2%대 초반",
+          "image": "images/2026-12-22/set8-cover.jpg",
+          "image_alt": "햇살 드는 금융가의 유리 빌딩 숲과 푸른 나무, 맑은 아침 하늘",
+          "lead": "한국은행 뉴욕사무소 전망 · 잠재성장률 웃도는 2%대 초반",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "잠재성장률 웃도는\n2%대 초반 성장 전망",
+              "text": "한국은행 뉴욕사무소가 21일(현지 시간) '2027년 미국경제 전망 및 주요 이슈' 보고서를 발표했어요 · 긴축적인 금융 여건과 지정학적 불안, 소비 증가세 둔화에도 불구하고 내년 미국 경제는 잠재성장률을 웃도는 2%대 초반의 성장세를 이어갈 것으로 전망했습니다 · 물가상승률 둔화로 가계의 실질 구매력이 높아지고 AI 관련 투자도 내년까지 높은 수준을 유지할 것으로 예상되기 때문입니다 · 다만 내년 미국의 물가 오름세는 올해보다 둔화되겠지만 연준의 물가 목표치(연 2%)를 상당 기간 웃돌 것으로 봤습니다"
+            },
+            {
+              "label": "포인트 2",
+              "title": "내년 1월 금리 인상 예상 10곳\n재정적자 GDP 6.2%",
+              "text": "대부분의 투자은행은 연준이 내년 1분기 중 정책금리를 두 차례 인상한 뒤 연말까지 동결할 것으로 예상하고 있어요 · 주요 투자은행 10곳 중 7곳은 내년 두 차례 금리 인상을 전망했고, 10곳 모두 내년 1월 금리 인상을 예상했습니다 · 2026회계연도 미국의 재정적자는 2조 달러(약 2,670조 원)로 국내총생산(GDP) 대비 6.2%를 기록했습니다 · 한은은 내년 금융시장의 주요 위험 요인으로 AI 투자 위축과 연준의 긴축 기조 강화를 꼽았습니다"
+            }
+          ],
+          "tips": [
+            "한국은행 전망과 투자은행 예상치로 확정된 수치는 아니에요",
+            "2026회계연도 미국 재정적자는 2조 달러로 GDP 대비 6.2%를 기록했어요"
+          ],
+          "source": {
+            "media": "동아일보(한국은행 뉴욕사무소)",
+            "title": "동아일보 '한은 \"내년 美 경제 2%대 성장…AI 투자 위축·고금리는 변수\"'(2026.12.22 07:10)",
+            "url": "https://www.donga.com/news/Economy/article/all/20261222/135243465/1",
+            "published": "2026.12.22",
+            "extra": "한국은행 뉴욕사무소 '2027년 미국경제 전망' 보고서 · 21일(현지) 기자간담회"
+          }
+        },
+        {
+          "id": "set9",
+          "round": "2026-12-22 17:25",
+          "category": "외환 · 환율",
+          "accent": "#C9A227",
+          "headline": "원·달러 환율 1,335.0원…뉴욕증시 상승에 달러 약세",
+          "sub": "22일 오전 7시 기준 · 전 거래일 주간 종가보다 2.6원↑",
+          "image": "images/2026-12-22/set9-cover.jpg",
+          "image_alt": "햇살 드는 창가 책상 위의 계산기와 동전, 노트와 커피잔",
+          "lead": "22일 오전 7시 기준 · 전 거래일 주간 종가보다 2.6원↑",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "원·달러 환율 1,335.0원\n전 거래일 종가보다 2.6원↑",
+              "text": "22일 오전 7시 서울외환시장에서 원·달러 환율은 전거래일 주간 거래 종가(오후 3시 30분 기준)와 비교해 2.6원 오른 1,335.0원을 기록했어요 · 간밤 미 달러화는 뉴욕증시 상승에 따른 안전자산 수요 약화와 연말 차익실현 매물 출회 등에 하락했습니다 · 중국의 내년도 적극적인 재정정책 추진 소식과 뉴욕증시 상승으로 위험자산 투자심리가 개선된 점도 달러 약세에 영향을 줬어요 · 지난주까지 달러화가 8주 연속 상승한 데 따른 부담과 연말 휴가 시즌을 앞둔 달러 매수 포지션 청산도 약세 요인으로 작용했습니다"
+            },
+            {
+              "label": "포인트 2",
+              "title": "1월 연준 금리 인상 확률 80%대\n긴축 경계감이 하락폭 제한",
+              "text": "이번 주 미국 11월 PCE 물가 발표를 앞두고 내년 1월 연방준비제도(연준)의 25bp 추가 금리 인상 확률이 80%대를 유지하는 등 긴축 경계감은 달러의 하락폭을 제한하는 요인으로 작용했습니다 · 유로화는 최근 약세에 따른 되돌림과 위험자산 투자심리 개선에 달러 대비 상승했고 엔화도 소폭 강세를 나타냈습니다 · 이 수치는 22일 오전 7시 기준으로 오후 3시 30분 장 마감 종가와 다를 수 있습니다"
+            }
+          ],
+          "tips": [
+            "22일 오전 7시 기준 환율로, 오후 3시 30분 장 마감 종가와 다를 수 있어요",
+            "이 내용은 투자 권유가 아니에요"
+          ],
+          "source": {
+            "media": "조세일보",
+            "title": "조세일보 '원·달러 환율, 1335.0원…달러, 뉴욕 증시 상승에 약세'(2026.12.22 07:48)",
+            "url": "https://m.joseilbo.com/news/view.htm?newsid=582333",
+            "published": "2026.12.22",
+            "extra": "22일 오전 7시 서울외환시장 기준 · 오후 3시 30분 장 마감 종가 아님"
+          }
+        },
         {
           "id": "set4",
           "round": "2026-12-22 10:25",
@@ -244,6 +346,211 @@
       ],
       "deals": [
         {
+          "id": "seveneleven-christmas-chicken-2026",
+          "image": "assets/images/library/seveneleven-christmas-chicken-2026.jpg",
+          "image_alt": "햇살 드는 밝은 주방 식탁 위의 통닭튀김 종이 상자와 크리스피 치킨",
+          "store": "세븐일레븐",
+          "brand_line": "세븐일레븐 · 크리스마스 치킨 홈파티 행사",
+          "title": "세븐일레븐\n크리스마스 치킨 홈파티",
+          "benefit": "옛날통닭 12,900원 → 8,720원",
+          "benefit_kind": "",
+          "glance": "옛날통닭 12,900원 → 8,720원",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12.24~12.31 · 세븐일레븐 매장·세븐앱",
+          "period_short": "12.31까지",
+          "why": "세븐일레븐이 크리스마스와 연말 홈파티 수요를 겨냥해 12월 24일부터 31일까지 '크리스마스 치킨 홈파티 행사'를 진행합니다. 정가 1만2,900원인 '옛날통닭한마리'(750g)를 1만900원에 판매하고, 세븐앱 당일픽업 예약이나 매장 네이버페이 결제를 더하면 8,720원까지 내려갑니다.",
+          "conditions": [
+            "'옛날통닭한마리'(750g) 정가 12,900원 → 행사가 10,900원(2,000원 할인)",
+            "세븐앱 당일픽업 예약 시 2,000원 추가 할인 → 8,900원",
+            "매장에서 네이버페이 포인트·머니로 결제 시 8,720원",
+            "'크리스피순살치킨버켓' 정가 9,900원 → 같은 방식으로 7,900원대",
+            "12월 24일~31일 행사 · 점포별 재고에 따라 다를 수 있음"
+          ],
+          "link": "https://www.mk.co.kr/news/business/12239056",
+          "link_label": "매일경제 기사로 보기",
+          "link_note": "세븐일레븐 행사를 소개한 매일경제 기사로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#E8682B",
+          "verified": {
+            "at": "2026-12-22 17:40 KST"
+          }
+        },
+        {
+          "id": "coupang-bebeen-120-wipes-120x10",
+          "image": "assets/images/library/coupang-bebeen-120-wipes-120x10.jpg",
+          "image_alt": "Bebeen 120 유아물티슈 캡형 50g 120매 10개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "Bebeen 120 유아물티슈 캡형 120매 10개",
+          "title": "Bebeen 120 유아물티슈 캡형,\n50g, 120매, 10개",
+          "benefit": "9,600원",
+          "benefit_kind": "",
+          "glance": "25,900원 → 9,600원 (62%)",
+          "price_now": "9,600원",
+          "price_before": "25,900원",
+          "period": "12.22 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "Bebeen 120 유아물티슈 캡형은 120매입 물티슈 10개 묶음 구성입니다. 뚜껑이 달린 캡형 포장이라 한 장씩 뽑아 쓰기 간편하고, 아기 엉덩이·손·얼굴을 닦는 데 두고 쓰기 좋아요.",
+          "conditions": [
+            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jFRxxpi7mC",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jFRxxpi7mC",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-22 07:30 KST"
+          }
+        },
+        {
+          "id": "toss-gyeongbuk-hongro-apple-2kg",
+          "image": "images/2026-12-22/deal-toss-gyeongbuk-hongro-apple-2kg.jpg",
+          "image_alt": "국내산 경북 홍로사과 18과내외 2kg 1박스 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "국내산 경북 홍로사과, 18과내외, 2kg, 1박스",
+          "title": "국내산 경북 홍로사과,\n18과내외, 2kg, 1박스",
+          "benefit": "7,600원 (48% 할인)",
+          "benefit_kind": "",
+          "glance": "14,900원 → 7,600원 (48%) · 선착순 특가",
+          "price_now": "7,600원",
+          "price_before": "14,900원",
+          "price_note": "",
+          "period": "~12.22 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 국내산 경북 홍로사과(18과내외, 2kg, 1박스)를 14,900원에서 7,600원(48% 할인)에 판매합니다. 아삭하고 단맛이 좋은 홍로사과 2kg 한 박스 구성이라 온 가족 간식으로 두고 먹기 좋습니다.",
+          "conditions": [
+            "2kg · 18과내외 · 1박스 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/fGIUzT9a",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/fGIUzT9a",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-22 17:40 KST"
+          }
+        },
+        {
+          "id": "emart24-year-end-chef-2026",
+          "image": "assets/images/library/emart24-year-end-chef-2026.jpg",
+          "image_alt": "햇살 드는 밝은 홈파티 식탁 위의 로제마라샹궈와 김밥, 에그샌드위치, 와인",
+          "store": "이마트24",
+          "brand_line": "이마트24 · 연말 박은영 셰프 협업 신제품 3종·와인/맥주 할인",
+          "title": "이마트24\n연말 먹거리·주류 할인",
+          "benefit": "셰프 협업 3종 30% · 와인 최대 31%",
+          "benefit_kind": "",
+          "glance": "셰프 협업 3종 30% · 와인 최대 31%",
+          "price_now": "",
+          "price_before": "",
+          "price_note": "",
+          "period": "12월 한 달·12.31까지 · 이마트24 매장",
+          "period_short": "12.31까지",
+          "why": "이마트24가 연말 모임 수요를 겨냥해 박은영 셰프와 협업한 신제품 3종과 와인·맥주 할인 행사를 진행합니다. 셰프 협업 상품은 행사 카드로 결제하면 30% 할인되고, 자체 와인 브랜드 '꼬모' 11종은 최대 31% 저렴해집니다.",
+          "conditions": [
+            "박은영 셰프 협업 3종('여신로제마라샹궈', '여신고추잡채김밥', '칠리새우 에그샌드위치') · KB국민·NH농협·삼성·우리카드 결제 시 30% 할인",
+            "자체 와인 '꼬모(COMO)' 11종 19~31% 할인(12월 한 달간)",
+            "500ml 맥주 4입 번들 11종 1만 원 · 카카오페이·네이버페이 등 일부 간편결제 시 30% 추가 페이백",
+            "개별 정가와 할인 후 금액은 매장·앱에서 확인 · 점포별 재고 상이"
+          ],
+          "link": "https://www.yna.co.kr/view/AKR20261221017600030",
+          "link_label": "연합뉴스 기사로 보기",
+          "link_note": "이마트24 행사를 소개한 연합뉴스 기사로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#2E7D5B",
+          "verified": {
+            "at": "2026-12-22 17:40 KST"
+          }
+        },
+        {
+          "id": "coupang-coca-cola-original-unlabeled-370ml24",
+          "image": "assets/images/library/coupang-coca-cola-original-unlabeled-370ml24.jpg",
+          "image_alt": "코카콜라 오리지널 무라벨 370ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코카콜라 오리지널 무라벨 370ml 24개",
+          "title": "코카콜라 오리지널 무라벨,\n370ml, 24개",
+          "benefit": "16,990원",
+          "benefit_kind": "",
+          "glance": "28,600원 → 16,990원 (40%)",
+          "price_now": "16,990원",
+          "price_before": "28,600원",
+          "period": "12.22 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코카콜라 오리지널 무라벨은 370ml 페트병 24개 묶음 구성입니다. 라벨을 뺀 라벨프리(무라벨) 포장이라 분리배출이 간편하고, 24개를 한 번에 받아 두고 마시기 좋아요.",
+          "conditions": [
+            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jFRArRXUfk",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jFRArRXUfk",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-22 07:30 KST"
+          }
+        },
+        {
+          "id": "toss-mini-snack-set-11-637g",
+          "image": "images/2026-12-22/deal-toss-mini-snack-set-11-637g.jpg",
+          "image_alt": "미니과자 세트 11종 637g 1세트 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "미니과자 세트, 11종, 637g, 1세트",
+          "title": "미니과자 세트,\n11종, 637g, 1세트",
+          "benefit": "12,900원 (27% 할인)",
+          "benefit_kind": "",
+          "glance": "17,900원 → 12,900원 (27%) · 선착순 특가",
+          "price_now": "12,900원",
+          "price_before": "17,900원",
+          "price_note": "",
+          "period": "~12.22 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 미니과자 세트(11종, 637g, 1세트)를 17,900원에서 12,900원(27% 할인)에 판매합니다. 11가지 미니 과자와 초콜릿을 한 상자에 담은 구성이라 연말 간식이나 선물용으로 나누어 먹기 좋습니다.",
+          "conditions": [
+            "11종 · 637g · 1세트 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/3eo9Hobp",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/3eo9Hobp",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-22 17:40 KST"
+          }
+        },
+        {
           "id": "parisbaguette-christmas-store-2026",
           "image": "assets/images/library/parisbaguette-christmas-store-2026.jpg",
           "image_alt": "햇살 드는 밝은 베이커리 창가 테이블 위의 딸기 생크림 크리스마스 케이크와 초콜릿 케이크",
@@ -279,30 +586,30 @@
           }
         },
         {
-          "id": "coupang-bebeen-120-wipes-120x10",
-          "image": "assets/images/library/coupang-bebeen-120-wipes-120x10.jpg",
-          "image_alt": "Bebeen 120 유아물티슈 캡형 50g 120매 10개 제품 사진",
+          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g32",
+          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g32.jpg",
+          "image_alt": "곰곰 광천 도시락김 5g 32개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "Bebeen 120 유아물티슈 캡형 120매 10개",
-          "title": "Bebeen 120 유아물티슈 캡형,\n50g, 120매, 10개",
-          "benefit": "9,600원",
+          "brand_line": "곰곰 광천 도시락김 5g 32봉",
+          "title": "곰곰 광천 도시락김,\n5g, 32개",
+          "benefit": "9,490원",
           "benefit_kind": "",
-          "glance": "25,900원 → 9,600원 (62%)",
-          "price_now": "9,600원",
-          "price_before": "25,900원",
+          "glance": "12,900원 → 9,490원 (26%)",
+          "price_now": "9,490원",
+          "price_before": "12,900원",
           "period": "12.22 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "Bebeen 120 유아물티슈 캡형은 120매입 물티슈 10개 묶음 구성입니다. 뚜껑이 달린 캡형 포장이라 한 장씩 뽑아 쓰기 간편하고, 아기 엉덩이·손·얼굴을 닦는 데 두고 쓰기 좋아요.",
+          "why": "곰곰 광천 도시락김은 재래김을 바삭하게 구운 소포장 도시락김으로, 5g 32봉(총 160g) 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
           "conditions": [
             "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jFRxxpi7mC",
+          "link": "https://link.coupang.com/a/jFRCmdwHPo",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRxxpi7mC",
+            "url": "https://link.coupang.com/a/jFRCmdwHPo",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -382,30 +689,30 @@
           }
         },
         {
-          "id": "coupang-coca-cola-original-unlabeled-370ml24",
-          "image": "assets/images/library/coupang-coca-cola-original-unlabeled-370ml24.jpg",
-          "image_alt": "코카콜라 오리지널 무라벨 370ml 24개 제품 사진",
+          "id": "coupang-ikekkushae-handwash-refill-1-8l2",
+          "image": "assets/images/library/coupang-ikekkushae-handwash-refill-1-8l2.jpg",
+          "image_alt": "아이깨끗해 핸드워시 순 파우더향 리필용 1.8L 2개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "코카콜라 오리지널 무라벨 370ml 24개",
-          "title": "코카콜라 오리지널 무라벨,\n370ml, 24개",
-          "benefit": "16,990원",
+          "brand_line": "아이깨끗해 핸드워시 순 파우더향 리필 1.8L 2개",
+          "title": "아이깨끗해 핸드워시 순 파우더향 리필용,\n1.8L, 2개",
+          "benefit": "14,920원",
           "benefit_kind": "",
-          "glance": "28,600원 → 16,990원 (40%)",
-          "price_now": "16,990원",
-          "price_before": "28,600원",
+          "glance": "29,800원 → 14,920원 (49%)",
+          "price_now": "14,920원",
+          "price_before": "29,800원",
           "period": "12.22 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "코카콜라 오리지널 무라벨은 370ml 페트병 24개 묶음 구성입니다. 라벨을 뺀 라벨프리(무라벨) 포장이라 분리배출이 간편하고, 24개를 한 번에 받아 두고 마시기 좋아요.",
+          "why": "아이깨끗해 핸드워시 순 파우더향 리필용은 1.8L 대용량 리필 파우치 2개 구성입니다. 다 쓴 핸드워시 용기에 리필해 쓰는 타입이라 욕실·주방에 두고 부담 없이 쓸 수 있어요.",
           "conditions": [
             "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jFRArRXUfk",
+          "link": "https://link.coupang.com/a/jFRDxdJINo",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRArRXUfk",
+            "url": "https://link.coupang.com/a/jFRDxdJINo",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -484,36 +791,36 @@
           }
         },
         {
-          "id": "coupang-gomgom-gwangcheon-dosirak-gim-5g32",
-          "image": "assets/images/library/coupang-gomgom-gwangcheon-dosirak-gim-5g32.jpg",
-          "image_alt": "곰곰 광천 도시락김 5g 32개 제품 사진",
+          "id": "coupang-woosamgyeop-roll-800g",
+          "image": "assets/images/library/coupang-woosamgyeop-roll-800g.jpg",
+          "image_alt": "미국산 돌돌말이 우삼겹(냉동) 800g 1개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "곰곰 광천 도시락김 5g 32봉",
-          "title": "곰곰 광천 도시락김,\n5g, 32개",
-          "benefit": "9,490원",
+          "brand_line": "미국산 돌돌말이 우삼겹 800g 1개",
+          "title": "미국산 돌돌말이 우삼겹(냉동),\n800g, 1개",
+          "benefit": "12,770원",
           "benefit_kind": "",
-          "glance": "12,900원 → 9,490원 (26%)",
-          "price_now": "9,490원",
-          "price_before": "12,900원",
+          "glance": "23,900원 → 12,770원 (46%)",
+          "price_now": "12,770원",
+          "price_before": "23,900원",
           "period": "12.22 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "곰곰 광천 도시락김은 재래김을 바삭하게 구운 소포장 도시락김으로, 5g 32봉(총 160g) 구성입니다. 밥 도시락·간식·반찬으로 한 봉씩 간편하게 꺼내 먹기 좋아요.",
+          "why": "미국산 돌돌말이 우삼겹은 얇게 돌돌 말아 놓은 냉동 우삼겹 800g 구성입니다. 구이나 샤브샤브, 볶음 요리 등에 냉동고에서 바로 꺼내 쓰기 좋아요.",
           "conditions": [
             "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jFRCmdwHPo",
+          "link": "https://link.coupang.com/a/jFREuGTUL6",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRCmdwHPo",
+            "url": "https://link.coupang.com/a/jFREuGTUL6",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-22 07:30 KST"
+            "at": "2026-12-22 11:05 KST"
           }
         },
         {
@@ -585,36 +892,36 @@
           }
         },
         {
-          "id": "coupang-ikekkushae-handwash-refill-1-8l2",
-          "image": "assets/images/library/coupang-ikekkushae-handwash-refill-1-8l2.jpg",
-          "image_alt": "아이깨끗해 핸드워시 순 파우더향 리필용 1.8L 2개 제품 사진",
+          "id": "coupang-shisler-liquid-detergent-april-3-05l2",
+          "image": "assets/images/library/coupang-shisler-liquid-detergent-april-3-05l2.jpg",
+          "image_alt": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "아이깨끗해 핸드워시 순 파우더향 리필 1.8L 2개",
-          "title": "아이깨끗해 핸드워시 순 파우더향 리필용,\n1.8L, 2개",
-          "benefit": "14,920원",
+          "brand_line": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개",
+          "title": "쉬슬러 액체세제 에이프릴 본품,\n3.05L, 2개",
+          "benefit": "10,200원",
           "benefit_kind": "",
-          "glance": "29,800원 → 14,920원 (49%)",
-          "price_now": "14,920원",
-          "price_before": "29,800원",
+          "glance": "23,900원 → 10,200원 (57%)",
+          "price_now": "10,200원",
+          "price_before": "23,900원",
           "period": "12.22 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "아이깨끗해 핸드워시 순 파우더향 리필용은 1.8L 대용량 리필 파우치 2개 구성입니다. 다 쓴 핸드워시 용기에 리필해 쓰는 타입이라 욕실·주방에 두고 부담 없이 쓸 수 있어요.",
+          "why": "쉬슬러 액체세제 에이프릴 본품은 3.05L 대용량 2개 구성입니다. 한 통이 커서 오래 두고 쓰기 좋고, 본품 두 통을 한 번에 받아볼 수 있어요.",
           "conditions": [
             "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jFRDxdJINo",
+          "link": "https://link.coupang.com/a/jFRFqWVyW4",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRDxdJINo",
+            "url": "https://link.coupang.com/a/jFRFqWVyW4",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-22 07:30 KST"
+            "at": "2026-12-22 11:05 KST"
           }
         },
         {
@@ -653,30 +960,30 @@
           }
         },
         {
-          "id": "coupang-woosamgyeop-roll-800g",
-          "image": "assets/images/library/coupang-woosamgyeop-roll-800g.jpg",
-          "image_alt": "미국산 돌돌말이 우삼겹(냉동) 800g 1개 제품 사진",
+          "id": "coupang-toreta-zero-ion-500ml24",
+          "image": "assets/images/library/coupang-toreta-zero-ion-500ml24.jpg",
+          "image_alt": "토레타 제로 이온음료 500ml 24개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "미국산 돌돌말이 우삼겹 800g 1개",
-          "title": "미국산 돌돌말이 우삼겹(냉동),\n800g, 1개",
-          "benefit": "12,770원",
+          "brand_line": "토레타 제로 이온음료 500ml 24개",
+          "title": "토레타 제로 이온음료,\n500ml, 24개",
+          "benefit": "14,360원",
           "benefit_kind": "",
-          "glance": "23,900원 → 12,770원 (46%)",
-          "price_now": "12,770원",
-          "price_before": "23,900원",
+          "glance": "24,200원 → 14,360원 (40%)",
+          "price_now": "14,360원",
+          "price_before": "24,200원",
           "period": "12.22 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "미국산 돌돌말이 우삼겹은 얇게 돌돌 말아 놓은 냉동 우삼겹 800g 구성입니다. 구이나 샤브샤브, 볶음 요리 등에 냉동고에서 바로 꺼내 쓰기 좋아요.",
+          "why": "토레타 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 이온음료로, 24개를 한 번에 받아 두고 마시기 좋아요.",
           "conditions": [
             "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jFREuGTUL6",
+          "link": "https://link.coupang.com/a/jFRGrGMHYW",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFREuGTUL6",
+            "url": "https://link.coupang.com/a/jFRGrGMHYW",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -721,30 +1028,30 @@
           }
         },
         {
-          "id": "coupang-shisler-liquid-detergent-april-3-05l2",
-          "image": "assets/images/library/coupang-shisler-liquid-detergent-april-3-05l2.jpg",
-          "image_alt": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개 제품 사진",
+          "id": "coupang-victoria-sparkling-water-500ml20",
+          "image": "assets/images/library/coupang-victoria-sparkling-water-500ml20.jpg",
+          "image_alt": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개",
-          "title": "쉬슬러 액체세제 에이프릴 본품,\n3.05L, 2개",
-          "benefit": "10,200원",
+          "brand_line": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개",
+          "title": "웅진빅토리아 더 빅토리아\n플레인 탄산수 500ml, 20개",
+          "benefit": "8,530원",
           "benefit_kind": "",
-          "glance": "23,900원 → 10,200원 (57%)",
-          "price_now": "10,200원",
-          "price_before": "23,900원",
+          "glance": "20,000원 → 8,530원 (57%)",
+          "price_now": "8,530원",
+          "price_before": "20,000원",
           "period": "12.22 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "쉬슬러 액체세제 에이프릴 본품은 3.05L 대용량 2개 구성입니다. 한 통이 커서 오래 두고 쓰기 좋고, 본품 두 통을 한 번에 받아볼 수 있어요.",
+          "why": "웅진빅토리아 더 빅토리아 플레인 탄산수는 500ml 페트병 20개 구성입니다. 플레인(무향) 탄산수라 그대로 마시거나 음료 베이스로 활용하기 좋아요.",
           "conditions": [
             "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jFRFqWVyW4",
+          "link": "https://link.coupang.com/a/jFRHq2P9e8",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRFqWVyW4",
+            "url": "https://link.coupang.com/a/jFRHq2P9e8",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -789,39 +1096,6 @@
           }
         },
         {
-          "id": "coupang-toreta-zero-ion-500ml24",
-          "image": "assets/images/library/coupang-toreta-zero-ion-500ml24.jpg",
-          "image_alt": "토레타 제로 이온음료 500ml 24개 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "토레타 제로 이온음료 500ml 24개",
-          "title": "토레타 제로 이온음료,\n500ml, 24개",
-          "benefit": "14,360원",
-          "benefit_kind": "",
-          "glance": "24,200원 → 14,360원 (40%)",
-          "price_now": "14,360원",
-          "price_before": "24,200원",
-          "period": "12.22 · 쿠팡 골드박스 특가",
-          "period_short": "오늘 자정까지",
-          "why": "토레타 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 이온음료로, 24개를 한 번에 받아 두고 마시기 좋아요.",
-          "conditions": [
-            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jFRGrGMHYW",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRGrGMHYW",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
-          "verified": {
-            "at": "2026-12-22 11:05 KST"
-          }
-        },
-        {
           "id": "toss-sento-junior-toothbrush-step3-12x2",
           "image": "images/2026-12-22/deal-toss-sento-junior-toothbrush-step3-12x2.jpg",
           "image_alt": "센토 주니어 세이프 딥클린 초미세모 어린이 칫솔 STEP 3 혼합구성 12개입 2세트 제품 사진",
@@ -852,39 +1126,6 @@
             "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#0064FF",
-          "verified": {
-            "at": "2026-12-22 11:05 KST"
-          }
-        },
-        {
-          "id": "coupang-victoria-sparkling-water-500ml20",
-          "image": "assets/images/library/coupang-victoria-sparkling-water-500ml20.jpg",
-          "image_alt": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개",
-          "title": "웅진빅토리아 더 빅토리아\n플레인 탄산수 500ml, 20개",
-          "benefit": "8,530원",
-          "benefit_kind": "",
-          "glance": "20,000원 → 8,530원 (57%)",
-          "price_now": "8,530원",
-          "price_before": "20,000원",
-          "period": "12.22 · 쿠팡 골드박스 특가",
-          "period_short": "오늘 자정까지",
-          "why": "웅진빅토리아 더 빅토리아 플레인 탄산수는 500ml 페트병 20개 구성입니다. 플레인(무향) 탄산수라 그대로 마시거나 음료 베이스로 활용하기 좋아요.",
-          "conditions": [
-            "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jFRHq2P9e8",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jFRHq2P9e8",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
           "verified": {
             "at": "2026-12-22 11:05 KST"
           }
@@ -927,7 +1168,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-22 11:05 KST",
+        "checked_at": "2026-12-22 17:40 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
