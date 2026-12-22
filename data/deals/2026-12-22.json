@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "checked_at": "2026-12-22 10:35 KST",
-  "checked_by": "2026-12-22 10:35 KST 점심 회차 추가: 일반 할인 2건(파리바게뜨 크리스마스 케이크 매장 할인·CU NH농협카드 12월 편의점 결제 혜택)을 추가하고, 기존 10건(뚜레쥬르·신세계몰·쿠팡 4건·토스 4건)은 내용 그대로 유지한 채 맨 위 일반 할인 → 쿠파스 → 토스 순 교차로 재정렬했습니다. 오늘 검증 할인 12건(일반 4·쿠팡 4·토스 4).",
+  "checked_at": "2026-12-22 11:05 KST",
+  "checked_by": "2026-12-22 11:05 KST 쿠파스 게시 회차 추가: 쿠팡 골드박스 5~8번(4건)·토스 선착순특가 5~8번(4건)을 추가하고, 기존 12건은 내용 그대로 유지한 채 전체 20건을 맨 위 일반 할인 → 쿠파스 → 토스 교차 순으로 정렬했습니다. 오늘 검증 할인 20건(일반 4·쿠팡 8·토스 8).",
   "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
   "deals": [
     {
@@ -459,6 +459,310 @@
         "http": 200,
         "at": "2026-12-22 05:10 KST",
         "evidence": "원가·할인가는 2026-12-22 05:04 KST 토스 앱 실측 스크린샷 확인값(8,000원 → 3,990원) 기준이며, 할인율은 (1-3,990/8,000) 계산값을 내림한 50%입니다. 쉐어링크 링크 https://toss.shopping/_m/DBi9vOPx 는 2026-12-22 05:10 KST HTTP 200으로 열리며 상품 페이지 제목 '물하나 지리산 물하나 무라벨, 2L, 6개 | 토스쇼핑', 리뷰 50개·평점 4.7점·내일 도착 예정 표시를 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
+    {
+      "id": "coupang-woosamgyeop-roll-800g",
+      "image": "assets/images/library/coupang-woosamgyeop-roll-800g.jpg",
+      "image_alt": "미국산 돌돌말이 우삼겹(냉동) 800g 1개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "미국산 돌돌말이 우삼겹 800g 1개",
+      "title": "미국산 돌돌말이 우삼겹(냉동),\n800g, 1개",
+      "benefit": "12,770원",
+      "benefit_kind": "",
+      "glance": "23,900원 → 12,770원 (46%)",
+      "price_now": "12,770원",
+      "price_before": "23,900원",
+      "period": "12.22 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "미국산 돌돌말이 우삼겹은 얇게 돌돌 말아 놓은 냉동 우삼겹 800g 구성입니다. 구이나 샤브샤브, 볶음 요리 등에 냉동고에서 바로 꺼내 쓰기 좋아요.",
+      "conditions": [
+        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jFREuGTUL6",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jFREuGTUL6",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jFREuGTUL6",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 5번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/346706185055194-c097c6fb-bc84-41e3-aa75-bbe570722a7d.jpg)을 800x800ex 크기로 내려받아 확인 — '냉동' 표기와 돌돌 말린 우삼겹 접시 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFREuGTUL6 는 2026-12-22 11:01 KST HTTP 302로 상품번호 6442038712로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,130/23,900=46.6% 계산값을 쿠팡 표기처럼 내림한 46%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "toss-bareun-pork-gukbap-500g5",
+      "image": "images/2026-12-22/deal-toss-bareun-pork-gukbap-500g5.jpg",
+      "image_alt": "바른 돼지국밥 500g 5개 제품 사진",
+      "store": "토스쇼핑",
+      "brand_line": "바른 돼지국밥 500g 5개",
+      "title": "바른 돼지국밥,\n500g, 5개",
+      "benefit": "14,900원 (44% 할인)",
+      "benefit_kind": "",
+      "glance": "26,900원 → 14,900원 (44%) · 선착순 특가",
+      "price_now": "14,900원",
+      "price_before": "26,900원",
+      "price_note": "",
+      "period": "~12.22 자정 · 토스쇼핑",
+      "period_short": "오늘 자정까지",
+      "why": "토스쇼핑 선착순 특가로 바른 돼지국밥(500g, 5개)을 26,900원에서 14,900원(44% 할인)에 판매합니다. 500g들이 즉석국밥 5봉 구성이라, 데워서 바로 한 끼 식사로 챙기기 좋습니다.",
+      "conditions": [
+        "500g · 5개 구성",
+        "선착순 특가로 조기 품절될 수 있습니다.",
+        "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+      ],
+      "link": "https://toss.shopping/_m/Bbl57nPl",
+      "link_label": "토스쇼핑에서 보기",
+      "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+      "affiliate": {
+        "provider": "토스쇼핑 쉐어링크",
+        "url": "https://toss.shopping/_m/Bbl57nPl",
+        "cta_label": "토스쇼핑에서 보기",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "토스쇼핑 쉐어링크 필수 고지 문구를 카드 전용 영역에 표시합니다."
+      },
+      "accent": "#0064FF",
+      "verified": {
+        "page": "https://toss.shopping/_m/Bbl57nPl",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "원가·할인가는 2026-12-22 05:04 KST 토스 앱 실측 스크린샷 확인값(26,900원 → 14,900원) 기준이며, 할인율은 (1-14,900/26,900) 계산값을 내림한 44%입니다. 쉐어링크 링크 https://toss.shopping/_m/Bbl57nPl 는 2026-12-22 11:01 KST HTTP 200으로 열리며 상품 페이지 제목 '바른 돼지국밥, 500g, 5개 | 토스쇼핑', 리뷰 7,397개·평점 4.6점·즉석국밥 1위·내일 도착 예정 표시를 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
+    {
+      "id": "coupang-shisler-liquid-detergent-april-3-05l2",
+      "image": "assets/images/library/coupang-shisler-liquid-detergent-april-3-05l2.jpg",
+      "image_alt": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "쉬슬러 액체세제 에이프릴 본품 3.05L 2개",
+      "title": "쉬슬러 액체세제 에이프릴 본품,\n3.05L, 2개",
+      "benefit": "10,200원",
+      "benefit_kind": "",
+      "glance": "23,900원 → 10,200원 (57%)",
+      "price_now": "10,200원",
+      "price_before": "23,900원",
+      "period": "12.22 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "쉬슬러 액체세제 에이프릴 본품은 3.05L 대용량 2개 구성입니다. 한 통이 커서 오래 두고 쓰기 좋고, 본품 두 통을 한 번에 받아볼 수 있어요.",
+      "conditions": [
+        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jFRFqWVyW4",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jFRFqWVyW4",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jFRFqWVyW4",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 6번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1035786741690245-070f308e-5264-4205-866c-1540f2e445d8.jpeg)을 800x800ex 크기로 내려받아 확인 — 'Shesler' 표기와 파란색 세제 통 2개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRFqWVyW4 는 2026-12-22 11:01 KST HTTP 302로 상품번호 1443576519로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 13,700/23,900=57.3% 계산값을 쿠팡 표기처럼 내림한 57%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "toss-lactofit-dangcare-100x3-set",
+      "image": "images/2026-12-22/deal-toss-lactofit-dangcare-100x3-set.jpg",
+      "image_alt": "종근당건강 락토핏 당케어 100포 3개 + 락토핏 코어 30포 + 오늘비움 2병 제품 사진",
+      "store": "토스쇼핑",
+      "brand_line": "종근당건강 락토핏 당케어 100포 3개 + 락토핏 코어 30포 + 오늘비움 2병",
+      "title": "종근당건강 락토핏 당케어 100포 3개\n+ 락토핏 코어 30포 + 오늘비움 2병",
+      "benefit": "62,500원 (79% 할인)",
+      "benefit_kind": "",
+      "glance": "299,000원 → 62,500원 (79%) · 선착순 특가",
+      "price_now": "62,500원",
+      "price_before": "299,000원",
+      "price_note": "",
+      "period": "~12.22 자정 · 토스쇼핑",
+      "period_short": "오늘 자정까지",
+      "why": "토스쇼핑 선착순 특가로 종근당건강 락토핏 당케어 100포 3개와 락토핏 코어 30포 1개, 오늘비움 2병 구성을 299,000원에서 62,500원(79% 할인)에 판매합니다. 락토핏 제품을 넉넉히 담은 대용량 세트입니다.",
+      "conditions": [
+        "락토핏 당케어 100포 3개 + 락토핏 코어 30포 1개 + 오늘비움 2병 구성",
+        "선착순 특가로 조기 품절될 수 있습니다.",
+        "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+      ],
+      "link": "https://toss.shopping/_m/FbMwFk75",
+      "link_label": "토스쇼핑에서 보기",
+      "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+      "affiliate": {
+        "provider": "토스쇼핑 쉐어링크",
+        "url": "https://toss.shopping/_m/FbMwFk75",
+        "cta_label": "토스쇼핑에서 보기",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "토스쇼핑 쉐어링크 필수 고지 문구를 카드 전용 영역에 표시합니다."
+      },
+      "accent": "#0064FF",
+      "verified": {
+        "page": "https://toss.shopping/_m/FbMwFk75",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "원가·할인가는 2026-12-22 05:04 KST 토스 앱 실측 스크린샷 확인값(299,000원 → 62,500원) 기준이며, 할인율은 (1-62,500/299,000) 계산값을 내림한 79%입니다. 쉐어링크 링크 https://toss.shopping/_m/FbMwFk75 는 2026-12-22 11:01 KST HTTP 200으로 열리며 상품 페이지 제목 '종근당건강 락토핏 당케어, 100포, 3개 + 락토핏 코어, 30포, 1개 + 오늘비움, 2병 | 토스쇼핑', 리뷰 164개·평점 4.5점·내일 도착 예정 표시를 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
+    {
+      "id": "coupang-toreta-zero-ion-500ml24",
+      "image": "assets/images/library/coupang-toreta-zero-ion-500ml24.jpg",
+      "image_alt": "토레타 제로 이온음료 500ml 24개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "토레타 제로 이온음료 500ml 24개",
+      "title": "토레타 제로 이온음료,\n500ml, 24개",
+      "benefit": "14,360원",
+      "benefit_kind": "",
+      "glance": "24,200원 → 14,360원 (40%)",
+      "price_now": "14,360원",
+      "price_before": "24,200원",
+      "period": "12.22 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "토레타 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 이온음료로, 24개를 한 번에 받아 두고 마시기 좋아요.",
+      "conditions": [
+        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jFRGrGMHYW",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jFRGrGMHYW",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jFRGrGMHYW",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 7번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/531156914724635-1634eb00-f21e-4a0f-b1f7-159ee8f76e76.jpg)을 800x800ex 크기로 내려받아 확인 — '토레타! 제로' 표기와 500ml 페트병 24개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRGrGMHYW 는 2026-12-22 11:01 KST HTTP 302로 상품번호 7961386819로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 9,840/24,200=40.6% 계산값을 쿠팡 표기처럼 내림한 40%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "toss-sento-junior-toothbrush-step3-12x2",
+      "image": "images/2026-12-22/deal-toss-sento-junior-toothbrush-step3-12x2.jpg",
+      "image_alt": "센토 주니어 세이프 딥클린 초미세모 어린이 칫솔 STEP 3 혼합구성 12개입 2세트 제품 사진",
+      "store": "토스쇼핑",
+      "brand_line": "센토 주니어 세이프 딥클린 초미세모 어린이 칫솔 STEP 3 혼합구성 12개입 2세트",
+      "title": "센토 주니어 세이프 딥클린\n초미세모 어린이 칫솔 12개입 2세트",
+      "benefit": "13,900원 (65% 할인)",
+      "benefit_kind": "",
+      "glance": "39,800원 → 13,900원 (65%) · 선착순 특가",
+      "price_now": "13,900원",
+      "price_before": "39,800원",
+      "price_note": "",
+      "period": "~12.22 자정 · 토스쇼핑",
+      "period_short": "오늘 자정까지",
+      "why": "토스쇼핑 선착순 특가로 센토 주니어 세이프 딥클린 초미세모 어린이 칫솔(STEP 3, 혼합구성, 12개입, 2세트)을 39,800원에서 13,900원(65% 할인)에 판매합니다. 초미세모 어린이 칫솔 12개입을 2세트, 총 24개로 넉넉하게 받아볼 수 있습니다.",
+      "conditions": [
+        "STEP 3 · 혼합구성 · 12개입 · 2세트 구성",
+        "선착순 특가로 조기 품절될 수 있습니다.",
+        "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+      ],
+      "link": "https://toss.shopping/_m/RhQ7pwBm",
+      "link_label": "토스쇼핑에서 보기",
+      "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+      "affiliate": {
+        "provider": "토스쇼핑 쉐어링크",
+        "url": "https://toss.shopping/_m/RhQ7pwBm",
+        "cta_label": "토스쇼핑에서 보기",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "토스쇼핑 쉐어링크 필수 고지 문구를 카드 전용 영역에 표시합니다."
+      },
+      "accent": "#0064FF",
+      "verified": {
+        "page": "https://toss.shopping/_m/RhQ7pwBm",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "원가·할인가는 2026-12-22 05:04 KST 토스 앱 실측 스크린샷 확인값(39,800원 → 13,900원) 기준이며, 할인율은 (1-13,900/39,800) 계산값을 내림한 65%입니다. 쉐어링크 링크 https://toss.shopping/_m/RhQ7pwBm 는 2026-12-22 11:01 KST HTTP 200으로 열리며 상품 페이지 제목 '센토 주니어 세이프 딥클린 초미세모 어린이 칫솔, STEP 3, 혼합구성, 12개입, 2세트 | 토스쇼핑', 리뷰 286개·평점 4.9점·유아칫솔 2위·내일 도착 예정 표시를 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
+    {
+      "id": "coupang-victoria-sparkling-water-500ml20",
+      "image": "assets/images/library/coupang-victoria-sparkling-water-500ml20.jpg",
+      "image_alt": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "웅진빅토리아 더 빅토리아 플레인 탄산수 500ml 20개",
+      "title": "웅진빅토리아 더 빅토리아\n플레인 탄산수 500ml, 20개",
+      "benefit": "8,530원",
+      "benefit_kind": "",
+      "glance": "20,000원 → 8,530원 (57%)",
+      "price_now": "8,530원",
+      "price_before": "20,000원",
+      "period": "12.22 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "웅진빅토리아 더 빅토리아 플레인 탄산수는 500ml 페트병 20개 구성입니다. 플레인(무향) 탄산수라 그대로 마시거나 음료 베이스로 활용하기 좋아요.",
+      "conditions": [
+        "12월 22일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jFRHq2P9e8",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jFRHq2P9e8",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jFRHq2P9e8",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-22 07:09 KST 쿠팡 골드박스 목록으로 전달받은 07:10 게시 8번 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/e549/f08adff32d07619eec4befc1e1f81d88ebceaa5a57ceec7b20577963ffa9.jpg)을 800x800ex 크기로 내려받아 확인 — 'THE VICTORIA' 표기와 500ml 페트병 20개 구성 확인. 쿠팡파트너스 링크 https://link.coupang.com/a/jFRHq2P9e8 는 2026-12-22 11:01 KST HTTP 302로 상품번호 7107842144로 연결되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 11,470/20,000=57.3% 계산값을 쿠팡 표기처럼 내림한 57%입니다. 카드 이미지는 내려받은 실제 상품 사진을 1400×612 카드 비율로 흰 여백 확장 처리해 저장했습니다."
+      }
+    },
+    {
+      "id": "toss-songbyeongjang-hotpack-100g30",
+      "image": "images/2026-12-22/deal-toss-songbyeongjang-hotpack-100g30.jpg",
+      "image_alt": "송병장 대용량 핫팩 100g 30개 제품 사진",
+      "store": "토스쇼핑",
+      "brand_line": "송병장 대용량 핫팩 100g 30개",
+      "title": "송병장 대용량 핫팩,\n100g, 30개",
+      "benefit": "13,200원 (26% 할인)",
+      "benefit_kind": "",
+      "glance": "18,000원 → 13,200원 (26%) · 선착순 특가",
+      "price_now": "13,200원",
+      "price_before": "18,000원",
+      "price_note": "",
+      "period": "~12.22 자정 · 토스쇼핑",
+      "period_short": "오늘 자정까지",
+      "why": "토스쇼핑 선착순 특가로 송병장 대용량 핫팩(100g, 30개)을 18,000원에서 13,200원(26% 할인)에 판매합니다. 100g 대용량 핫팩 30개 구성이라 겨울철 가방이나 주머니에 하나씩 넣어 두고 쓰기 좋습니다.",
+      "conditions": [
+        "100g · 30개 구성",
+        "선착순 특가로 조기 품절될 수 있습니다.",
+        "12월 22일 자정까지 진행되는 오늘 마감 특가입니다."
+      ],
+      "link": "https://toss.shopping/_m/TRFD6ZYt",
+      "link_label": "토스쇼핑에서 보기",
+      "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+      "affiliate": {
+        "provider": "토스쇼핑 쉐어링크",
+        "url": "https://toss.shopping/_m/TRFD6ZYt",
+        "cta_label": "토스쇼핑에서 보기",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "토스쇼핑 쉐어링크 필수 고지 문구를 카드 전용 영역에 표시합니다."
+      },
+      "accent": "#0064FF",
+      "verified": {
+        "page": "https://toss.shopping/_m/TRFD6ZYt",
+        "http": 200,
+        "at": "2026-12-22 11:05 KST",
+        "evidence": "원가·할인가는 2026-12-22 05:04 KST 토스 앱 실측 스크린샷 확인값(18,000원 → 13,200원) 기준이며, 할인율은 (1-13,200/18,000) 계산값을 내림한 26%입니다. 쉐어링크 링크 https://toss.shopping/_m/TRFD6ZYt 는 2026-12-22 11:01 KST HTTP 200으로 열리며 상품 페이지 제목 '송병장 대용량 핫팩, 100g, 30개 | 토스쇼핑', 리뷰 213개·평점 4.8점·내일 도착 예정 표시를 확인했습니다(품절 표시 없음). 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
       }
     }
   ]
