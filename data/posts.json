@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-23 05:08 KST",
+  "updated_at": "2026-12-23 05:22 KST",
   "days": [
     {
       "date": "2026-12-23",
       "date_label": "2026년 12월 23일 수요일",
       "reference_time": "",
-      "checked_at": "2026-12-23 05:08 KST",
+      "checked_at": "2026-12-23 05:22 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [],
       "deals": [
@@ -45,19 +45,18 @@
           "store": "토스쇼핑",
           "brand_line": "행운드림 순수 데코 화장지, 3겹, 18m, 30롤, 1개",
           "title": "행운드림 순수 데코 화장지,\n3겹, 18m, 30롤, 1개",
-          "benefit": "8,190원",
+          "benefit": "8,190원 (58% 할인)",
           "benefit_kind": "",
-          "glance": "8,190원 · 선착순 특가",
+          "glance": "19,900원 → 8,190원 (58%) · 선착순 특가",
           "price_now": "8,190원",
-          "price_before": "",
+          "price_before": "19,900원",
           "price_note": "",
           "period": "~12.23 자정 · 토스쇼핑",
           "period_short": "오늘 자정까지",
-          "why": "토스쇼핑 선착순 특가로 행운드림 순수 데코 화장지(3겹, 18m, 30롤, 1개)를 8,190원에 판매합니다. 30롤 한 팩 구성이라 집에서 넉넉하게 쓰기 좋은 데코 롤화장지입니다.",
+          "why": "토스쇼핑 선착순 특가로 행운드림 순수 데코 화장지(3겹, 18m, 30롤, 1개)를 19,900원에서 8,190원(58% 할인)에 판매합니다. 30롤 한 팩 구성이라 집에서 넉넉하게 쓰기 좋은 데코 롤화장지입니다.",
           "conditions": [
             "3겹 · 18m · 30롤 · 1개 구성",
             "선착순 특가로 조기 품절될 수 있습니다.",
-            "토스 웹에서는 가격이 숨겨져 있어 앱에서 최종 가격을 확인해 주세요.",
             "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
           ],
           "link": "https://toss.shopping/_m/vqOoert",
@@ -71,7 +70,7 @@
           },
           "accent": "#0064FF",
           "verified": {
-            "at": "2026-12-23 05:08 KST"
+            "at": "2026-12-23 05:22 KST"
           }
         },
         {
@@ -108,11 +107,81 @@
           "verified": {
             "at": "2026-12-23 05:08 KST"
           }
+        },
+        {
+          "id": "toss-gyeongbuk-busa-apple-3kg",
+          "image": "images/2026-12-23/deal-toss-gyeongbuk-busa-apple-3kg.jpg",
+          "image_alt": "경북 가정용 부사사과 17-19과 3kg 1박스 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "경북 가정용 부사사과, 17-19과, 3kg, 1박스",
+          "title": "경북 가정용 부사사과,\n17-19과, 3kg, 1박스",
+          "benefit": "7,900원 (38% 할인)",
+          "benefit_kind": "",
+          "glance": "12,900원 → 7,900원 (38%) · 선착순 특가",
+          "price_now": "7,900원",
+          "price_before": "12,900원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 경북 가정용 부사사과(17-19과, 3kg, 1박스)를 12,900원에서 7,900원(38% 할인)에 판매합니다. 아삭한 식감과 진한 단맛이 특징인 부사사과를 3kg 한 박스로 보내 주는 구성입니다.",
+          "conditions": [
+            "17-19과 · 3kg · 1박스 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/n2R4ScWh",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/n2R4ScWh",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 05:22 KST"
+          }
+        },
+        {
+          "id": "toss-achimejoheunbbang-zero-sugar-whole-wheat-bread-630g2",
+          "image": "images/2026-12-23/deal-toss-achimejoheunbbang-zero-sugar-whole-wheat-bread-630g2.jpg",
+          "image_alt": "아침에좋은빵 제로슈가 통밀식빵 630g 2개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "아침에좋은빵 제로슈가 통밀식빵, 630g, 2개",
+          "title": "아침에좋은빵 제로슈가 통밀식빵,\n630g, 2개",
+          "benefit": "7,900원 (71% 할인)",
+          "benefit_kind": "",
+          "glance": "27,800원 → 7,900원 (71%) · 선착순 특가",
+          "price_now": "7,900원",
+          "price_before": "27,800원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 아침에좋은빵 제로슈가 통밀식빵(630g, 2개)을 27,800원에서 7,900원(71% 할인)에 판매합니다. 설탕을 넣지 않은 통밀식빵 2개 구성이라 아침 식사나 샌드위치용으로 두고 먹기 좋습니다.",
+          "conditions": [
+            "630g · 2개 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/t/2663034219",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/t/2663034219",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 05:22 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-23 05:08 KST",
+        "checked_at": "2026-12-23 05:22 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
