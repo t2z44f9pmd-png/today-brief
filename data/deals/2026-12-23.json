@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "checked_at": "2026-12-23 06:05 KST",
-  "checked_by": "2026-12-23 06:05 KST 아침 일반 할인 2건(레고랜드 브릭스마스 플래시 세일·아리따움 알땀 세일)을 추가하고 기존 토스 선착순특가 1~4번은 내용 그대로 유지해 [레고랜드 → 토스1 → 아리따움 → 토스2 → 토스3 → 토스4]로 정렬했습니다.",
+  "checked_at": "2026-12-23 07:27 KST",
+  "checked_by": "2026-12-23 06:05 KST 아침 일반 할인 2건(레고랜드 브릭스마스 플래시 세일·아리따움 알땀 세일)을 추가하고 기존 토스 선착순특가 1~4번은 내용 그대로 유지해 [레고랜드 → 토스1 → 아리따움 → 토스2 → 토스3 → 토스4]로 정렬했습니다. 07:27 KST 쿠팡 골드박스 1~4번(KitKat F1 초콜릿·탐사 배변패드·코멧 분리수거 비닐봉투·스윗토 스테비아 대추방울토마토)을 추가해 일반 할인 → 쿠팡 → 토스 교차 순서(총 10건)로 정렬했습니다.",
   "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
   "deals": [
     {
@@ -41,6 +41,44 @@
         "http": 200,
         "at": "2026-12-23 06:02 KST",
         "evidence": "레고랜드 코리아 공식 '브릭스마스 플래시 세일' 페이지를 2026-12-23 06:02 KST web_fetch로 원문 확인: 세일 기간 2026.12.17 10:00~12.23 23:00, 파크 1일 이용권 40,000원→22,000원(대인·소인 동일, 최대 45%), 이용 기간 2026.12.24~2027.3.14(날짜 미지정권·사전 예약 불필요·이용 제한일 제외), 호텔 패키지 최대 30%(어썸 조식 패키지 최저 192,500원~, 투숙 2026.12.21~2027.3.14), 주차 미포함·기온 0℃ 이하 6개 어트랙션만 운영·만 36개월 미만 무료·당일 구매 정가. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-kitkat-f1-chocolate-3p-36g3",
+      "image": "assets/images/library/coupang-kitkat-f1-chocolate-3p-36g3.jpg",
+      "image_alt": "KitKat F1 초콜릿 3p 36g 3개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "KitKat F1 초콜릿 3p, 36g, 3개",
+      "title": "KitKat F1 초콜릿 3p,\n36g, 3개",
+      "benefit": "6,800원",
+      "benefit_kind": "",
+      "glance": "12,300원 → 6,800원 (44%)",
+      "price_now": "6,800원",
+      "price_before": "12,300원",
+      "period": "12.23 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "KitKat F1 초콜릿 3p는 포뮬러 1(F1) 공식 파트너 키트캣의 레이싱카 모양 한정판 초콜릿으로, 36g 제품 3개 묶음 구성입니다. 낱개 포장이라 하나씩 나눠 먹거나 간단한 선물로 챙기기 좋습니다.",
+      "conditions": [
+        "36g · 3개 구성 · F1 레이싱카 모양 한정판",
+        "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jHwr8zp7nw",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jHwr8zp7nw",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jHwr8zp7nw",
+        "http": 200,
+        "at": "2026-12-23 07:27 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-23 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/43977781-93dc-41b3-ba16-050ecbec39eb14082933304488015757.png)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 같은 배경색으로 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jHwr8zp7nw 는 2026-12-23 07:27 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 9769483950로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 (1-6,800/12,300) 계산값을 쿠팡 표기처럼 내림한 44%입니다."
       }
     },
     {
@@ -121,6 +159,45 @@
       }
     },
     {
+      "id": "coupang-tamsa-essentials-pet-pad-50",
+      "image": "assets/images/library/coupang-tamsa-essentials-pet-pad-50.jpg",
+      "image_alt": "탐사 실속형 배변패드 50개입 1개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "탐사 실속형 배변패드, 50개입, 1개",
+      "title": "탐사 실속형 배변패드,\n50개입, 1개",
+      "benefit": "7,990원",
+      "benefit_kind": "",
+      "glance": "10,190원 → 7,990원 (21%)",
+      "price_now": "7,990원",
+      "price_before": "10,190원",
+      "period": "12.23 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "탐사 실속형 배변패드는 가로 76cm·세로 60cm 크기의 배변패드 50매입 1팩 구성입니다. 고흡수 SAP와 엠보싱 처리, 위생 방수층을 갖춰 반려견 배변 자리에 깔아 쓰기 좋습니다.",
+      "conditions": [
+        "50매입 · 1개 · 패드 크기 가로 76cm × 세로 60cm",
+        "고흡수 SAP 함유 · 엠보싱 처리 · 방수층",
+        "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jHwv8h7Tmm",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jHwv8h7Tmm",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jHwv8h7Tmm",
+        "http": 200,
+        "at": "2026-12-23 07:27 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-23 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1773581683249931-fa42c3ab-5e91-4375-b560-0f961cf33577.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 같은 배경색으로 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jHwv8h7Tmm 는 2026-12-23 07:27 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 7299719601로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 (1-7,990/10,190) 계산값을 쿠팡 표기처럼 내림한 21%입니다."
+      }
+    },
+    {
       "id": "toss-sutelier-softener-cotton-blanc-2-5l4",
       "image": "images/2026-12-23/deal-toss-sutelier-softener-cotton-blanc-2-5l4.jpg",
       "image_alt": "수뜰리에 고농축 소프트 섬유유연제 코튼블랑향 2.5L 4개 제품 사진",
@@ -160,6 +237,45 @@
       }
     },
     {
+      "id": "coupang-comet-recycling-bag-100l-100",
+      "image": "assets/images/library/coupang-comet-recycling-bag-100l-100.jpg",
+      "image_alt": "코멧 뽑아쓰는 분리수거 배접 비닐봉투 100개 100L 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 100개, 100L",
+      "title": "코멧 뽑아쓰는 분리수거\n배접 비닐봉투, 100개, 100L",
+      "benefit": "10,990원",
+      "benefit_kind": "",
+      "glance": "14,590원 → 10,990원 (24%)",
+      "price_now": "10,990원",
+      "price_before": "14,590원",
+      "period": "12.23 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코멧 뽑아쓰는 분리수거 비닐봉투는 100L 대용량 100매입 구성으로, 박스에 배접 포장되어 한 장씩 뽑아 쓰는 방식입니다. 분리수거함에 펼쳐 쓰기 좋고, 종량제 봉투가 아닌 분리수거용 비닐봉투입니다.",
+      "conditions": [
+        "100L · 100매 · 배접형",
+        "종량제 봉투가 아닌 분리수거용 비닐봉투입니다",
+        "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jHwx0BiDGC",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jHwx0BiDGC",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jHwx0BiDGC",
+        "http": 200,
+        "at": "2026-12-23 07:27 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-23 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2192781495190-824c4757-6f4e-4b9d-a9a1-55eecdff3441.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 같은 배경색으로 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jHwx0BiDGC 는 2026-12-23 07:27 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 8350616562로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 (1-10,990/14,590) 계산값을 쿠팡 표기처럼 내림한 24%입니다."
+      }
+    },
+    {
       "id": "toss-gyeongbuk-busa-apple-3kg",
       "image": "images/2026-12-23/deal-toss-gyeongbuk-busa-apple-3kg.jpg",
       "image_alt": "경북 가정용 부사사과 17-19과 3kg 1박스 제품 사진",
@@ -196,6 +312,44 @@
         "http": 200,
         "at": "2026-12-23 05:22 KST",
         "evidence": "원가·할인가는 2026-12-23 05:17 KST 앱 실측 가격(12,900원 → 7,900원) 기준이며, 할인율은 (1-7,900/12,900) 계산값을 내림한 38%입니다. 쉐어링크 링크 https://toss.shopping/_m/n2R4ScWh 는 2026-12-23 05:21 KST HTTP 200으로 열리며 상품 페이지 제목 '경북 가정용 부사사과, 17-19과, 3kg, 1박스 | 토스쇼핑'을 확인했습니다(품절 표시 없음). 토스 웹 페이지에는 'QR코드를 찍어 가격을 확인해보세요'만 표시되어 웹에서는 가격이 노출되지 않습니다. 이미지는 제공된 상품 사진을 1400×612 카드 비율로 처리했습니다."
+      }
+    },
+    {
+      "id": "coupang-sweetto-stevia-cherry-tomato-1-2kg",
+      "image": "assets/images/library/coupang-sweetto-stevia-cherry-tomato-1-2kg.jpg",
+      "image_alt": "스윗토 스테비아 대추방울토마토 1.2kg 1팩 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "스윗토 스테비아 대추방울토마토, 1.2kg, 1팩",
+      "title": "스윗토 스테비아\n대추방울토마토, 1.2kg, 1팩",
+      "benefit": "6,360원",
+      "benefit_kind": "",
+      "glance": "23,900원 → 6,360원 (73%)",
+      "price_now": "6,360원",
+      "price_before": "23,900원",
+      "period": "12.23 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "스윗토 스테비아 대추방울토마토는 1.2kg 한 팩에 담긴 대추방울토마토 구성입니다. 투명 뚜껑 용기 포장이라 냉장고에 두고 간식으로 꺼내 먹기 좋습니다.",
+      "conditions": [
+        "1.2kg · 1팩 구성",
+        "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jHwzEqzKOi",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jHwzEqzKOi",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jHwzEqzKOi",
+        "http": 200,
+        "at": "2026-12-23 07:27 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-23 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/625884023263663-67163d4a-0e6b-4d9c-a18c-bf1b61d36821.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 같은 배경색으로 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jHwzEqzKOi 는 2026-12-23 07:27 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 4744789493로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 (1-6,360/23,900) 계산값을 쿠팡 표기처럼 내림한 73%입니다."
       }
     },
     {

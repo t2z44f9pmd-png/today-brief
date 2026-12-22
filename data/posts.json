@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-23 06:05 KST",
+  "updated_at": "2026-12-23 07:27 KST",
   "days": [
     {
       "date": "2026-12-23",
       "date_label": "2026년 12월 23일 수요일",
       "reference_time": "2026-12-23 05:55 KST",
-      "checked_at": "2026-12-23 06:05 KST",
+      "checked_at": "2026-12-23 07:27 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -177,6 +177,40 @@
           }
         },
         {
+          "id": "coupang-kitkat-f1-chocolate-3p-36g3",
+          "image": "assets/images/library/coupang-kitkat-f1-chocolate-3p-36g3.jpg",
+          "image_alt": "KitKat F1 초콜릿 3p 36g 3개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "KitKat F1 초콜릿 3p, 36g, 3개",
+          "title": "KitKat F1 초콜릿 3p,\n36g, 3개",
+          "benefit": "6,800원",
+          "benefit_kind": "",
+          "glance": "12,300원 → 6,800원 (44%)",
+          "price_now": "6,800원",
+          "price_before": "12,300원",
+          "period": "12.23 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "KitKat F1 초콜릿 3p는 포뮬러 1(F1) 공식 파트너 키트캣의 레이싱카 모양 한정판 초콜릿으로, 36g 제품 3개 묶음 구성입니다. 낱개 포장이라 하나씩 나눠 먹거나 간단한 선물로 챙기기 좋습니다.",
+          "conditions": [
+            "36g · 3개 구성 · F1 레이싱카 모양 한정판",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwr8zp7nw",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwr8zp7nw",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 07:27 KST"
+          }
+        },
+        {
           "id": "toss-haengundream-toilet-paper-30rolls",
           "image": "images/2026-12-23/deal-toss-haengundream-toilet-paper-30rolls.jpg",
           "image_alt": "행운드림 순수 데코 화장지 3겹 18m 30롤 1개 제품 사진",
@@ -246,6 +280,41 @@
           }
         },
         {
+          "id": "coupang-tamsa-essentials-pet-pad-50",
+          "image": "assets/images/library/coupang-tamsa-essentials-pet-pad-50.jpg",
+          "image_alt": "탐사 실속형 배변패드 50개입 1개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "탐사 실속형 배변패드, 50개입, 1개",
+          "title": "탐사 실속형 배변패드,\n50개입, 1개",
+          "benefit": "7,990원",
+          "benefit_kind": "",
+          "glance": "10,190원 → 7,990원 (21%)",
+          "price_now": "7,990원",
+          "price_before": "10,190원",
+          "period": "12.23 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "탐사 실속형 배변패드는 가로 76cm·세로 60cm 크기의 배변패드 50매입 1팩 구성입니다. 고흡수 SAP와 엠보싱 처리, 위생 방수층을 갖춰 반려견 배변 자리에 깔아 쓰기 좋습니다.",
+          "conditions": [
+            "50매입 · 1개 · 패드 크기 가로 76cm × 세로 60cm",
+            "고흡수 SAP 함유 · 엠보싱 처리 · 방수층",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwv8h7Tmm",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwv8h7Tmm",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 07:27 KST"
+          }
+        },
+        {
           "id": "toss-sutelier-softener-cotton-blanc-2-5l4",
           "image": "images/2026-12-23/deal-toss-sutelier-softener-cotton-blanc-2-5l4.jpg",
           "image_alt": "수뜰리에 고농축 소프트 섬유유연제 코튼블랑향 2.5L 4개 제품 사진",
@@ -281,6 +350,41 @@
           }
         },
         {
+          "id": "coupang-comet-recycling-bag-100l-100",
+          "image": "assets/images/library/coupang-comet-recycling-bag-100l-100.jpg",
+          "image_alt": "코멧 뽑아쓰는 분리수거 배접 비닐봉투 100개 100L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 100개, 100L",
+          "title": "코멧 뽑아쓰는 분리수거\n배접 비닐봉투, 100개, 100L",
+          "benefit": "10,990원",
+          "benefit_kind": "",
+          "glance": "14,590원 → 10,990원 (24%)",
+          "price_now": "10,990원",
+          "price_before": "14,590원",
+          "period": "12.23 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 뽑아쓰는 분리수거 비닐봉투는 100L 대용량 100매입 구성으로, 박스에 배접 포장되어 한 장씩 뽑아 쓰는 방식입니다. 분리수거함에 펼쳐 쓰기 좋고, 종량제 봉투가 아닌 분리수거용 비닐봉투입니다.",
+          "conditions": [
+            "100L · 100매 · 배접형",
+            "종량제 봉투가 아닌 분리수거용 비닐봉투입니다",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwx0BiDGC",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwx0BiDGC",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 07:27 KST"
+          }
+        },
+        {
           "id": "toss-gyeongbuk-busa-apple-3kg",
           "image": "images/2026-12-23/deal-toss-gyeongbuk-busa-apple-3kg.jpg",
           "image_alt": "경북 가정용 부사사과 17-19과 3kg 1박스 제품 사진",
@@ -313,6 +417,40 @@
           "accent": "#0064FF",
           "verified": {
             "at": "2026-12-23 05:22 KST"
+          }
+        },
+        {
+          "id": "coupang-sweetto-stevia-cherry-tomato-1-2kg",
+          "image": "assets/images/library/coupang-sweetto-stevia-cherry-tomato-1-2kg.jpg",
+          "image_alt": "스윗토 스테비아 대추방울토마토 1.2kg 1팩 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "스윗토 스테비아 대추방울토마토, 1.2kg, 1팩",
+          "title": "스윗토 스테비아\n대추방울토마토, 1.2kg, 1팩",
+          "benefit": "6,360원",
+          "benefit_kind": "",
+          "glance": "23,900원 → 6,360원 (73%)",
+          "price_now": "6,360원",
+          "price_before": "23,900원",
+          "period": "12.23 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "스윗토 스테비아 대추방울토마토는 1.2kg 한 팩에 담긴 대추방울토마토 구성입니다. 투명 뚜껑 용기 포장이라 냉장고에 두고 간식으로 꺼내 먹기 좋습니다.",
+          "conditions": [
+            "1.2kg · 1팩 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwzEqzKOi",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwzEqzKOi",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 07:27 KST"
           }
         },
         {
@@ -353,7 +491,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-23 06:05 KST",
+        "checked_at": "2026-12-23 07:27 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
