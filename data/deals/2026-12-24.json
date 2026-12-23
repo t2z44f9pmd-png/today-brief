@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "checked_at": "2026-12-24 06:03 KST",
-  "checked_by": "2026-12-24 06:03 KST 아침 회차에 공식 페이지에서 직접 확인한 일반 할인 2건(네파키즈 2026 시즌오프·디지털AK플라자 배럴 26년 마지막 클리어런스)을 신규 등록해 총 2건으로 정리했습니다.",
+  "checked_at": "2026-12-24 07:28 KST",
+  "checked_by": "2026-12-24 06:03 KST 아침 회차에 공식 페이지에서 직접 확인한 일반 할인 2건(네파키즈 2026 시즌오프·디지털AK플라자 배럴 26년 마지막 클리어런스)을 신규 등록했고, 07:28 KST에 쿠팡 골드박스 1~4번 4건을 교차 배치로 추가해 총 6건으로 정리했습니다.",
   "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
   "deals": [
     {
@@ -43,6 +43,44 @@
       }
     },
     {
+      "id": "coupang-comet-roll-toilet-paper-lavender-vanilla-30m30-2",
+      "image": "assets/images/library/coupang-comet-roll-toilet-paper-lavender-vanilla-30m30-2.jpg",
+      "image_alt": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 2개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+      "title": "코멧 순백 3겹 라벤더 바닐라\n롤화장지, 30m, 30개입, 2개",
+      "benefit": "20,770원",
+      "benefit_kind": "",
+      "glance": "39,900원 → 20,770원 (47%)",
+      "price_now": "20,770원",
+      "price_before": "39,900원",
+      "period": "12.24 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코멧 순백 3겹 라벤더 바닐라 롤화장지는 은은한 라벤더·바닐라 향이 나는 3겹 롤화장지입니다. 30m 30롤 구성이 2개 묶음(총 60롤)이라 넉넉하게 오래 쓸 수 있습니다.",
+      "conditions": [
+        "30m · 30롤 × 2개(총 60롤) · 3겹 · 라벤더 바닐라 향",
+        "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jJbisAihvU",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jJbisAihvU",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jJbisAihvU",
+        "http": 200,
+        "at": "2026-12-24 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-24 07:08 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 배경색에 맞춰 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jJbisAihvU 는 2026-12-24 07:26 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 261192458(itemId 7633145557)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
       "id": "barrel-clearance-2026-12",
       "image": "assets/images/library/barrel-clearance-2026-12.jpg",
       "image_alt": "햇살 드는 실내 수영장의 맑은 물과 레인 라인",
@@ -78,6 +116,120 @@
         "http": 200,
         "at": "2026-12-24 06:00 KST",
         "evidence": "디지털AK플라자 '26년 마지막 클리어런스' 기획전 페이지를 2026-12-24 05:58 KST web_fetch·curl로 원문 확인: 기간 2026-12-18~2026-12-31. 배럴 네오프렌 삭스 블랙 43,000원→14,960원(65%), 우먼 다크네트 V백 원피스 수영복 퍼플 89,000원→38,710원(57%), 마블그라 V백 원피스 수영복 초코브라운 89,000원→40,050원(55%), 코어 뉴Y백 원피스 수영복 블랙 79,000원→42,660원(46%), 다수 상품 무료배송. 페이지 상단에는 '최대 50% 할인'으로 표기되어 있으나 개별 상품 기준 최대 65% 할인이 확인됩니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-harim-dakbokkeumtang-1000g",
+      "image": "assets/images/library/coupang-harim-dakbokkeumtang-1000g.jpg",
+      "image_alt": "하림 닭볶음탕용 냉장 1000g 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "하림 닭볶음탕용 (냉장), 1000g, 1개",
+      "title": "하림 닭볶음탕용 (냉장),\n1000g, 1개",
+      "benefit": "6,270원",
+      "benefit_kind": "",
+      "glance": "7,270원 → 6,270원 (13%)",
+      "price_now": "6,270원",
+      "price_before": "7,270원",
+      "period": "12.24 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "하림 닭볶음탕용은 국내산 닭고기를 냉장 상태로 담은 1000g 제품입니다. 닭볶음탕·찜 요리에 바로 쓰기 좋은 부위로 구성되어 손질 부담이 적습니다.",
+      "conditions": [
+        "1000g · 냉장(2~5℃) · 국내산 닭고기",
+        "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jJbjq4l8zA",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jJbjq4l8zA",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jJbjq4l8zA",
+        "http": 200,
+        "at": "2026-12-24 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-24 07:08 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1833198403156195-870a7688-ae4d-42ad-b32f-f331b254bd9f.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 배경색에 맞춰 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jJbjq4l8zA 는 2026-12-24 07:26 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 1628662667(itemId 2778352026)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-coca-cola-original-900ml6",
+      "image": "assets/images/library/coupang-coca-cola-original-900ml6.jpg",
+      "image_alt": "코카콜라 오리지널 900ml 6개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코카콜라 오리지널, 900ml, 6개",
+      "title": "코카콜라 오리지널,\n900ml, 6개",
+      "benefit": "7,560원",
+      "benefit_kind": "",
+      "glance": "20,250원 → 7,560원 (62%)",
+      "price_now": "7,560원",
+      "price_before": "20,250원",
+      "period": "12.24 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코카콜라 오리지널 900ml 페트병 6개 묶음 구성입니다. 900ml 대용량 한 병에 396kcal로, 식사 자리나 여러 명이 나눠 마시기 좋습니다.",
+      "conditions": [
+        "900ml × 6개(총 5,400ml) · 900ml당 396kcal",
+        "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jJbkGupFhk",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jJbkGupFhk",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jJbkGupFhk",
+        "http": 200,
+        "at": "2026-12-24 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-24 07:08 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/07/06/11/3/945ca35c-8ef0-4c9a-9256-b4c57ede68e8.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 배경색에 맞춰 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jJbkGupFhk 는 2026-12-24 07:26 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 8114968257(itemId 26429156280)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-gomgom-white-myeongran-jeotgal-500g",
+      "image": "assets/images/library/coupang-gomgom-white-myeongran-jeotgal-500g.jpg",
+      "image_alt": "곰곰 백명란젓갈 500g 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "곰곰 백명란젓갈, 500g, 1개",
+      "title": "곰곰 백명란젓갈,\n500g, 1개",
+      "benefit": "12,990원",
+      "benefit_kind": "",
+      "glance": "13,390원 → 12,990원 (2%)",
+      "price_now": "12,990원",
+      "price_before": "13,390원",
+      "period": "12.24 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "곰곰 백명란젓갈은 명태알 87.76%를 사용해 담백하고 고소한 500g 제품입니다. 밥 위에 올려 먹거나 주먹밥·김치와 곁들여 먹기 좋습니다.",
+      "conditions": [
+        "500g · 명태알 87.76% · 냉장보관(0~10℃)",
+        "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jJblL2WCDk",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jJblL2WCDk",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jJblL2WCDk",
+        "http": 200,
+        "at": "2026-12-24 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-24 07:08 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/683478577949074-7ec546b8-aeb6-4bc3-840f-b1cb3990fbea.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 배경색에 맞춰 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jJblL2WCDk 는 2026-12-24 07:26 KST HTTP 200(Deeplink Redirect 안내 페이지)으로 열리며 상품번호 7297193823(itemId 6506392990)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     }
   ]

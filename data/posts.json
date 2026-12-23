@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-24 06:04 KST",
+  "updated_at": "2026-12-24 07:27 KST",
   "days": [
     {
       "date": "2026-12-24",
       "date_label": "2026년 12월 24일 목요일",
       "reference_time": "2026-12-24 05:55 KST",
-      "checked_at": "2026-12-24 06:04 KST",
+      "checked_at": "2026-12-24 07:27 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -178,6 +178,40 @@
           }
         },
         {
+          "id": "coupang-comet-roll-toilet-paper-lavender-vanilla-30m30-2",
+          "image": "assets/images/library/coupang-comet-roll-toilet-paper-lavender-vanilla-30m30-2.jpg",
+          "image_alt": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+          "title": "코멧 순백 3겹 라벤더 바닐라\n롤화장지, 30m, 30개입, 2개",
+          "benefit": "20,770원",
+          "benefit_kind": "",
+          "glance": "39,900원 → 20,770원 (47%)",
+          "price_now": "20,770원",
+          "price_before": "39,900원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 순백 3겹 라벤더 바닐라 롤화장지는 은은한 라벤더·바닐라 향이 나는 3겹 롤화장지입니다. 30m 30롤 구성이 2개 묶음(총 60롤)이라 넉넉하게 오래 쓸 수 있습니다.",
+          "conditions": [
+            "30m · 30롤 × 2개(총 60롤) · 3겹 · 라벤더 바닐라 향",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbisAihvU",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbisAihvU",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 07:28 KST"
+          }
+        },
+        {
           "id": "barrel-clearance-2026-12",
           "image": "assets/images/library/barrel-clearance-2026-12.jpg",
           "image_alt": "햇살 드는 실내 수영장의 맑은 물과 레인 라인",
@@ -210,11 +244,113 @@
           "verified": {
             "at": "2026-12-24 06:00 KST"
           }
+        },
+        {
+          "id": "coupang-harim-dakbokkeumtang-1000g",
+          "image": "assets/images/library/coupang-harim-dakbokkeumtang-1000g.jpg",
+          "image_alt": "하림 닭볶음탕용 냉장 1000g 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "하림 닭볶음탕용 (냉장), 1000g, 1개",
+          "title": "하림 닭볶음탕용 (냉장),\n1000g, 1개",
+          "benefit": "6,270원",
+          "benefit_kind": "",
+          "glance": "7,270원 → 6,270원 (13%)",
+          "price_now": "6,270원",
+          "price_before": "7,270원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "하림 닭볶음탕용은 국내산 닭고기를 냉장 상태로 담은 1000g 제품입니다. 닭볶음탕·찜 요리에 바로 쓰기 좋은 부위로 구성되어 손질 부담이 적습니다.",
+          "conditions": [
+            "1000g · 냉장(2~5℃) · 국내산 닭고기",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbjq4l8zA",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbjq4l8zA",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 07:28 KST"
+          }
+        },
+        {
+          "id": "coupang-coca-cola-original-900ml6",
+          "image": "assets/images/library/coupang-coca-cola-original-900ml6.jpg",
+          "image_alt": "코카콜라 오리지널 900ml 6개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코카콜라 오리지널, 900ml, 6개",
+          "title": "코카콜라 오리지널,\n900ml, 6개",
+          "benefit": "7,560원",
+          "benefit_kind": "",
+          "glance": "20,250원 → 7,560원 (62%)",
+          "price_now": "7,560원",
+          "price_before": "20,250원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코카콜라 오리지널 900ml 페트병 6개 묶음 구성입니다. 900ml 대용량 한 병에 396kcal로, 식사 자리나 여러 명이 나눠 마시기 좋습니다.",
+          "conditions": [
+            "900ml × 6개(총 5,400ml) · 900ml당 396kcal",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbkGupFhk",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbkGupFhk",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 07:28 KST"
+          }
+        },
+        {
+          "id": "coupang-gomgom-white-myeongran-jeotgal-500g",
+          "image": "assets/images/library/coupang-gomgom-white-myeongran-jeotgal-500g.jpg",
+          "image_alt": "곰곰 백명란젓갈 500g 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 백명란젓갈, 500g, 1개",
+          "title": "곰곰 백명란젓갈,\n500g, 1개",
+          "benefit": "12,990원",
+          "benefit_kind": "",
+          "glance": "13,390원 → 12,990원 (2%)",
+          "price_now": "12,990원",
+          "price_before": "13,390원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 백명란젓갈은 명태알 87.76%를 사용해 담백하고 고소한 500g 제품입니다. 밥 위에 올려 먹거나 주먹밥·김치와 곁들여 먹기 좋습니다.",
+          "conditions": [
+            "500g · 명태알 87.76% · 냉장보관(0~10℃)",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJblL2WCDk",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJblL2WCDk",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 07:28 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-24 06:03 KST",
+        "checked_at": "2026-12-24 07:28 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
