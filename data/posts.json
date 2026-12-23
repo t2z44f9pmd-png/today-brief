@@ -28,15 +28,118 @@
       }
     }
   },
-  "updated_at": "2026-12-23 11:03 KST",
+  "updated_at": "2026-12-23 17:32 KST",
   "days": [
     {
       "date": "2026-12-23",
       "date_label": "2026년 12월 23일 수요일",
-      "reference_time": "2026-12-23 10:25 KST",
-      "checked_at": "2026-12-23 11:03 KST",
+      "reference_time": "2026-12-23 17:25 KST",
+      "checked_at": "2026-12-23 17:32 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
+        {
+          "id": "set7",
+          "round": "2026-12-23 17:25",
+          "category": "정책 · 금융",
+          "accent": "#2E8B6E",
+          "headline": "‘月 1만 원 상환’ 저소득층 100만 원 대출 신설…내년 서민·청년 금융지원 3.7조",
+          "sub": "정부, 22일 '2027년 경제정책방향' 발표 · 207만 2,000명에 재정 3조 7,400억 원 투입",
+          "image": "images/2026-12-23/set7-cover.jpg",
+          "image_alt": "햇살 드는 창가 나무 책상 위 동전을 채운 유리병과 새싹, 저금통",
+          "lead": "정부, 22일 '2027년 경제정책방향' 발표 · 207만 2,000명에 재정 3조 7,400억 원 투입",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "연 소득 3,500만 원 이하\n‘민생지킴크레딧’ 신설",
+              "text": "연 소득 3,500만 원 이하인 국민이 100만 원을 연 4.5% 금리로 빌려 10년간 나눠 갚는 ‘민생지킴크레딧’을 신설합니다 · 매달 갚아야 할 금액은 1만 원 수준입니다 · 6개월간 밀리지 않고 갚으면 100만 원을 더 빌려주고, 1년간 잘 상환하면 ‘미소생계자금’을 통해 500만 원을 추가로 빌려줍니다"
+            },
+            {
+              "label": "포인트 2",
+              "title": "청년 기회 자금 2,000만 원\n햇살론 이자 절반 환급",
+              "text": "미취업 청년이 최대 2,000만 원 한도로 연 4% 금리에 빌려 15년간 나눠 갚을 수 있는 ‘청년 기회 자금’을 신설합니다 · 저신용·저소득층 정책대출인 햇살론 공급은 기존보다 3,000억 원 확대합니다 · 연 소득 3,500만 원 이하이면서 신용평점이 하위 20%인 햇살론 특례 보증 이용자가 연체 없이 돈을 갚으면 연말에 이자의 절반을 돌려주며, 3년간 110만 원의 혜택을 제공합니다"
+            }
+          ],
+          "tips": [
+            "정책대출을 갚은 사람이 은행 대출로 넘어갈 때 쓰는 ‘징검다리론’은 정부가 금리 3.5%포인트에 해당하는 이자를 부담해 연평균 3.8% 수준으로 낮춰줍니다",
+            "자영업자 새출발기금 신청 기간은 2026년 말에서 2027년 말까지 1년 연장하고, 코로나19 피해 자영업자 특별채무조정으로 13만 5,000명의 채무를 5조 4,000억 원 규모로 사들입니다",
+            "2027년 추진 계획이므로 세부 신청 일정·자격 기준은 추후 공식 공고를 확인하세요"
+          ],
+          "source": {
+            "media": "동아일보",
+            "title": "동아일보 '‘月 1만원 상환’ 저소득층 100만원 대출 신설'(2026.12.23 04:30)",
+            "url": "https://www.donga.com/news/Economy/article/all/20261223/135251224/2",
+            "published": "2026.12.23",
+            "extra": "정부 '2027년 경제정책방향' · 재정 3조 7,400억 원 · 207만 2,000명 대상"
+          }
+        },
+        {
+          "id": "set8",
+          "round": "2026-12-23 17:25",
+          "category": "해외경제",
+          "accent": "#3D6B99",
+          "headline": "美 12월 소비자신뢰지수 92.2로 급락(-10.2p)…중간선거 후 상승분 반납",
+          "sub": "콘퍼런스보드 22일(현지) 발표 · 전월 대비 10.2p↓, 전망치 103.3 크게 하회",
+          "image": "images/2026-12-23/set8-cover.jpg",
+          "image_alt": "밝은 슈퍼마켓 야채 코너에서 식료품 종이봉투를 담은 쇼핑 카트",
+          "lead": "콘퍼런스보드 22일(현지) 발표 · 전월 대비 10.2p↓, 전망치 103.3 크게 하회",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "현재상황지수 119.9\n기대지수 73.8",
+              "text": "미국 경제조사단체 콘퍼런스보드는 12월 미국의 소비자신뢰지수가 92.2(1985년=100)로 전월 대비 10.2포인트 떨어졌다고 22일(현지시간) 밝혔습니다 · 11월 11.4포인트 급등하며 1년 10개월 만에 최고 수준을 기록했다가 급락한 수치입니다 · 현재상황지수는 119.9로 전월 대비 11.4포인트, 기대지수는 73.8로 9.2포인트 각각 하락했습니다"
+            },
+            {
+              "label": "포인트 2",
+              "title": "주가 하락·높은 금리\n물가·고용 둔화 우려",
+              "text": "퍼거스 매코믹 콘퍼런스보드 선임 이코노미스트는 주식시장 손실, 연방준비제도(Fed·연준)가 시사한 높은 금리, 지속되는 인플레이션, 고용 증가세 약화 인식 등이 반영됐을 것이라고 말했습니다 · 휘발유 가격 하락이 일부 도움을 줬지만 전반적인 위축세를 막지는 못했습니다 · 정치 성향과 관계없이 신뢰지수가 하락했고, 연 소득 7만 5,000~15만 달러 사이의 중산층 가구에서 소비 심리가 가장 크게 악화했습니다 · 응답자 중 약 48%만 향후 12개월간 증시가 상승할 것으로 예상해 지난 3월 이후 가장 낮았습니다"
+            }
+          ],
+          "tips": [
+            "이번 조사는 12월 1~16일 온라인으로 진행됐습니다",
+            "소비자신뢰지수는 1985년=100을 기준으로 소비자들의 경기·고용 인식을 설문한 지수입니다"
+          ],
+          "source": {
+            "media": "연합뉴스",
+            "title": "연합뉴스 '美 12월 소비자신뢰지수 92.2로 급락…중간선거 후 상승분 반납'(2026.12.23 05:33)",
+            "url": "https://www.yna.co.kr/view/AKR20261223007000072",
+            "published": "2026.12.23",
+            "extra": "콘퍼런스보드 22일(현지) 발표 · 다우존스 전망치 103.3 크게 하회"
+          }
+        },
+        {
+          "id": "set9",
+          "round": "2026-12-23 17:25",
+          "category": "건강 · 생활",
+          "accent": "#6B5CA5",
+          "headline": "내일(24일)부터 의료용 마약류 처방·직접조제 전 DUR 확인 의무화",
+          "sub": "보건복지부 23일 발표 · 위반 시 최대 100만 원 과태료",
+          "image": "images/2026-12-23/set9-cover.jpg",
+          "image_alt": "햇살 드는 창가 진료실 책상 위 청진기와 작은 약병, 진료 기록지",
+          "lead": "보건복지부 23일 발표 · 위반 시 최대 100만 원 과태료",
+          "points": [
+            {
+              "label": "포인트 1",
+              "title": "의료용 마약류\n오남용 막는다",
+              "text": "보건복지부는 의료용 마약 및 향정신성의약품 오남용을 막고 환자의 안전한 의약품 사용을 지원하기 위해 이달 24일부터 ‘의료용 마약류 의약품정보 확인제도’를 시행한다고 23일 밝혔습니다 · 의사와 치과의사는 마약류를 처방하거나 직접 조제할 때 의약품안전사용정보시스템(DUR)으로 환자가 투약하는 의약품 정보를 확인해야 합니다"
+            },
+            {
+              "label": "포인트 2",
+              "title": "미확인 시 최대 100만 원\n과태료",
+              "text": "확인 의무를 지키지 않을 경우 위반 횟수에 따라 최대 100만 원의 과태료를 부과받을 수 있습니다 · 복지부는 건강보험심사평가원을 통해 온라인과 전화로 ‘마약류 의약품정보 확인 안내 센터’를 운영하며, 운영 시간은 평일 오전 9시부터 오후 6시까지입니다"
+            }
+          ],
+          "tips": [
+            "의료진이 처방 단계에서 환자가 현재 복용 중이거나 처방하려는 의약품 정보를 미리 확인해 의료용 마약류 중복처방과 오남용을 예방하는 제도입니다",
+            "곽순헌 복지부 보건의료정책관은 환자가 치료에 꼭 필요한 처방을 적정하게 받을 수 있는 환경을 조성하겠다고 밝혔습니다"
+          ],
+          "source": {
+            "media": "연합뉴스",
+            "title": "연합뉴스 '의료용 마약류 처방·직접조제 전 의약품정보시스템 확인 의무화'(2026.12.23 12:00)",
+            "url": "https://www.yna.co.kr/view/AKR20261223027200530",
+            "published": "2026.12.23",
+            "extra": "보건복지부 23일 발표 · 12월 24일 시행"
+          }
+        },
         {
           "id": "set4",
           "round": "2026-12-23 10:25",
@@ -244,6 +347,109 @@
       ],
       "deals": [
         {
+          "id": "innisfree-bigsale-lastday-2026-12",
+          "image": "assets/images/library/innisfree-bigsale-lastday-2026-12.jpg",
+          "image_alt": "밝은 낮 화이트 대리석 위 앰버색 스킨케어 앰플 병들과 초록 녹차잎",
+          "store": "이니스프리",
+          "brand_line": "이니스프리 · 연말 빅세일 마지막 날",
+          "title": "이니스프리\n연말 빅세일 마지막 날",
+          "benefit": "최대 60% · 블랙티 앰플 1+1 78,000원",
+          "benefit_kind": "",
+          "glance": "최대 60% · 블랙티 앰플 1+1 78,000원",
+          "price_now": "78,000원",
+          "price_before": "156,000원",
+          "price_note": "",
+          "period": "12.23 23:59까지 · 이니스프리 공식몰",
+          "period_short": "오늘 자정까지",
+          "why": "이니스프리가 12월 14일부터 23일까지 진행한 '연말 빅세일'의 마지막 날입니다. 최대 60% 할인과 함께 4만 원 이상 구매 시 최대 1만 원 추가 할인 쿠폰(10%), 5만 원 이상 구매 시 6,000원 원데이 쿠폰, 첫 구매 20% 쿠폰(최대 1만 원), 앱푸시 2,000원 쿠폰을 제공합니다. 블랙티 유스 인핸싱 앰플 80mL 1+1은 156,000원에서 78,000원(50%), 레티놀 시카 앰플 토이스토리 5 에디션 50mL는 57,000원에서 28,500원(50%), 그린티 세라마이드 크림 50mL×2는 54,000원에서 27,000원(50%), 마이 퍼퓸드 핸드크림은 2개 이상 구매 시 6,000원에서 2,400원(최대 60%)입니다.",
+          "conditions": [
+            "행사 기간 12.14~12.23 23:59 · 이니스프리 공식몰",
+            "쿠폰: 4만 원 이상 10% 추가 최대 1만 원 · 5만 원 이상 6,000원(원데이) · 첫 구매 20% 최대 1만 원 · 앱푸시 2,000원",
+            "블랙티 유스 인핸싱 앰플 80mL 1+1 156,000원 → 78,000원(50%) · 레티놀 시카 앰플 토이스토리 5 에디션 50mL 57,000원 → 28,500원(50%) · 그린티 세라마이드 크림 50mL×2 54,000원 → 27,000원(50%) · 마이 퍼퓸드 핸드크림 2개 이상 6,000원 → 2,400원(~60%)",
+            "쿠폰 종류별 사용 조건·중복 적용 여부는 결제 전에 확인해 주세요 · 일부 상품·옵션은 조기 품절될 수 있습니다"
+          ],
+          "link": "https://m.innisfree.com/kr/ko/ca/event/106908",
+          "link_label": "이니스프리 빅세일 보기",
+          "link_note": "이니스프리 공식 이벤트 페이지로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#2E7D4F",
+          "verified": {
+            "at": "2026-12-23 17:32 KST"
+          }
+        },
+        {
+          "id": "coupang-kitkat-f1-chocolate-3p-36g3",
+          "image": "assets/images/library/coupang-kitkat-f1-chocolate-3p-36g3.jpg",
+          "image_alt": "KitKat F1 초콜릿 3p 36g 3개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "KitKat F1 초콜릿 3p, 36g, 3개",
+          "title": "KitKat F1 초콜릿 3p,\n36g, 3개",
+          "benefit": "6,800원",
+          "benefit_kind": "",
+          "glance": "12,300원 → 6,800원 (44%)",
+          "price_now": "6,800원",
+          "price_before": "12,300원",
+          "period": "12.23 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "KitKat F1 초콜릿 3p는 포뮬러 1(F1) 공식 파트너 키트캣의 레이싱카 모양 한정판 초콜릿으로, 36g 제품 3개 묶음 구성입니다. 낱개 포장이라 하나씩 나눠 먹거나 간단한 선물로 챙기기 좋습니다.",
+          "conditions": [
+            "36g · 3개 구성 · F1 레이싱카 모양 한정판",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwr8zp7nw",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwr8zp7nw",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 07:27 KST"
+          }
+        },
+        {
+          "id": "toss-momscake-flat-pound-mix-50g15",
+          "image": "assets/images/library/toss-momscake-flat-pound-mix-50g15.jpg",
+          "image_alt": "맘스케이크 플랫파운드 혼합 50g 15개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "맘스케이크 플랫파운드, 혼합, 50g, 15개",
+          "title": "맘스케이크\n플랫파운드, 50g, 15개",
+          "benefit": "8,500원 (52% 할인)",
+          "benefit_kind": "",
+          "glance": "18,000원 → 8,500원 (52%) · 선착순 특가",
+          "price_now": "8,500원",
+          "price_before": "18,000원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 맘스케이크 플랫파운드(혼합, 50g, 15개)를 18,000원에서 8,500원(52% 할인)에 판매합니다. 여러 맛의 개별 포장 파운드케이크 15개가 들어 있어 간식이나 선물로 나눠 먹기 좋은 구성입니다.",
+          "conditions": [
+            "혼합 · 50g · 15개 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/FZHBRCxB",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/FZHBRCxB",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 17:32 KST"
+          }
+        },
+        {
           "id": "skt-tday-2026-12-23",
           "image": "assets/images/library/skt-tday-2026-12-23.jpg",
           "image_alt": "밝은 낮 창가 테이블 위 피자 상자와 라테 커피, 작은 케이크",
@@ -278,31 +484,136 @@
           }
         },
         {
-          "id": "coupang-kitkat-f1-chocolate-3p-36g3",
-          "image": "assets/images/library/coupang-kitkat-f1-chocolate-3p-36g3.jpg",
-          "image_alt": "KitKat F1 초콜릿 3p 36g 3개 제품 사진",
+          "id": "coupang-tamsa-essentials-pet-pad-50",
+          "image": "assets/images/library/coupang-tamsa-essentials-pet-pad-50.jpg",
+          "image_alt": "탐사 실속형 배변패드 50개입 1개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "KitKat F1 초콜릿 3p, 36g, 3개",
-          "title": "KitKat F1 초콜릿 3p,\n36g, 3개",
-          "benefit": "6,800원",
+          "brand_line": "탐사 실속형 배변패드, 50개입, 1개",
+          "title": "탐사 실속형 배변패드,\n50개입, 1개",
+          "benefit": "7,990원",
           "benefit_kind": "",
-          "glance": "12,300원 → 6,800원 (44%)",
-          "price_now": "6,800원",
-          "price_before": "12,300원",
+          "glance": "10,190원 → 7,990원 (21%)",
+          "price_now": "7,990원",
+          "price_before": "10,190원",
           "period": "12.23 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "KitKat F1 초콜릿 3p는 포뮬러 1(F1) 공식 파트너 키트캣의 레이싱카 모양 한정판 초콜릿으로, 36g 제품 3개 묶음 구성입니다. 낱개 포장이라 하나씩 나눠 먹거나 간단한 선물로 챙기기 좋습니다.",
+          "why": "탐사 실속형 배변패드는 가로 76cm·세로 60cm 크기의 배변패드 50매입 1팩 구성입니다. 고흡수 SAP와 엠보싱 처리, 위생 방수층을 갖춰 반려견 배변 자리에 깔아 쓰기 좋습니다.",
           "conditions": [
-            "36g · 3개 구성 · F1 레이싱카 모양 한정판",
+            "50매입 · 1개 · 패드 크기 가로 76cm × 세로 60cm",
+            "고흡수 SAP 함유 · 엠보싱 처리 · 방수층",
             "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jHwr8zp7nw",
+          "link": "https://link.coupang.com/a/jHwv8h7Tmm",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwr8zp7nw",
+            "url": "https://link.coupang.com/a/jHwv8h7Tmm",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 07:27 KST"
+          }
+        },
+        {
+          "id": "toss-pigeon-spray-fabric-deodorant-yellow-mimosa-430ml3",
+          "image": "assets/images/library/toss-pigeon-spray-fabric-deodorant-yellow-mimosa-430ml3.jpg",
+          "image_alt": "피죤 스프레이 섬유탈취제 옐로미모사 430ml 3개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "피죤 스프레이 섬유탈취제, 옐로미모사, 430ml, 3개",
+          "title": "피죤 스프레이 섬유탈취제,\n옐로미모사, 430ml, 3개",
+          "benefit": "10,900원 (45% 할인)",
+          "benefit_kind": "",
+          "glance": "19,900원 → 10,900원 (45%) · 선착순 특가",
+          "price_now": "10,900원",
+          "price_before": "19,900원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 피죤 스프레이 섬유탈취제(옐로미모사, 430ml, 3개)를 19,900원에서 10,900원(45% 할인)에 판매합니다. 옷·침구·커튼 등 섬유에 뿌려 탈취하는 스프레이형 3개 묶음 구성입니다.",
+          "conditions": [
+            "옐로미모사 · 430ml · 3개 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/jXnuTqm1",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/jXnuTqm1",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 17:32 KST"
+          }
+        },
+        {
+          "id": "oliveyoung-new-week-2026-12",
+          "image": "assets/images/library/oliveyoung-new-week-2026-12.jpg",
+          "image_alt": "밝은 화장대 위 스킨케어 세럼·미스트 병들과 초록 식물",
+          "store": "올리브영",
+          "brand_line": "올리브영 · 12월 올영신상위크",
+          "title": "올리브영\n12월 올영신상위크",
+          "benefit": "닥터지 25,000원 → 13,000원 (48%)",
+          "benefit_kind": "",
+          "glance": "닥터지 13,000원 · 바닐라코 17,900원",
+          "price_now": "13,000원",
+          "price_before": "25,000원",
+          "price_note": "",
+          "period": "12.21~12.25 · 올리브영 공식 기획전",
+          "period_short": "12.25까지",
+          "why": "올리브영이 12월 21일부터 25일까지 '12월 올영신상위크' 기획전을 진행합니다. 닥터지 블랙스네일 콜라겐 투 미스트 세럼 100ml를 25,000원에서 13,000원(48% 할인)에, 톤핏선 비비크림을 24,000원에서 12,600원(47% 할인)에 판매하는 등 신상품 할인을 제공합니다.",
+          "conditions": [
+            "기획전 기간 12.21~12.25 · 올리브영 공식 페이지",
+            "닥터지 블랙스네일 콜라겐 투 미스트 세럼 100ml 25,000원 → 13,000원 (48%) · 톤핏선 펩타이드 버터 멜팅 커버 선 비비 크림 40ml 24,000원 → 12,600원 (47%)",
+            "바닐라코 스킨 베리어 리포 세라마이드 글로우 미스트 100ml 27,000원 → 17,900원 (33%) · 톤28 더 퍼스트 블루 펩타이드 시카 세럼 55g 37,000원 → 27,000원 (27%) · 케라스타즈 글로스 압솔뤼 크림 샴푸 250ml 46,000원 → 35,420원 (23%)",
+            "일부 상품 일시품절 가능 · 쿠폰·세일 적용 조건은 상품별 상이"
+          ],
+          "link": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019C5M",
+          "link_label": "올리브영 기획전 보기",
+          "link_note": "올리브영 공식 기획전 페이지로 이동",
+          "affiliate": {
+            "provider": null,
+            "url": null
+          },
+          "accent": "#5CA83C",
+          "verified": {
+            "at": "2026-12-23 10:33 KST"
+          }
+        },
+        {
+          "id": "coupang-comet-recycling-bag-100l-100",
+          "image": "assets/images/library/coupang-comet-recycling-bag-100l-100.jpg",
+          "image_alt": "코멧 뽑아쓰는 분리수거 배접 비닐봉투 100개 100L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 100개, 100L",
+          "title": "코멧 뽑아쓰는 분리수거\n배접 비닐봉투, 100개, 100L",
+          "benefit": "10,990원",
+          "benefit_kind": "",
+          "glance": "14,590원 → 10,990원 (24%)",
+          "price_now": "10,990원",
+          "price_before": "14,590원",
+          "period": "12.23 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 뽑아쓰는 분리수거 비닐봉투는 100L 대용량 100매입 구성으로, 박스에 배접 포장되어 한 장씩 뽑아 쓰는 방식입니다. 분리수거함에 펼쳐 쓰기 좋고, 종량제 봉투가 아닌 분리수거용 비닐봉투입니다.",
+          "conditions": [
+            "100L · 100매 · 배접형",
+            "종량제 봉투가 아닌 분리수거용 비닐봉투입니다",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwx0BiDGC",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwx0BiDGC",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -347,66 +658,66 @@
           }
         },
         {
-          "id": "oliveyoung-new-week-2026-12",
-          "image": "assets/images/library/oliveyoung-new-week-2026-12.jpg",
-          "image_alt": "밝은 화장대 위 스킨케어 세럼·미스트 병들과 초록 식물",
-          "store": "올리브영",
-          "brand_line": "올리브영 · 12월 올영신상위크",
-          "title": "올리브영\n12월 올영신상위크",
-          "benefit": "닥터지 25,000원 → 13,000원 (48%)",
+          "id": "legoland-bricksmas-flash-sale-2026",
+          "image": "assets/images/library/legoland-bricksmas-flash-sale-2026.jpg",
+          "image_alt": "눈 내린 겨울 테마파크의 화려한 성과 축제 장식, 맑은 겨울 하늘",
+          "store": "레고랜드 코리아",
+          "brand_line": "레고랜드 코리아 · 브릭스마스 플래시 세일",
+          "title": "레고랜드 코리아\n브릭스마스 플래시 세일",
+          "benefit": "1일 이용권 40,000원 → 22,000원 (45%)",
           "benefit_kind": "",
-          "glance": "닥터지 13,000원 · 바닐라코 17,900원",
-          "price_now": "13,000원",
-          "price_before": "25,000원",
+          "glance": "1일 이용권 40,000원 → 22,000원 (45%)",
+          "price_now": "22,000원",
+          "price_before": "40,000원",
           "price_note": "",
-          "period": "12.21~12.25 · 올리브영 공식 기획전",
-          "period_short": "12.25까지",
-          "why": "올리브영이 12월 21일부터 25일까지 '12월 올영신상위크' 기획전을 진행합니다. 닥터지 블랙스네일 콜라겐 투 미스트 세럼 100ml를 25,000원에서 13,000원(48% 할인)에, 톤핏선 비비크림을 24,000원에서 12,600원(47% 할인)에 판매하는 등 신상품 할인을 제공합니다.",
+          "period": "12.17~12.23 23:00 · 레고랜드 공식 홈페이지",
+          "period_short": "12.23까지",
+          "why": "레고랜드 코리아가 12월 23일 밤 11시까지 공식 홈페이지에서 '브릭스마스 플래시 세일'을 진행합니다. 파크 1일 이용권을 대인·소인 모두 40,000원에서 22,000원(45% 할인)에 판매하고 호텔 패키지는 최대 30% 할인합니다. 이용권은 날짜 지정 없이 2026년 12월 24일~2027년 3월 14일 겨울 시즌 운영일에 하루 입장할 수 있습니다.",
           "conditions": [
-            "기획전 기간 12.21~12.25 · 올리브영 공식 페이지",
-            "닥터지 블랙스네일 콜라겐 투 미스트 세럼 100ml 25,000원 → 13,000원 (48%) · 톤핏선 펩타이드 버터 멜팅 커버 선 비비 크림 40ml 24,000원 → 12,600원 (47%)",
-            "바닐라코 스킨 베리어 리포 세라마이드 글로우 미스트 100ml 27,000원 → 17,900원 (33%) · 톤28 더 퍼스트 블루 펩타이드 시카 세럼 55g 37,000원 → 27,000원 (27%) · 케라스타즈 글로스 압솔뤼 크림 샴푸 250ml 46,000원 → 35,420원 (23%)",
-            "일부 상품 일시품절 가능 · 쿠폰·세일 적용 조건은 상품별 상이"
+            "세일 기간 12.17 10:00~12.23 23:00 · 공식 홈페이지 단독 · 오늘 밤 11시 마감",
+            "파크 1일 이용권 40,000원 → 22,000원 (대인·소인 동일, 45% 할인) · 이용 기간 2026.12.24~2027.3.14 · 날짜 미지정권으로 사전 예약 불필요",
+            "호텔 패키지 최대 30% 할인 · 어썸 조식 패키지 최저 192,500원~ · 투숙 12.21~2027.3.14",
+            "주차 미포함 · 기온 0℃ 이하인 날은 안전상 6개 어트랙션만 운영 · 만 36개월 미만 유아 무료",
+            "당일 온라인·현장 구매 시 할인 없이 정가 판매"
           ],
-          "link": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019C5M",
-          "link_label": "올리브영 기획전 보기",
-          "link_note": "올리브영 공식 기획전 페이지로 이동",
+          "link": "https://www.legoland.kr/%ED%8B%B0%EC%BC%93%EC%9A%94%EA%B8%88%ED%95%A0%EC%9D%B8/%EC%A0%9C%ED%9C%B4%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/y26-p12-flash-sale/",
+          "link_label": "레고랜드 공식 페이지 보기",
+          "link_note": "레고랜드 코리아 공식 홈페이지로 이동",
           "affiliate": {
             "provider": null,
             "url": null
           },
-          "accent": "#5CA83C",
+          "accent": "#D6453D",
           "verified": {
-            "at": "2026-12-23 10:33 KST"
+            "at": "2026-12-23 06:02 KST"
           }
         },
         {
-          "id": "coupang-tamsa-essentials-pet-pad-50",
-          "image": "assets/images/library/coupang-tamsa-essentials-pet-pad-50.jpg",
-          "image_alt": "탐사 실속형 배변패드 50개입 1개 제품 사진",
+          "id": "coupang-sweetto-stevia-cherry-tomato-1-2kg",
+          "image": "assets/images/library/coupang-sweetto-stevia-cherry-tomato-1-2kg.jpg",
+          "image_alt": "스윗토 스테비아 대추방울토마토 1.2kg 1팩 제품 사진",
           "store": "쿠팡",
-          "brand_line": "탐사 실속형 배변패드, 50개입, 1개",
-          "title": "탐사 실속형 배변패드,\n50개입, 1개",
-          "benefit": "7,990원",
+          "brand_line": "스윗토 스테비아 대추방울토마토, 1.2kg, 1팩",
+          "title": "스윗토 스테비아\n대추방울토마토, 1.2kg, 1팩",
+          "benefit": "6,360원",
           "benefit_kind": "",
-          "glance": "10,190원 → 7,990원 (21%)",
-          "price_now": "7,990원",
-          "price_before": "10,190원",
+          "glance": "23,900원 → 6,360원 (73%)",
+          "price_now": "6,360원",
+          "price_before": "23,900원",
           "period": "12.23 · 쿠팡 골드박스 특가",
           "period_short": "오늘 자정까지",
-          "why": "탐사 실속형 배변패드는 가로 76cm·세로 60cm 크기의 배변패드 50매입 1팩 구성입니다. 고흡수 SAP와 엠보싱 처리, 위생 방수층을 갖춰 반려견 배변 자리에 깔아 쓰기 좋습니다.",
+          "why": "스윗토 스테비아 대추방울토마토는 1.2kg 한 팩에 담긴 대추방울토마토 구성입니다. 투명 뚜껑 용기 포장이라 냉장고에 두고 간식으로 꺼내 먹기 좋습니다.",
           "conditions": [
-            "50매입 · 1개 · 패드 크기 가로 76cm × 세로 60cm",
-            "고흡수 SAP 함유 · 엠보싱 처리 · 방수층",
-            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "1.2kg · 1팩 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jHwv8h7Tmm",
+          "link": "https://link.coupang.com/a/jHwzEqzKOi",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwv8h7Tmm",
+            "url": "https://link.coupang.com/a/jHwzEqzKOi",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -451,73 +762,71 @@
           }
         },
         {
-          "id": "legoland-bricksmas-flash-sale-2026",
-          "image": "assets/images/library/legoland-bricksmas-flash-sale-2026.jpg",
-          "image_alt": "눈 내린 겨울 테마파크의 화려한 성과 축제 장식, 맑은 겨울 하늘",
-          "store": "레고랜드 코리아",
-          "brand_line": "레고랜드 코리아 · 브릭스마스 플래시 세일",
-          "title": "레고랜드 코리아\n브릭스마스 플래시 세일",
-          "benefit": "1일 이용권 40,000원 → 22,000원 (45%)",
+          "id": "aritaum-altdam-sale-2026-12",
+          "image": "assets/images/library/aritaum-altdam-sale-2026-12.jpg",
+          "image_alt": "밝은 대리석 테이블 위 초록빛 수분 패드와 스킨케어 병, 신선한 잎사귀",
+          "store": "아리따움",
+          "brand_line": "아리따움 · 알땀 세일",
+          "title": "아리따움\n알땀 세일",
+          "benefit": "최대 50% 할인 · 수분패드 16,820원",
           "benefit_kind": "",
-          "glance": "1일 이용권 40,000원 → 22,000원 (45%)",
-          "price_now": "22,000원",
-          "price_before": "40,000원",
+          "glance": "최대 50% 할인 · 수분패드 16,820원",
+          "price_now": "",
+          "price_before": "",
           "price_note": "",
-          "period": "12.17~12.23 23:00 · 레고랜드 공식 홈페이지",
-          "period_short": "12.23까지",
-          "why": "레고랜드 코리아가 12월 23일 밤 11시까지 공식 홈페이지에서 '브릭스마스 플래시 세일'을 진행합니다. 파크 1일 이용권을 대인·소인 모두 40,000원에서 22,000원(45% 할인)에 판매하고 호텔 패키지는 최대 30% 할인합니다. 이용권은 날짜 지정 없이 2026년 12월 24일~2027년 3월 14일 겨울 시즌 운영일에 하루 입장할 수 있습니다.",
+          "period": "12.23~12.27 · 아리따움 공식 홈페이지",
+          "period_short": "12.27까지",
+          "why": "아리따움이 오늘(12월 23일)부터 12월 27일까지 '알땀 세일'을 진행합니다. 한율·에스트라·마몽드 등 인기 브랜드 제품을 최대 50% 할인하고, 12월 23일 하루 동안은 한율 어린쑥 속수분 쑥히알 수분패드 기획세트를 29,000원에서 16,820원(42% 할인)에 판매합니다.",
           "conditions": [
-            "세일 기간 12.17 10:00~12.23 23:00 · 공식 홈페이지 단독 · 오늘 밤 11시 마감",
-            "파크 1일 이용권 40,000원 → 22,000원 (대인·소인 동일, 45% 할인) · 이용 기간 2026.12.24~2027.3.14 · 날짜 미지정권으로 사전 예약 불필요",
-            "호텔 패키지 최대 30% 할인 · 어썸 조식 패키지 최저 192,500원~ · 투숙 12.21~2027.3.14",
-            "주차 미포함 · 기온 0℃ 이하인 날은 안전상 6개 어트랙션만 운영 · 만 36개월 미만 유아 무료",
-            "당일 온라인·현장 구매 시 할인 없이 정가 판매"
+            "행사 기간 12.23~12.27 · 아리따움 공식 홈페이지",
+            "[12/23 하루특가] 한율 어린쑥 속수분 쑥히알 수분패드 기획세트 29,000원 → 16,820원 (42%) · 한율 달빛유자 수면팩 34,000원 → 25,500원 (25%)",
+            "에스트라 아토베리어365 크림미스트 23,000원 → 13,680원 (40%) · 마몽드 세라마이드 아미노 폼 16,000원 → 8,000원 (50%)",
+            "하루특가는 12월 23일 한정 · 에스트라 아토베리어365 크림 단품 등 일부 품목 일시품절 가능(기획세트는 판매 중)"
           ],
-          "link": "https://www.legoland.kr/%ED%8B%B0%EC%BC%93%EC%9A%94%EA%B8%88%ED%95%A0%EC%9D%B8/%EC%A0%9C%ED%9C%B4%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/y26-p12-flash-sale/",
-          "link_label": "레고랜드 공식 페이지 보기",
-          "link_note": "레고랜드 코리아 공식 홈페이지로 이동",
+          "link": "https://www.aritaum.com/event/ev/eventView/EVT2301SALEMAIN01.do?i_sMobileCheck=N",
+          "link_label": "아리따움 공식 이벤트 보기",
+          "link_note": "아리따움 공식 홈페이지로 이동",
           "affiliate": {
             "provider": null,
             "url": null
           },
-          "accent": "#D6453D",
+          "accent": "#2E8B6F",
           "verified": {
             "at": "2026-12-23 06:02 KST"
           }
         },
         {
-          "id": "coupang-comet-recycling-bag-100l-100",
-          "image": "assets/images/library/coupang-comet-recycling-bag-100l-100.jpg",
-          "image_alt": "코멧 뽑아쓰는 분리수거 배접 비닐봉투 100개 100L 제품 사진",
+          "id": "coupang-garglin-zero-mouthwash-1-2l2",
+          "image": "assets/images/library/coupang-garglin-zero-mouthwash-1-2l2.jpg",
+          "image_alt": "가그린 제로 구강청결제 1.2L 2개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 100개, 100L",
-          "title": "코멧 뽑아쓰는 분리수거\n배접 비닐봉투, 100개, 100L",
-          "benefit": "10,990원",
+          "brand_line": "가그린 제로 구강청결제, 1.2L, 2개",
+          "title": "가그린 제로 구강청결제,\n1.2L, 2개",
+          "benefit": "9,720원",
           "benefit_kind": "",
-          "glance": "14,590원 → 10,990원 (24%)",
-          "price_now": "10,990원",
-          "price_before": "14,590원",
-          "period": "12.23 · 쿠팡 골드박스 특가",
+          "glance": "23,800원 → 9,720원 (59%)",
+          "price_now": "9,720원",
+          "price_before": "23,800원",
+          "period": "~12.23 자정 · 쿠팡 골드박스",
           "period_short": "오늘 자정까지",
-          "why": "코멧 뽑아쓰는 분리수거 비닐봉투는 100L 대용량 100매입 구성으로, 박스에 배접 포장되어 한 장씩 뽑아 쓰는 방식입니다. 분리수거함에 펼쳐 쓰기 좋고, 종량제 봉투가 아닌 분리수거용 비닐봉투입니다.",
+          "why": "가그린 제로 구강청결제 1.2L 대용량 2개 묶음 구성입니다. 매일 쓰는 구강청결제를 넉넉한 용량으로 한 번에 챙겨 두기 좋습니다.",
           "conditions": [
-            "100L · 100매 · 배접형",
-            "종량제 봉투가 아닌 분리수거용 비닐봉투입니다",
+            "1.2L · 2개 구성",
             "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jHwx0BiDGC",
+          "link": "https://link.coupang.com/a/jHwBNZHfyv",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwx0BiDGC",
+            "url": "https://link.coupang.com/a/jHwBNZHfyv",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-23 07:27 KST"
+            "at": "2026-12-23 11:03 KST"
           }
         },
         {
@@ -556,71 +865,37 @@
           }
         },
         {
-          "id": "aritaum-altdam-sale-2026-12",
-          "image": "assets/images/library/aritaum-altdam-sale-2026-12.jpg",
-          "image_alt": "밝은 대리석 테이블 위 초록빛 수분 패드와 스킨케어 병, 신선한 잎사귀",
-          "store": "아리따움",
-          "brand_line": "아리따움 · 알땀 세일",
-          "title": "아리따움\n알땀 세일",
-          "benefit": "최대 50% 할인 · 수분패드 16,820원",
-          "benefit_kind": "",
-          "glance": "최대 50% 할인 · 수분패드 16,820원",
-          "price_now": "",
-          "price_before": "",
-          "price_note": "",
-          "period": "12.23~12.27 · 아리따움 공식 홈페이지",
-          "period_short": "12.27까지",
-          "why": "아리따움이 오늘(12월 23일)부터 12월 27일까지 '알땀 세일'을 진행합니다. 한율·에스트라·마몽드 등 인기 브랜드 제품을 최대 50% 할인하고, 12월 23일 하루 동안은 한율 어린쑥 속수분 쑥히알 수분패드 기획세트를 29,000원에서 16,820원(42% 할인)에 판매합니다.",
-          "conditions": [
-            "행사 기간 12.23~12.27 · 아리따움 공식 홈페이지",
-            "[12/23 하루특가] 한율 어린쑥 속수분 쑥히알 수분패드 기획세트 29,000원 → 16,820원 (42%) · 한율 달빛유자 수면팩 34,000원 → 25,500원 (25%)",
-            "에스트라 아토베리어365 크림미스트 23,000원 → 13,680원 (40%) · 마몽드 세라마이드 아미노 폼 16,000원 → 8,000원 (50%)",
-            "하루특가는 12월 23일 한정 · 에스트라 아토베리어365 크림 단품 등 일부 품목 일시품절 가능(기획세트는 판매 중)"
-          ],
-          "link": "https://www.aritaum.com/event/ev/eventView/EVT2301SALEMAIN01.do?i_sMobileCheck=N",
-          "link_label": "아리따움 공식 이벤트 보기",
-          "link_note": "아리따움 공식 홈페이지로 이동",
-          "affiliate": {
-            "provider": null,
-            "url": null
-          },
-          "accent": "#2E8B6F",
-          "verified": {
-            "at": "2026-12-23 06:02 KST"
-          }
-        },
-        {
-          "id": "coupang-sweetto-stevia-cherry-tomato-1-2kg",
-          "image": "assets/images/library/coupang-sweetto-stevia-cherry-tomato-1-2kg.jpg",
-          "image_alt": "스윗토 스테비아 대추방울토마토 1.2kg 1팩 제품 사진",
+          "id": "coupang-narand-cider-zero-500ml24",
+          "image": "assets/images/library/coupang-narand-cider-zero-500ml24.jpg",
+          "image_alt": "나랑드사이다 제로 500ml 24개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "스윗토 스테비아 대추방울토마토, 1.2kg, 1팩",
-          "title": "스윗토 스테비아\n대추방울토마토, 1.2kg, 1팩",
-          "benefit": "6,360원",
+          "brand_line": "나랑드사이다 제로, 500ml, 24개",
+          "title": "나랑드사이다 제로,\n500ml, 24개",
+          "benefit": "14,920원",
           "benefit_kind": "",
-          "glance": "23,900원 → 6,360원 (73%)",
-          "price_now": "6,360원",
-          "price_before": "23,900원",
-          "period": "12.23 · 쿠팡 골드박스 특가",
+          "glance": "18,600원 → 14,920원 (19%)",
+          "price_now": "14,920원",
+          "price_before": "18,600원",
+          "period": "~12.23 자정 · 쿠팡 골드박스",
           "period_short": "오늘 자정까지",
-          "why": "스윗토 스테비아 대추방울토마토는 1.2kg 한 팩에 담긴 대추방울토마토 구성입니다. 투명 뚜껑 용기 포장이라 냉장고에 두고 간식으로 꺼내 먹기 좋습니다.",
+          "why": "나랑드사이다 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 탄산음료를 박스째 두고 마시기 좋은 대용량 구성입니다.",
           "conditions": [
-            "1.2kg · 1팩 구성",
-            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 종료되거나 가격이 바뀔 수 있습니다",
+            "500ml · 24개 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jHwzEqzKOi",
+          "link": "https://link.coupang.com/a/jHwDi3sVm8",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwzEqzKOi",
+            "url": "https://link.coupang.com/a/jHwDi3sVm8",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#1F6FD0",
           "verified": {
-            "at": "2026-12-23 07:27 KST"
+            "at": "2026-12-23 11:03 KST"
           }
         },
         {
@@ -659,31 +934,31 @@
           }
         },
         {
-          "id": "coupang-garglin-zero-mouthwash-1-2l2",
-          "image": "assets/images/library/coupang-garglin-zero-mouthwash-1-2l2.jpg",
-          "image_alt": "가그린 제로 구강청결제 1.2L 2개 제품 사진",
+          "id": "coupang-wanjeon-soy-black-bean-190ml24",
+          "image": "assets/images/library/coupang-wanjeon-soy-black-bean-190ml24.jpg",
+          "image_alt": "완전두유 검은콩 17곡 고칼슘 190ml 24개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "가그린 제로 구강청결제, 1.2L, 2개",
-          "title": "가그린 제로 구강청결제,\n1.2L, 2개",
-          "benefit": "9,720원",
+          "brand_line": "완전두유 검은콩 17곡 고칼슘, 190ml, 24개",
+          "title": "완전두유 검은콩 17곡 고칼슘,\n190ml, 24개",
+          "benefit": "7,900원",
           "benefit_kind": "",
-          "glance": "23,800원 → 9,720원 (59%)",
-          "price_now": "9,720원",
-          "price_before": "23,800원",
+          "glance": "15,360원 → 7,900원 (48%)",
+          "price_now": "7,900원",
+          "price_before": "15,360원",
           "period": "~12.23 자정 · 쿠팡 골드박스",
           "period_short": "오늘 자정까지",
-          "why": "가그린 제로 구강청결제 1.2L 대용량 2개 묶음 구성입니다. 매일 쓰는 구강청결제를 넉넉한 용량으로 한 번에 챙겨 두기 좋습니다.",
+          "why": "완전두유 검은콩 17곡 고칼슘은 190ml 종이팩 24개 묶음 구성입니다. 검은콩과 17곡 곡물을 담은 두유를 낱개 팩으로 담아 아침이나 간식으로 챙겨 마시기 좋습니다.",
           "conditions": [
-            "1.2L · 2개 구성",
+            "190ml · 24개 구성",
             "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jHwBNZHfyv",
+          "link": "https://link.coupang.com/a/jHwEvxhYzs",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwBNZHfyv",
+            "url": "https://link.coupang.com/a/jHwEvxhYzs",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -728,31 +1003,31 @@
           }
         },
         {
-          "id": "coupang-narand-cider-zero-500ml24",
-          "image": "assets/images/library/coupang-narand-cider-zero-500ml24.jpg",
-          "image_alt": "나랑드사이다 제로 500ml 24개 제품 사진",
+          "id": "coupang-samyang-jjareureu-140g12",
+          "image": "assets/images/library/coupang-samyang-jjareureu-140g12.jpg",
+          "image_alt": "삼양 짜르르 140g 12개 제품 사진",
           "store": "쿠팡",
-          "brand_line": "나랑드사이다 제로, 500ml, 24개",
-          "title": "나랑드사이다 제로,\n500ml, 24개",
-          "benefit": "14,920원",
+          "brand_line": "삼양 짜르르, 140g, 12개",
+          "title": "삼양 짜르르\n140g, 12개",
+          "benefit": "10,930원",
           "benefit_kind": "",
-          "glance": "18,600원 → 14,920원 (19%)",
-          "price_now": "14,920원",
-          "price_before": "18,600원",
+          "glance": "15,900원 → 10,930원 (31%)",
+          "price_now": "10,930원",
+          "price_before": "15,900원",
           "period": "~12.23 자정 · 쿠팡 골드박스",
           "period_short": "오늘 자정까지",
-          "why": "나랑드사이다 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 탄산음료를 박스째 두고 마시기 좋은 대용량 구성입니다.",
+          "why": "삼양 짜르르는 140g 4개입 묶음을 3박스, 총 12개로 담은 짜장라면 구성입니다. 우지로 튀긴 면에 액상 짜장소스를 더해 물을 버리지 않고 조리하는 제품입니다.",
           "conditions": [
-            "500ml · 24개 구성",
+            "140g · 4개입 × 3박스(총 12개) 구성",
             "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
             "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
           ],
-          "link": "https://link.coupang.com/a/jHwDi3sVm8",
+          "link": "https://link.coupang.com/a/jHwGeem5Ke",
           "link_label": "쿠팡에서 보기",
           "link_note": "쿠팡파트너스 제휴 링크로 이동",
           "affiliate": {
             "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwDi3sVm8",
+            "url": "https://link.coupang.com/a/jHwGeem5Ke",
             "cta_label": "쿠팡에서 보기",
             "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
@@ -797,40 +1072,6 @@
           }
         },
         {
-          "id": "coupang-wanjeon-soy-black-bean-190ml24",
-          "image": "assets/images/library/coupang-wanjeon-soy-black-bean-190ml24.jpg",
-          "image_alt": "완전두유 검은콩 17곡 고칼슘 190ml 24개 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "완전두유 검은콩 17곡 고칼슘, 190ml, 24개",
-          "title": "완전두유 검은콩 17곡 고칼슘,\n190ml, 24개",
-          "benefit": "7,900원",
-          "benefit_kind": "",
-          "glance": "15,360원 → 7,900원 (48%)",
-          "price_now": "7,900원",
-          "price_before": "15,360원",
-          "period": "~12.23 자정 · 쿠팡 골드박스",
-          "period_short": "오늘 자정까지",
-          "why": "완전두유 검은콩 17곡 고칼슘은 190ml 종이팩 24개 묶음 구성입니다. 검은콩과 17곡 곡물을 담은 두유를 낱개 팩으로 담아 아침이나 간식으로 챙겨 마시기 좋습니다.",
-          "conditions": [
-            "190ml · 24개 구성",
-            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jHwEvxhYzs",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwEvxhYzs",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
-          "verified": {
-            "at": "2026-12-23 11:03 KST"
-          }
-        },
-        {
           "id": "toss-chefchoice-truffle-mini-hambak-750g",
           "image": "assets/images/library/toss-chefchoice-truffle-mini-hambak-750g.jpg",
           "image_alt": "셰프초이스 트러플 미니 함박 750g 1개 제품 사진",
@@ -861,40 +1102,6 @@
             "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
           },
           "accent": "#0064FF",
-          "verified": {
-            "at": "2026-12-23 11:03 KST"
-          }
-        },
-        {
-          "id": "coupang-samyang-jjareureu-140g12",
-          "image": "assets/images/library/coupang-samyang-jjareureu-140g12.jpg",
-          "image_alt": "삼양 짜르르 140g 12개 제품 사진",
-          "store": "쿠팡",
-          "brand_line": "삼양 짜르르, 140g, 12개",
-          "title": "삼양 짜르르\n140g, 12개",
-          "benefit": "10,930원",
-          "benefit_kind": "",
-          "glance": "15,900원 → 10,930원 (31%)",
-          "price_now": "10,930원",
-          "price_before": "15,900원",
-          "period": "~12.23 자정 · 쿠팡 골드박스",
-          "period_short": "오늘 자정까지",
-          "why": "삼양 짜르르는 140g 4개입 묶음을 3박스, 총 12개로 담은 짜장라면 구성입니다. 우지로 튀긴 면에 액상 짜장소스를 더해 물을 버리지 않고 조리하는 제품입니다.",
-          "conditions": [
-            "140g · 4개입 × 3박스(총 12개) 구성",
-            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-          ],
-          "link": "https://link.coupang.com/a/jHwGeem5Ke",
-          "link_label": "쿠팡에서 보기",
-          "link_note": "쿠팡파트너스 제휴 링크로 이동",
-          "affiliate": {
-            "provider": "쿠팡파트너스",
-            "url": "https://link.coupang.com/a/jHwGeem5Ke",
-            "cta_label": "쿠팡에서 보기",
-            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-          },
-          "accent": "#1F6FD0",
           "verified": {
             "at": "2026-12-23 11:03 KST"
           }
@@ -937,7 +1144,7 @@
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-23 11:04 KST",
+        "checked_at": "2026-12-23 17:32 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
