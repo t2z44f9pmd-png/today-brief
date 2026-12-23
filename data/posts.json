@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-23 10:36 KST",
+  "updated_at": "2026-12-23 11:03 KST",
   "days": [
     {
       "date": "2026-12-23",
       "date_label": "2026년 12월 23일 수요일",
       "reference_time": "2026-12-23 10:25 KST",
-      "checked_at": "2026-12-23 10:36 KST",
+      "checked_at": "2026-12-23 11:03 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -657,11 +657,287 @@
           "verified": {
             "at": "2026-12-23 05:22 KST"
           }
+        },
+        {
+          "id": "coupang-garglin-zero-mouthwash-1-2l2",
+          "image": "assets/images/library/coupang-garglin-zero-mouthwash-1-2l2.jpg",
+          "image_alt": "가그린 제로 구강청결제 1.2L 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "가그린 제로 구강청결제, 1.2L, 2개",
+          "title": "가그린 제로 구강청결제,\n1.2L, 2개",
+          "benefit": "9,720원",
+          "benefit_kind": "",
+          "glance": "23,800원 → 9,720원 (59%)",
+          "price_now": "9,720원",
+          "price_before": "23,800원",
+          "period": "~12.23 자정 · 쿠팡 골드박스",
+          "period_short": "오늘 자정까지",
+          "why": "가그린 제로 구강청결제 1.2L 대용량 2개 묶음 구성입니다. 매일 쓰는 구강청결제를 넉넉한 용량으로 한 번에 챙겨 두기 좋습니다.",
+          "conditions": [
+            "1.2L · 2개 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwBNZHfyv",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwBNZHfyv",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "toss-nongbu-handon-pork-500g2",
+          "image": "assets/images/library/toss-nongbu-handon-pork-500g2.jpg",
+          "image_alt": "농부의 정육점 한돈 뒷고기 500g 2개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "농부의 정육점 한돈 뒷고기, 500g, 2개",
+          "title": "농부의 정육점 한돈 뒷고기,\n500g, 2개",
+          "benefit": "9,400원 (40% 할인)",
+          "benefit_kind": "",
+          "glance": "15,900원 → 9,400원 (40%) · 선착순 특가",
+          "price_now": "9,400원",
+          "price_before": "15,900원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 농부의 정육점 한돈 뒷고기(500g, 2개)를 15,900원에서 9,400원(40% 할인)에 판매합니다. 한돈 뒷고기 500g을 2개로 나눈 구성이라 구이나 수육 등으로 조리해 먹기 좋습니다.",
+          "conditions": [
+            "500g · 2개 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/9IAu1Wzz",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/9IAu1Wzz",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-narand-cider-zero-500ml24",
+          "image": "assets/images/library/coupang-narand-cider-zero-500ml24.jpg",
+          "image_alt": "나랑드사이다 제로 500ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "나랑드사이다 제로, 500ml, 24개",
+          "title": "나랑드사이다 제로,\n500ml, 24개",
+          "benefit": "14,920원",
+          "benefit_kind": "",
+          "glance": "18,600원 → 14,920원 (19%)",
+          "price_now": "14,920원",
+          "price_before": "18,600원",
+          "period": "~12.23 자정 · 쿠팡 골드박스",
+          "period_short": "오늘 자정까지",
+          "why": "나랑드사이다 제로는 500ml 페트병 24개 묶음 구성입니다. 제로 탄산음료를 박스째 두고 마시기 좋은 대용량 구성입니다.",
+          "conditions": [
+            "500ml · 24개 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwDi3sVm8",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwDi3sVm8",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "toss-refresh-thick-squid-1kg",
+          "image": "assets/images/library/toss-refresh-thick-squid-1kg.jpg",
+          "image_alt": "리프레쉬 두툼쥐포 1kg 1봉 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "리프레쉬 두툼쥐포, 1kg, 1봉",
+          "title": "리프레쉬 두툼쥐포,\n1kg, 1봉",
+          "benefit": "26,900원 (54% 할인)",
+          "benefit_kind": "",
+          "glance": "58,990원 → 26,900원 (54%) · 선착순 특가",
+          "price_now": "26,900원",
+          "price_before": "58,990원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 리프레쉬 두툼쥐포(1kg, 1봉)를 58,990원에서 26,900원(54% 할인)에 판매합니다. 두툼한 쥐포를 1kg 대용량 한 봉에 담아 간식이나 안주로 잘라 먹기 좋은 구성입니다.",
+          "conditions": [
+            "1kg · 1봉 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/R994FNZ2",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/R994FNZ2",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-wanjeon-soy-black-bean-190ml24",
+          "image": "assets/images/library/coupang-wanjeon-soy-black-bean-190ml24.jpg",
+          "image_alt": "완전두유 검은콩 17곡 고칼슘 190ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "완전두유 검은콩 17곡 고칼슘, 190ml, 24개",
+          "title": "완전두유 검은콩 17곡 고칼슘,\n190ml, 24개",
+          "benefit": "7,900원",
+          "benefit_kind": "",
+          "glance": "15,360원 → 7,900원 (48%)",
+          "price_now": "7,900원",
+          "price_before": "15,360원",
+          "period": "~12.23 자정 · 쿠팡 골드박스",
+          "period_short": "오늘 자정까지",
+          "why": "완전두유 검은콩 17곡 고칼슘은 190ml 종이팩 24개 묶음 구성입니다. 검은콩과 17곡 곡물을 담은 두유를 낱개 팩으로 담아 아침이나 간식으로 챙겨 마시기 좋습니다.",
+          "conditions": [
+            "190ml · 24개 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwEvxhYzs",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwEvxhYzs",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "toss-chefchoice-truffle-mini-hambak-750g",
+          "image": "assets/images/library/toss-chefchoice-truffle-mini-hambak-750g.jpg",
+          "image_alt": "셰프초이스 트러플 미니 함박 750g 1개 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "셰프초이스 트러플 미니 함박, 750g, 1개",
+          "title": "셰프초이스 트러플 미니 함박,\n750g, 1개",
+          "benefit": "9,990원 (37% 할인)",
+          "benefit_kind": "",
+          "glance": "15,900원 → 9,990원 (37%) · 선착순 특가",
+          "price_now": "9,990원",
+          "price_before": "15,900원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 셰프초이스 트러플 미니 함박(750g, 1개)을 15,900원에서 9,990원(37% 할인)에 판매합니다. 트러플이 들어간 미니 함박을 750g 한 봉에 담아 간편하게 조리해 먹기 좋습니다.",
+          "conditions": [
+            "750g · 1개 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/9qEIgVu5",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/9qEIgVu5",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-samyang-jjareureu-140g12",
+          "image": "assets/images/library/coupang-samyang-jjareureu-140g12.jpg",
+          "image_alt": "삼양 짜르르 140g 12개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "삼양 짜르르, 140g, 12개",
+          "title": "삼양 짜르르\n140g, 12개",
+          "benefit": "10,930원",
+          "benefit_kind": "",
+          "glance": "15,900원 → 10,930원 (31%)",
+          "price_now": "10,930원",
+          "price_before": "15,900원",
+          "period": "~12.23 자정 · 쿠팡 골드박스",
+          "period_short": "오늘 자정까지",
+          "why": "삼양 짜르르는 140g 4개입 묶음을 3박스, 총 12개로 담은 짜장라면 구성입니다. 우지로 튀긴 면에 액상 짜장소스를 더해 물을 버리지 않고 조리하는 제품입니다.",
+          "conditions": [
+            "140g · 4개입 × 3박스(총 12개) 구성",
+            "12월 23일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jHwGeem5Ke",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jHwGeem5Ke",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
+        },
+        {
+          "id": "toss-ppeongtwigi-jeonbyeong-3set-800g",
+          "image": "assets/images/library/toss-ppeongtwigi-jeonbyeong-3set-800g.jpg",
+          "image_alt": "뻥튀기곡물나라 전병모듬 3종 세트 파래전병 부채전병 땅콩전병 800g 1세트 제품 사진",
+          "store": "토스쇼핑",
+          "brand_line": "뻥튀기곡물나라 전병모듬 3종 세트, 파래전병 + 부채전병 + 땅콩전병, 800g, 1세트",
+          "title": "뻥튀기곡물나라\n전병모듬 3종, 800g, 1세트",
+          "benefit": "9,600원 (50% 할인)",
+          "benefit_kind": "",
+          "glance": "19,400원 → 9,600원 (50%) · 선착순 특가",
+          "price_now": "9,600원",
+          "price_before": "19,400원",
+          "price_note": "",
+          "period": "~12.23 자정 · 토스쇼핑",
+          "period_short": "오늘 자정까지",
+          "why": "토스쇼핑 선착순 특가로 뻥튀기곡물나라 전병모듬 3종 세트(파래전병 + 부채전병 + 땅콩전병, 800g, 1세트)를 19,400원에서 9,600원(50% 할인)에 판매합니다. 서로 다른 맛의 전병 3종을 한 세트로 묶어 간식으로 나눠 먹기 좋은 구성입니다.",
+          "conditions": [
+            "파래전병 + 부채전병 + 땅콩전병 · 800g · 1세트 구성",
+            "선착순 특가로 조기 품절될 수 있습니다.",
+            "12월 23일 자정까지 진행되는 오늘 마감 특가입니다."
+          ],
+          "link": "https://toss.shopping/_m/TeRjhsNn",
+          "link_label": "토스쇼핑에서 보기",
+          "link_note": "토스쇼핑 쉐어링크 링크로 이동",
+          "affiliate": {
+            "provider": "토스쇼핑 쉐어링크",
+            "url": "https://toss.shopping/_m/TeRjhsNn",
+            "cta_label": "토스쇼핑에서 보기",
+            "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#0064FF",
+          "verified": {
+            "at": "2026-12-23 11:03 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-23 10:36 KST",
+        "checked_at": "2026-12-23 11:04 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
