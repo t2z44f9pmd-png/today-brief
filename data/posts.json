@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-24 10:39 KST",
+  "updated_at": "2026-12-24 11:02 KST",
   "days": [
     {
       "date": "2026-12-24",
       "date_label": "2026년 12월 24일 목요일",
       "reference_time": "2026-12-24 10:25 KST",
-      "checked_at": "2026-12-24 10:39 KST",
+      "checked_at": "2026-12-24 11:02 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -518,11 +518,147 @@
           "verified": {
             "at": "2026-12-24 07:28 KST"
           }
+        },
+        {
+          "id": "coupang-jidopyo-seongyeong-cham-doljaban-80g4",
+          "image": "assets/images/library/coupang-jidopyo-seongyeong-cham-doljaban-80g4.jpg",
+          "image_alt": "지도표성경 참돌자반 80g 4개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "지도표성경 참돌자반, 80g, 4개",
+          "title": "지도표성경 참돌자반,\n80g, 4개",
+          "benefit": "12,580원",
+          "benefit_kind": "",
+          "glance": "22,000원 → 12,580원 (42%)",
+          "price_now": "12,580원",
+          "price_before": "22,000원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "지도표성경 참돌자반은 돌김으로 만든 조미김으로, 밥 위에 올려 먹거나 주먹밥·도시락 반찬으로 곁들이기 좋습니다. 80g 4개 구성이라 집에서 넉넉하게 두고 먹을 수 있습니다.",
+          "conditions": [
+            "80g × 4개 · 1봉당 470kcal · 돌자반(조미김)",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbmEiYHpQ",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbmEiYHpQ",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-powerade-mountain-blast-900ml12",
+          "image": "assets/images/library/coupang-powerade-mountain-blast-900ml12.jpg",
+          "image_alt": "파워에이드 마운틴 블라스트 900ml 12개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "파워에이드 마운틴 블라스트, 900ml, 12개",
+          "title": "파워에이드 마운틴 블라스트,\n900ml, 12개",
+          "benefit": "10,970원",
+          "benefit_kind": "",
+          "glance": "17,200원 → 10,970원 (36%)",
+          "price_now": "10,970원",
+          "price_before": "17,200원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "파워에이드 마운틴 블라스트는 상쾌한 탄산을 더한 이온음료로, 900ml 1병당 90kcal에 나이아신(비타민B3)을 담았습니다. 900ml 12개 묶음이라 운동·외출 시 챙겨 마시기 좋습니다.",
+          "conditions": [
+            "900ml × 12개(총 10,800ml) · 1병당 90kcal · 나이아신(비타민B3) 함유",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbocEnmFw",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbocEnmFw",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-tamsa-bleach-2l6",
+          "image": "assets/images/library/coupang-tamsa-bleach-2l6.jpg",
+          "image_alt": "탐사 락스 2L 6개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "탐사 락스, 2L, 6개",
+          "title": "탐사 락스,\n2L, 6개",
+          "benefit": "8,990원",
+          "benefit_kind": "",
+          "glance": "13,900원 → 8,990원 (35%)",
+          "price_now": "8,990원",
+          "price_before": "13,900원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "탐사 락스는 욕실·주방·배수구 등 집안 곳곳의 살균과 표백에 쓰는 2L 대용량 락스입니다. 6개 묶음(총 12L)이라 집안 청소용으로 넉넉하게 쓸 수 있습니다.",
+          "conditions": [
+            "2L × 6개(총 12L) · 살균·표백용 락스(유효염소 4% 이상)",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbpzkjE16",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbpzkjE16",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-matdajim-uiseong-minced-garlic-1kg",
+          "image": "assets/images/library/coupang-matdajim-uiseong-minced-garlic-1kg.jpg",
+          "image_alt": "맛다짐 국내산 의성 냉동 다진마늘 1kg 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "맛다짐 국내산 의성 다진마늘 (냉동), 1kg, 1개",
+          "title": "맛다짐 국내산 의성 다진마늘 (냉동),\n1kg, 1개",
+          "benefit": "7,990원",
+          "benefit_kind": "",
+          "glance": "9,990원 → 7,990원 (20%)",
+          "price_now": "7,990원",
+          "price_before": "9,990원",
+          "period": "12.24 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "맛다짐 다진마늘은 국내산 마늘을 껍질 제거 후 깨끗이 씻어 곱게 다진 뒤 냉동 포장한 1kg 제품입니다. 손질·다지기 번거로움 없이 요리에 바로 넣어 쓸 수 있습니다.",
+          "conditions": [
+            "1kg · 냉동보관 · 국산마늘 100%",
+            "12월 24일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jJbqHJf98C",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jJbqHJf98C",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-24 11:03 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-24 10:35 KST",
+        "checked_at": "2026-12-24 11:05 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
