@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-25 06:06 KST",
+  "updated_at": "2026-12-25 07:29 KST",
   "days": [
     {
       "date": "2026-12-25",
       "date_label": "2026년 12월 25일 금요일",
       "reference_time": "2026-12-25 05:55 KST",
-      "checked_at": "2026-12-25 06:06 KST",
+      "checked_at": "2026-12-25 07:29 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -177,6 +177,40 @@
           }
         },
         {
+          "id": "coupang-gomgom-sok-sok-bansukran-20",
+          "image": "assets/images/library/coupang-gomgom-sok-sok-bansukran-20.jpg",
+          "image_alt": "곰곰 촉촉 반숙란 20구 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 촉촉 반숙란 (냉장), 20구, 1개",
+          "title": "곰곰 촉촉 반숙란 (냉장)\n20구, 1개",
+          "benefit": "10,380원",
+          "benefit_kind": "",
+          "glance": "15,590원 → 10,380원 (33%)",
+          "price_now": "10,380원",
+          "price_before": "15,590원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 촉촉 반숙란은 노른자가 촉촉하게 익은 반숙란을 50g씩 20구(1kg) 담은 냉장 제품입니다. 껍질을 까서 바로 먹거나 라면·도시락·샐러드 토핑으로 간편하게 활용할 수 있습니다.",
+          "conditions": [
+            "50g × 20구(1kg) · 냉장 보관(0~10℃) · 달걀 99.5%",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQcVtZwf6",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQcVtZwf6",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 07:30 KST"
+          }
+        },
+        {
           "id": "kurly-holiday-market-2026-12-25",
           "image": "assets/images/library/kurly-holiday-market-2026-12-25.jpg",
           "image_alt": "햇살 드는 식탁 위 선물 상자와 홀리데이 파티 음식, 스테이크와 연어",
@@ -208,6 +242,108 @@
           "accent": "#5F2E8B",
           "verified": {
             "at": "2026-12-25 06:03 KST"
+          }
+        },
+        {
+          "id": "coupang-actz-perfect-indoor-dry-detergent-2-7l",
+          "image": "assets/images/library/coupang-actz-perfect-indoor-dry-detergent-2-7l.jpg",
+          "image_alt": "액츠 퍼펙트 실내건조 액상세제 2.7L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 1개",
+          "title": "액츠 퍼펙트 실내건조\n액상세제 일반용, 2.7L, 1개",
+          "benefit": "7,850원",
+          "benefit_kind": "",
+          "glance": "15,900원 → 7,850원 (50%)",
+          "price_now": "7,850원",
+          "price_before": "15,900원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "액츠 퍼펙트 실내건조 액상세제는 실내에서 말려도 꿉꿉한 냄새 없이 상쾌하게 건조되도록 만든 일반용 액상세제입니다. 2.7L 대용량 1개 구성이라 한 번 사두면 오래 쓰기 좋습니다.",
+          "conditions": [
+            "2.7L × 1개 · 일반용 액상세제 · 실내건조용",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQeHsQz1w",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQeHsQz1w",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 07:30 KST"
+          }
+        },
+        {
+          "id": "coupang-gomgom-kimchi-fried-rice-300g6",
+          "image": "assets/images/library/coupang-gomgom-kimchi-fried-rice-300g6.jpg",
+          "image_alt": "곰곰 김치볶음밥 300g 6개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 김치볶음밥 (냉동), 300g, 6개",
+          "title": "곰곰 김치볶음밥 (냉동)\n300g, 6개",
+          "benefit": "10,590원",
+          "benefit_kind": "",
+          "glance": "15,290원 → 10,590원 (30%)",
+          "price_now": "10,590원",
+          "price_before": "15,290원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 김치볶음밥은 매콤한 김치를 넣어 볶아낸 냉동 볶음밥으로, 300g씩 6개가 들어 있습니다. 냉동실에 두고 필요할 때 한 팩씩 꺼내 간편하게 한 끼로 즐기기 좋습니다.",
+          "conditions": [
+            "300g × 6개 · -18℃ 이하 냉동 보관 · 쌀 42.9%·김치 38.27% 함유",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQfPNMEvs",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQfPNMEvs",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 07:30 KST"
+          }
+        },
+        {
+          "id": "coupang-livens-signature-black-label-baby-wipes-70-10",
+          "image": "assets/images/library/coupang-livens-signature-black-label-baby-wipes-70-10.jpg",
+          "image_alt": "리벤스 시그니처 블랙라벨 아기 물티슈 70매 10개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "리벤스 시그니처 블랙라벨 아기 물티슈 엠보싱 캡형, 70g, 70매, 10개",
+          "title": "리벤스 시그니처 블랙라벨\n아기 물티슈 캡형, 70매, 10개",
+          "benefit": "9,910원",
+          "benefit_kind": "",
+          "glance": "14,900원 → 9,910원 (33%)",
+          "price_now": "9,910원",
+          "price_before": "14,900원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "리벤스 시그니처 블랙라벨 아기 물티슈는 엠보싱 원단에 캡형 뚜껑을 적용한 70매 제품입니다. 70매 10개 구성이라 아기 돌봄용으로 넉넉하게 오래 쓰기 좋습니다.",
+          "conditions": [
+            "70매 × 10개 · 엠보싱 원단 · 캡형",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQhFujfiK",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQhFujfiK",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 07:30 KST"
           }
         }
       ],
