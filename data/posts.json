@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-26 06:08 KST",
+  "updated_at": "2026-12-26 07:29 KST",
   "days": [
     {
       "date": "2026-12-26",
       "date_label": "2026년 12월 26일 토요일",
       "reference_time": "2026-12-26 05:55 KST",
-      "checked_at": "2026-12-26 06:08 KST",
+      "checked_at": "2026-12-26 07:29 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -178,6 +178,40 @@
           }
         },
         {
+          "id": "coupang-gyultam-11brix-tangerine-2kg",
+          "image": "assets/images/library/coupang-gyultam-11brix-tangerine-2kg.jpg",
+          "image_alt": "귤탐 당도선별 감귤 2kg 박스에 담긴 제주 감귤 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "귤탐 당도선별 11Brix 감귤, 2kg(로열과), 1개",
+          "title": "귤탐 당도선별 11Brix 감귤\n2kg(로열과), 1개",
+          "benefit": "10,990원",
+          "benefit_kind": "",
+          "glance": "20,900원 → 10,990원 (47%)",
+          "price_now": "10,990원",
+          "price_before": "20,900원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "귤탐 당도선별 감귤은 당도 11Brix 기준으로 선별한 제주 감귤을 2kg(로열과) 1박스에 담은 상품입니다. 겨울철 간식이나 손님 접대용으로 넉넉하게 두기 좋은 사이즈입니다.",
+          "conditions": [
+            "2kg(로열과) × 1개 · 당도선별 11Brix · 제주 감귤",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMu3JZ8VgG",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMu3JZ8VgG",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 07:27 KST"
+          }
+        },
+        {
           "id": "homeplus-express-homparty-2026-12-26",
           "image": "assets/images/library/homeplus-express-homparty-2026-12-26.jpg",
           "image_alt": "햇살 드는 식탁 위 접시에 담긴 회와 랍스터, 스테이크, 딸기와 음료",
@@ -210,11 +244,115 @@
           "verified": {
             "at": "2026-12-26 06:01 KST"
           }
+        },
+        {
+          "id": "coupang-neoguri-spicy-120g15",
+          "image": "assets/images/library/coupang-neoguri-spicy-120g15.jpg",
+          "image_alt": "너구리 얼큰한맛 120g 15개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "너구리 얼큰한맛 120g, 15개",
+          "title": "농심 너구리 얼큰한맛\n120g, 15개",
+          "benefit": "11,310원",
+          "benefit_kind": "",
+          "glance": "13,260원 → 11,310원 (14%)",
+          "price_now": "11,310원",
+          "price_before": "13,260원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "농심 너구리 얼큰한맛은 매콤한 얼큰한 국물에 쫄깃한 면발, 미역과 다시마가 어우러진 라면입니다. 120g 15개 구성이라 가정에서 부담 없이 자주 끓여 먹기 좋습니다.",
+          "conditions": [
+            "120g × 15개 · 얼큰한맛 · 농심",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMu49ubVxA",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMu49ubVxA",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 07:27 KST"
+          }
+        },
+        {
+          "id": "coupang-fiji-moraksella-indoor-dry-detergent-2-3l",
+          "image": "assets/images/library/coupang-fiji-moraksella-indoor-dry-detergent-2-3l.jpg",
+          "image_alt": "피지 모락셀라 냄새제거 실내건조 세탁세제 2.3L 리필 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+          "title": "피지 모락셀라 빨래쉰내 냄새제거\n실내건조 세탁세제 리필, 2.3L, 1개",
+          "benefit": "12,850원",
+          "benefit_kind": "",
+          "glance": "30,900원 → 12,850원 (58%)",
+          "price_now": "12,850원",
+          "price_before": "30,900원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "피지 모락셀라 세탁세제는 빨래 쉰내의 원인인 모락셀라균을 99.9% 제거해 실내건조에도 꿉꿉한 냄새 없이 뽀송하게 말릴 수 있게 돕는 리필형 세탁세제입니다. 일반·드럼 겸용 2.3L 1개 구성입니다.",
+          "conditions": [
+            "2.3L × 1개 · 리필형 · 일반·드럼 겸용 · 코튼향",
+            "모락셀라균 99.9% 제거 · 빨래쉰내 냄새제거 · 실내건조용",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMu7MeX4M0",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMu7MeX4M0",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 07:27 KST"
+          }
+        },
+        {
+          "id": "coupang-comet-signature-baby-wipes-100-10",
+          "image": "assets/images/library/coupang-comet-signature-baby-wipes-100-10.jpg",
+          "image_alt": "코멧 시그니처 아기물티슈 100매 10개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 시그니처 아기물티슈 엠보싱 캡형 저자극 더마테스트 시험완료, 55g, 100매, 10개",
+          "title": "코멧 시그니처 아기물티슈\n엠보싱 캡형, 100매, 10개",
+          "benefit": "10,990원",
+          "benefit_kind": "",
+          "glance": "23,900원 → 10,990원 (54%)",
+          "price_now": "10,990원",
+          "price_before": "23,900원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 시그니처 아기물티슈는 엠보싱 원단에 캡형 뚜껑을 적용한 100매 제품으로, 10개 묶음 구성입니다. 저자극 더마테스트 시험을 완료한 제품으로 정제수 99.4%를 담았습니다.",
+          "conditions": [
+            "100매 × 10개 · 엠보싱 원단 · 캡형",
+            "저자극 더마테스트 시험 완료 · 정제수 99.4% 함유",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMu9Ldcf6G",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMu9Ldcf6G",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 07:27 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-26 06:08 KST",
+        "checked_at": "2026-12-26 07:27 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
