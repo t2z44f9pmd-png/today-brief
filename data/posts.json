@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-25 10:43 KST",
+  "updated_at": "2026-12-25 11:02 KST",
   "days": [
     {
       "date": "2026-12-25",
       "date_label": "2026년 12월 25일 금요일",
       "reference_time": "2026-12-25 10:25 KST",
-      "checked_at": "2026-12-25 10:43 KST",
+      "checked_at": "2026-12-25 11:02 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -515,11 +515,147 @@
           "verified": {
             "at": "2026-12-25 07:30 KST"
           }
+        },
+        {
+          "id": "coupang-delmonte-pineapple-400g",
+          "image": "assets/images/library/coupang-delmonte-pineapple-400g.jpg",
+          "image_alt": "델몬트 파인애플 400g 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "델몬트 파인애플, 400g, 1개",
+          "title": "델몬트 파인애플\n400g, 1개",
+          "benefit": "5,290원",
+          "benefit_kind": "",
+          "glance": "6,250원 → 5,290원 (15%)",
+          "price_now": "5,290원",
+          "price_before": "6,250원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "델몬트 파인애플은 필리핀산 파인애플 100%를 껍질 벗기고 한입 크기로 잘라 400g 컵 용기에 담은 간편 제품입니다. 냉장 보관하며 그대로 먹거나 요거트·샐러드·디저트 토핑으로 활용하기 좋습니다.",
+          "conditions": [
+            "400g × 1개 · 파인애플 100%(필리핀산) · 냉장 보관(0~10℃)",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQi72JWbA",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQi72JWbA",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-tamsa-dishwash-refill-2l3",
+          "image": "assets/images/library/coupang-tamsa-dishwash-refill-2l3.jpg",
+          "image_alt": "탐사 주방세제 리필 2L 3개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "탐사 주방세제 리필, 2L, 3개",
+          "title": "탐사 주방세제 리필\n2L, 3개",
+          "benefit": "8,990원",
+          "benefit_kind": "",
+          "glance": "12,850원 → 8,990원 (30%)",
+          "price_now": "8,990원",
+          "price_before": "12,850원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "탐사 주방세제 리필은 레몬향에 식물유래 세정성분과 베이킹소다를 담은 리필형 주방세제입니다. 과일·채소 세척에도 쓸 수 있고, 2L 대용량 3개 구성이라 한 번 사두면 오래 쓰기 좋습니다.",
+          "conditions": [
+            "2L × 3개 · 레몬향 · 베이킹소다 함유 · 과일·채소 세척 가능",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQj3CvoMC",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQj3CvoMC",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-whiteleg-shrimp-meat-300g",
+          "image": "assets/images/library/coupang-whiteleg-shrimp-meat-300g.jpg",
+          "image_alt": "흰다리 새우살 냉동 300g 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "흰다리 새우살 (냉동), 300g(특특대, 11~13마리), 1개",
+          "title": "흰다리 새우살 (냉동)\n300g(특특대, 11~13마리), 1개",
+          "benefit": "7,990원",
+          "benefit_kind": "",
+          "glance": "13,900원 → 7,990원 (42%)",
+          "price_now": "7,990원",
+          "price_before": "13,900원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "흰다리 새우살은 껍질과 머리를 손질한 냉동 새우살로, 300g에 특특대(11~13마리) 크기만 담았습니다. 해동 후 버터구이·볶음밥·파스타·샐러드에 바로 넣어 쓰기 편합니다.",
+          "conditions": [
+            "300g(특특대, 11~13마리) × 1개 · 냉동 보관 · 새우 90% 함유",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQluhJ6VE",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQluhJ6VE",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-denignis-organic-apple-cider-vinegar-500ml2",
+          "image": "assets/images/library/coupang-denignis-organic-apple-cider-vinegar-500ml2.jpg",
+          "image_alt": "데니그리스 유기농 사과식초 500ml 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "데니그리스 유기농 사과식초, 500ml, 2개",
+          "title": "데니그리스 유기농 사과식초\n500ml, 2개",
+          "benefit": "6,700원",
+          "benefit_kind": "",
+          "glance": "12,000원 → 6,700원 (44%)",
+          "price_now": "6,700원",
+          "price_before": "12,000원",
+          "period": "12.25 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "데니그리스 유기농 사과식초는 여과하지 않은(Unfiltered) 유기농 사과식초로, 마더가 들어 있는 500ml 제품입니다. 물에 희석해 마시거나 샐러드 드레싱·절임 등 요리에 활용하기 좋은 2개 구성입니다.",
+          "conditions": [
+            "500ml × 2개 · 유기농 · 비살균(Unfiltered) · 글루텐프리",
+            "12월 25일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jKQm54A7ZQ",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jKQm54A7ZQ",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-25 11:02 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-25 10:30 KST",
+        "checked_at": "2026-12-25 11:02 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
