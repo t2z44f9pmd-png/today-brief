@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-26 10:45 KST",
+  "updated_at": "2026-12-26 11:03 KST",
   "days": [
     {
       "date": "2026-12-26",
       "date_label": "2026년 12월 26일 토요일",
       "reference_time": "2026-12-26 10:25 KST",
-      "checked_at": "2026-12-26 10:45 KST",
+      "checked_at": "2026-12-26 11:03 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -523,11 +523,151 @@
           "verified": {
             "at": "2026-12-26 07:27 KST"
           }
+        },
+        {
+          "id": "coupang-lotte-chicchoc-original-168g4",
+          "image": "assets/images/library/coupang-lotte-chicchoc-original-168g4.jpg",
+          "image_alt": "롯데제과 칙촉 오리지널 168g 4개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "롯데제과 칙촉 오리지널, 168g, 4개",
+          "title": "롯데제과 칙촉 오리지널\n168g, 4개",
+          "benefit": "8,410원",
+          "benefit_kind": "",
+          "glance": "19,200원 → 8,410원 (56%)",
+          "price_now": "8,410원",
+          "price_before": "19,200원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "롯데제과 칙촉 오리지널은 라임통 초콜릿 2종을 30% 담아 바삭하게 구운 리얼 초콜릿 쿠키입니다. 168g(849kcal) 낱개 포장 4개 구성이라 간식이나 커피 곁들임, 선물용으로 넉넉하게 두기 좋습니다.",
+          "conditions": [
+            "168g × 4개 · 오리지널 · 라임통 초콜릿 2종 30% 함유",
+            "낱개 포장(168g당 849kcal) · 롯데제과",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMvbyk0Llc",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMvbyk0Llc",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 11:04 KST"
+          }
+        },
+        {
+          "id": "coupang-haitai-galbaesaida-zero-355ml24",
+          "image": "assets/images/library/coupang-haitai-galbaesaida-zero-355ml24.jpg",
+          "image_alt": "해태htb 갈배사이다 제로 355ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "해태htb 갈배사이다 제로, 355ml, 24개",
+          "title": "해태htb 갈배사이다 제로\n355ml, 24개",
+          "benefit": "9,690원",
+          "benefit_kind": "",
+          "glance": "19,900원 → 9,690원 (51%)",
+          "price_now": "9,690원",
+          "price_before": "19,900원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "해태htb 갈배사이다 제로는 시원한 배 향과 톡 쏘는 탄산이 어우러진 무설탕(ZERO SUGAR) 탄산음료입니다. 355mL 24캔 묶음 구성이고 1캔당 0kcal라 부담 없이 자주 챙겨 마시기 좋습니다.",
+          "conditions": [
+            "355mL × 24개 · 제로 슈거(0kcal) · 천연향료(배향) 0.03%",
+            "해태htb · 탄산음료",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMvdouZeSG",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMvdouZeSG",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 11:04 KST"
+          }
+        },
+        {
+          "id": "coupang-hanbando-shine-muscat-1-5kg",
+          "image": "assets/images/library/coupang-hanbando-shine-muscat-1-5kg.jpg",
+          "image_alt": "한반도 비파괴 당도선별 샤인머스켓 1.5kg 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "한반도 비파괴 당도선별 샤인머스켓, 1.5kg, 1개",
+          "title": "한반도 비파괴 당도선별 샤인머스켓\n1.5kg, 1개",
+          "benefit": "9,990원",
+          "benefit_kind": "",
+          "glance": "10,990원 → 9,990원 (9%)",
+          "price_now": "9,990원",
+          "price_before": "10,990원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "한반도 비파괴 당도선별 샤인머스켓은 비파괴 당도 측정으로 골라낸 국산 샤인머스켓을 1.5kg 1박스에 담은 상품입니다. 알이 굵고 단단하며 씨가 없어 껍질째 깨끗이 씻어 그대로 먹기 좋습니다.",
+          "conditions": [
+            "1.5kg × 1개 · 국산 · 비파괴 당도 선별(박스 표기 Brix 16)",
+            "씨 없는 청포도 품종 · 과일 손질 없이 간편하게",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMvfLF2vbo",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMvfLF2vbo",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 11:04 KST"
+          }
+        },
+        {
+          "id": "coupang-erom-hwangseongju-soy-milk-sugarfree-190ml24",
+          "image": "assets/images/library/coupang-erom-hwangseongju-soy-milk-sugarfree-190ml24.jpg",
+          "image_alt": "이롬 황성주 박사의 국산콩 두유 무가당 190ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "이롬 황성주 박사의 국산콩 두유 무가당, 190ml, 24개",
+          "title": "이롬 황성주 박사의 국산콩 두유 무가당\n190ml, 24개",
+          "benefit": "10,700원",
+          "benefit_kind": "",
+          "glance": "13,900원 → 10,700원 (23%)",
+          "price_now": "10,700원",
+          "price_before": "13,900원",
+          "period": "12.26 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "이롬 황성주 박사의 국산콩 두유 무가당은 국산콩으로 만든 무가당 플레인 두유입니다. 190mL 24팩 구성으로 1팩당 60kcal라 아침 대용이나 커피·시리얼과 함께 부담 없이 챙겨 마시기 좋습니다.",
+          "conditions": [
+            "190mL × 24팩 · 무가당 플레인 · 국산콩 사용",
+            "1팩당 60kcal · 멸균 가공두유",
+            "12월 26일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jMvhn7Php6",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jMvhn7Php6",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-26 11:04 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-26 10:48 KST",
+        "checked_at": "2026-12-26 11:04 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
