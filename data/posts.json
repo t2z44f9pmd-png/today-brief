@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-27 06:14 KST",
+  "updated_at": "2026-12-27 07:30 KST",
   "days": [
     {
       "date": "2026-12-27",
       "date_label": "2026년 12월 27일 일요일",
       "reference_time": "2026-12-27 05:55 KST",
-      "checked_at": "2026-12-27 06:14 KST",
+      "checked_at": "2026-12-27 07:30 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -178,6 +178,40 @@
           }
         },
         {
+          "id": "coupang-coca-cola-original-300ml24",
+          "image": "assets/images/library/coupang-coca-cola-original-300ml24.jpg",
+          "image_alt": "코카콜라 오리지널 300ml 페트병 24개 묶음 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코카콜라 오리지널, 300ml, 24개",
+          "title": "코카콜라 오리지널\n300ml, 24개",
+          "benefit": "15,410원",
+          "benefit_kind": "",
+          "glance": "25,900원 → 15,410원 (40%)",
+          "price_now": "15,410원",
+          "price_before": "25,900원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코카콜라 오리지널 300ml를 24개 묶음으로 구성한 상품입니다. 한 병에 300ml인 코카콜라 오리지널을 24개 담아 집이나 사무실에 두고 마시기 좋은 넉넉한 구성입니다.",
+          "conditions": [
+            "300ml × 24개 · 코카콜라 오리지널",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jN99oDukJU",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jN99oDukJU",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 07:30 KST"
+          }
+        },
+        {
           "id": "megamgc-coffee-yogiyo-1900-2026-12-27",
           "image": "assets/images/library/megamgc-coffee-toss-yogiyo-1900-2026-12-27.jpg",
           "image_alt": "햇살 드는 카페 창가 테이블 위에 놓인 아이스 아메리카노 두 잔",
@@ -211,11 +245,113 @@
           "verified": {
             "at": "2026-12-27 06:12 KST"
           }
+        },
+        {
+          "id": "coupang-huggly-8in1-capsule-detergent-cotton-candy-100-2",
+          "image": "assets/images/library/coupang-huggly-8in1-capsule-detergent-cotton-candy-100-2.jpg",
+          "image_alt": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향 100개입 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
+          "title": "허글리 8IN1 딥 클린 초고농축\n캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
+          "benefit": "26,480원",
+          "benefit_kind": "",
+          "glance": "29,180원 → 26,480원 (9%)",
+          "price_now": "26,480원",
+          "price_before": "29,180원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향 100개입을 2개 묶음으로 구성한 상품입니다. 초고농축 캡슐형 세탁세제로 코튼캔디 향이 들어 있습니다.",
+          "conditions": [
+            "100개입 × 2개 · 허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOabLfi03U",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOabLfi03U",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 07:30 KST"
+          }
+        },
+        {
+          "id": "coupang-downy-indoor-dry-fabric-softener-fresh-clean-1-05l3",
+          "image": "assets/images/library/coupang-downy-indoor-dry-fabric-softener-fresh-clean-1-05l3.jpg",
+          "image_alt": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 1.05L 3개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1.05L, 3개",
+          "title": "다우니 실내건조 초고농축\n섬유유연제 프레시 클린, 1.05L, 3개",
+          "benefit": "16,490원",
+          "benefit_kind": "",
+          "glance": "21,700원 → 16,490원 (24%)",
+          "price_now": "16,490원",
+          "price_before": "21,700원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품 1.05L를 3개 묶음으로 구성한 상품입니다. 실내건조용 초고농축 섬유유연제로 프레시 클린 향이 들어 있습니다.",
+          "conditions": [
+            "1.05L × 3개 · 다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOaenAGHAW",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOaenAGHAW",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 07:30 KST"
+          }
+        },
+        {
+          "id": "coupang-juil-wando-myeongpum-myeok-julgi-1kg",
+          "image": "assets/images/library/coupang-juil-wando-myeongpum-myeok-julgi-1kg.jpg",
+          "image_alt": "주일 완도 명품 미역줄기 1kg 포장과 접시에 담긴 미역줄기 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "주일 완도 명품 미역줄기, 1kg, 1개",
+          "title": "주일 완도 명품 미역줄기\n1kg, 1개",
+          "benefit": "4,580원",
+          "benefit_kind": "",
+          "glance": "6,800원 → 4,580원 (32%)",
+          "price_now": "4,580원",
+          "price_before": "6,800원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "주일 완도 명품 미역줄기 1kg 1개 상품입니다. 한 봉지에 1kg을 담아 미역국·무침 등 요리에 넉넉하게 쓸 수 있는 미역줄기 구성입니다.",
+          "conditions": [
+            "1kg × 1개 · 주일 완도 명품 미역줄기",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOagRq5rIO",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOagRq5rIO",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 07:30 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-27 06:13 KST",
+        "checked_at": "2026-12-27 07:30 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
