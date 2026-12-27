@@ -1,9 +1,164 @@
 {
   "date": "2026-12-27",
-  "checked_at": "2026-12-27 11:02 KST",
-  "checked_by": "2026-12-27 07:03 KST 공유된 쿠팡 골드박스 5~8번(11:00 회차)을 2026-12-27 11:02 KST 반영",
-  "policy": "2026-12-27 11:02 KST 오전 회차에서 확인한 기존 8건(롯데하이마트 난방가전 기획전 · bhc 2026 연말 감사제 · 트립닷컴×대한항공 얼리버드 · 메가MGC커피 요기요 포장 할인 + 쿠팡 골드박스 1~4번)은 내용을 그대로 보존하고, 11:00 회차에 쿠팡 골드박스 5~8번 4건을 뒤에 덧붙여 롯데하이마트 → 쿠팡1 → bhc → 쿠팡2 → 트립닷컴×대한항공 → 쿠팡3 → 메가MGC커피 → 쿠팡4 → 쿠팡5 → 쿠팡6 → 쿠팡7 → 쿠팡8 순서로 총 12건(일반 4 + 쿠팡 8)으로 구성했습니다. 공식 페이지·공식 보도자료 또는 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
+  "checked_at": "2026-12-27 17:38 KST",
+  "checked_by": "2026-12-27 17:25 KST 저녁 회차에서 일반 할인 2건(버거킹 2FOR6000+2FOR7000 · 정원e샵 2026 연말결산)을 원문 확인 후 반영",
+  "policy": "2026-12-27 17:38 KST 저녁 회차에서 확인한 기존 12건(일반 4 + 쿠팡 8)은 내용을 그대로 보존하고, 저녁 회차의 새 일반 할인 2건(버거킹 2FOR6000+2FOR7000 · 정원e샵 2026 연말결산)을 맨 위와 교차 위치에 넣어 버거킹 → 쿠팡1 → 정원e샵 → 쿠팡2 → 롯데하이마트 → 쿠팡3 → bhc → 쿠팡4 → 트립닷컴×대한항공 → 쿠팡5 → 메가MGC커피 → 쿠팡6 → 쿠팡7 → 쿠팡8 순서로 총 14건(일반 6 + 쿠팡 8)으로 구성했습니다. 공식 페이지·공식 보도자료 또는 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
   "deals": [
+    {
+      "id": "burgerking-2for6000-2for7000-2026-12-27",
+      "image": "assets/images/library/burgerking-2for6000-2026-12-27.jpg",
+      "image_alt": "햇살 드는 나무 테이블 위 접시에 놓인 버거 두 개와 감자튀김 바구니",
+      "store": "버거킹",
+      "brand_line": "버거킹 '2026년 12월 2FOR6000 + 2FOR7000' 프로모션 · 버거 2개 6,000원·7,000원 · 12.21~2027.01.05",
+      "title": "버거킹 2FOR6000+2FOR7000\n버거 2개 6,000원·7,000원",
+      "benefit": "버거 2개 6,000원·7,000원 (세트 +3,000원)",
+      "benefit_kind": "",
+      "glance": "와퍼주니어 등 2개 6,000원·7,000원",
+      "price_now": "",
+      "price_before": "",
+      "price_note": "",
+      "period": "12.21~2027.01.05 · 매장 방문 주문 전용 · 1인 최대 5개 · 6,000원 와퍼주니어·불고기와퍼주니어 / 7,000원 콰트로치즈와퍼주니어·롱치킨버거",
+      "period_short": "01.05까지",
+      "why": "버거킹이 12월 21일부터 2027년 1월 5일까지 '2026년 12월 2FOR6000 + 2FOR7000' 프로모션을 진행합니다. 와퍼주니어와 불고기와퍼주니어는 2개에 6,000원, 콰트로치즈와퍼주니어와 롱치킨버거는 2개에 7,000원입니다. 세트로 바꾸면 3,000원을 더해 프렌치프라이와 코카콜라(레귤러)가 함께 나오며, 세트 가격은 9,000원과 1만 원입니다.",
+      "conditions": [
+        "행사 기간 2026.12.21~2027.01.05 (16일간)",
+        "6,000원(2개): 와퍼주니어, 불고기와퍼주니어 · 7,000원(2개): 콰트로치즈와퍼주니어, 롱치킨버거",
+        "세트 전환 +3,000원(프렌치프라이·코카콜라 레귤러) → 6,000원 메뉴 9,000원 · 7,000원 메뉴 1만 원",
+        "매장 방문 주문 전용 · 배달·예약·단체 주문 제외 · 1인당 최대 5개 구매 가능",
+        "다른 할인·쿠폰·제휴 포인트 중복 불가 · 행사 시간은 매장 운영시간에 따름 · 일부 매장 조기 종료 가능",
+        "전국 45개 매장 제외(인천공항T1·T2교통센터점, 김포현대아울렛, 플레임그라운드성수점 등)"
+      ],
+      "link": "https://www.burgerking.co.kr/event/ongoing",
+      "link_label": "버거킹 진행 중 이벤트 보기",
+      "link_note": "버거킹 공식 이벤트 페이지로 이동",
+      "affiliate": {
+        "provider": null,
+        "url": null,
+        "note": "버거킹 공식 이벤트 페이지 링크입니다."
+      },
+      "accent": "#D84315",
+      "verified": {
+        "page": "https://www.burgerking.co.kr/event/ongoing",
+        "http": 200,
+        "at": "2026-12-27 17:38 KST",
+        "evidence": "버거킹 공식 이벤트 페이지(진행 중 이벤트 목록)를 2026-12-27 17:30 KST web_fetch로 확인해 '26년 12월 2FOR6000 + 2FOR7000원 프로모션' 진행을 확인했습니다. 세부 조건(기간 2026.12.21~2027.01.05 16일간, 6,000원 와퍼주니어·불고기와퍼주니어 / 7,000원 콰트로치즈와퍼주니어·롱치킨버거, 세트 전환 +3,000원·프렌치프라이+코카콜라 레귤러·6,000원 메뉴 9,000원·7,000원 메뉴 1만 원, 매장 방문 주문 전용·배달·예약·단체 주문 제외, 1인 최대 5개, 다른 할인·쿠폰·제휴 포인트 중복 불가, 전국 45개 매장 제외 — 인천공항T1·T2교통센터점·김포현대아울렛·플레임그라운드성수점 등, 일부 매장 조기 종료 가능)은 bnt뉴스 2026.12.21 14:55 기사('햄버거 2개 6천원 버거킹…할인 행사 메뉴는')를 2026-12-27 17:30 KST web_fetch로 확인했습니다. 12-15 회차의 와퍼 4,900원 행사와는 다른 신규 프로모션입니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-coca-cola-original-300ml24",
+      "image": "assets/images/library/coupang-coca-cola-original-300ml24.jpg",
+      "image_alt": "코카콜라 오리지널 300ml 페트병 24개 묶음 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코카콜라 오리지널, 300ml, 24개",
+      "title": "코카콜라 오리지널\n300ml, 24개",
+      "benefit": "15,410원",
+      "benefit_kind": "",
+      "glance": "25,900원 → 15,410원 (40%)",
+      "price_now": "15,410원",
+      "price_before": "25,900원",
+      "period": "12.27 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코카콜라 오리지널 300ml를 24개 묶음으로 구성한 상품입니다. 한 병에 300ml인 코카콜라 오리지널을 24개 담아 집이나 사무실에 두고 마시기 좋은 넉넉한 구성입니다.",
+      "conditions": [
+        "300ml × 24개 · 코카콜라 오리지널",
+        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jN99oDukJU",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jN99oDukJU",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jN99oDukJU",
+        "http": 200,
+        "at": "2026-12-27 07:30 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/33597756644270-a896be4b-096d-4ab8-94c7-8d5adf8f1762.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jN99oDukJU 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8114968257, itemId 23870012336)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "jungoneshop-yearend-2026-12-27",
+      "image": "assets/images/library/jungoneshop-yearend-2026-12-27.jpg",
+      "image_alt": "햇살 드는 부엌 조리대 위 통에 담긴 김치와 절임 배추, 반찬 그릇들",
+      "store": "정원e샵",
+      "brand_line": "대상 공식몰 정원e샵 '2026 정원e샵 연말결산' · 최대 60% 혜택 · 매일 오전 10시 0원 특가 (~12.31)",
+      "title": "정원e샵 2026 연말결산\n최대 60% 혜택·0원 특가",
+      "benefit": "최대 60% 혜택 · 매일 오전 10시 0원 특가",
+      "benefit_kind": "",
+      "glance": "연말결산 최대 60% 혜택 · 0원 특가",
+      "price_now": "",
+      "price_before": "",
+      "price_note": "",
+      "period": "12.31까지 · 매일 오전 10시 한정 수량 0원 특가 · 적립금 환급 시 최대 60% 체감 혜택",
+      "period_short": "12.31까지",
+      "why": "대상 공식 온라인 쇼핑몰 정원e샵이 12월 31일까지 '2026 정원e샵 연말결산'을 진행합니다. 매일 오전 10시 한정 수량으로 '0원 특가 앵콜전'을 열어 종가 국산 무말랭이 150g, 호밍스 초간편 정통잡채 280g, 바사삭 김부각 오리지널 등을 0원에 선보입니다. '2026 정기위크 왕중왕전'에서는 적립금 환급 혜택을 적용하면 청정원 순살바삭 치킨 4개 구성은 정상가 대비 약 60%, 종가 현명한 주부 포기김치 10kg은 약 58% 저렴하게 살 수 있습니다.",
+      "conditions": [
+        "행사 기간 2026.12.31까지 · 대상 공식몰 정원e샵",
+        "'0원 특가 앵콜전': 매일 오전 10시 한정 수량 · 종가 국산 무말랭이 150g, 호밍스 초간편 정통잡채 280g, 바사삭 김부각 오리지널 등",
+        "청정원 순살바삭 치킨 4개 구성 31,920원 → 25,500원 + 적립금 최대 15,045P (정상가 대비 약 60% 체감 혜택)",
+        "종가 현명한 주부 포기김치 10kg 74,800원 → 56,100원 + 적립금 최대 30,049P (정상가 대비 약 58% 체감 혜택)",
+        "적립금 환급은 정원e샵에서 사용할 수 있는 적립금 기준 · 0원 특가는 한정 수량 선착순"
+      ],
+      "link": "https://jungoneshop.com/goods/event_sale.php?sno=758",
+      "link_label": "정원e샵 연말결산 보기",
+      "link_note": "정원e샵 공식 이벤트 페이지로 이동",
+      "affiliate": {
+        "provider": null,
+        "url": null,
+        "note": "정원e샵 공식 이벤트 페이지 링크입니다."
+      },
+      "accent": "#C8372D",
+      "verified": {
+        "page": "https://jungoneshop.com/goods/event_sale.php?sno=758",
+        "http": 200,
+        "at": "2026-12-27 17:38 KST",
+        "evidence": "정원e샵 공식 이벤트 페이지(sno=758 '2026 정원e샵 연말결산')를 2026-12-27 17:30 KST web_fetch로 확인: '매일 오전 10시 한정 수량 재입고' 0원 특가 3종(종가 국산 무말랭이 150g, 청정원 호밍스 초간편 정통잡채 280g, 청정원 바사삭 김부각 오리지널), 종가 현명한 주부 포기김치 10kg 74,800원 → 25% 56,100원·적립금 최대 30,049P, 청정원 순살바삭 치킨 4개 구성(허니간장 외 3종 3개+리얼레드 1개) 31,920원 → 20% 25,500원·적립금 최대 15,045P. 전자신문 2026.12.21 09:37 기사('올해의 인기 먹거리 한자리에…대상 정원e샵, 최대 60% 혜택')를 같은 시각 web_fetch로 확인해 기간 '31일까지' · 매일 오전 10시 한정 수량 0원 특가 앵콜전 · 적립금 환급 시 순살바삭 치킨 4개 약 60%·현명한 주부 포기김치 약 58% 저렴 효과 · 적립금은 정원e샵에서 사용 가능한 적립금 기준임을 확인했습니다. 시작일(12월 8일)은 이벤트 페이지·보도 원문에서 직접 확인하지 못해 공개 문구에는 종료일(12.31까지)만 표기했습니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-huggly-8in1-capsule-detergent-cotton-candy-100-2",
+      "image": "assets/images/library/coupang-huggly-8in1-capsule-detergent-cotton-candy-100-2.jpg",
+      "image_alt": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향 100개입 2개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
+      "title": "허글리 8IN1 딥 클린 초고농축\n캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
+      "benefit": "26,480원",
+      "benefit_kind": "",
+      "glance": "29,180원 → 26,480원 (9%)",
+      "price_now": "26,480원",
+      "price_before": "29,180원",
+      "period": "12.27 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향 100개입을 2개 묶음으로 구성한 상품입니다. 초고농축 캡슐형 세탁세제로 코튼캔디 향이 들어 있습니다.",
+      "conditions": [
+        "100개입 × 2개 · 허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향",
+        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jOabLfi03U",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jOabLfi03U",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jOabLfi03U",
+        "http": 200,
+        "at": "2026-12-27 07:30 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/images/8e4aa365-6a4a-436c-b469-0097319a7fe4344458701544552249.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOabLfi03U 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8687771994, itemId 25222807980)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
     {
       "id": "lottehimart-heating-2026-12-27",
       "image": "assets/images/library/lottehimart-heating-2026-12-27.jpg",
@@ -44,41 +199,41 @@
       }
     },
     {
-      "id": "coupang-coca-cola-original-300ml24",
-      "image": "assets/images/library/coupang-coca-cola-original-300ml24.jpg",
-      "image_alt": "코카콜라 오리지널 300ml 페트병 24개 묶음 제품 사진",
+      "id": "coupang-downy-indoor-dry-fabric-softener-fresh-clean-1-05l3",
+      "image": "assets/images/library/coupang-downy-indoor-dry-fabric-softener-fresh-clean-1-05l3.jpg",
+      "image_alt": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 1.05L 3개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "코카콜라 오리지널, 300ml, 24개",
-      "title": "코카콜라 오리지널\n300ml, 24개",
-      "benefit": "15,410원",
+      "brand_line": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1.05L, 3개",
+      "title": "다우니 실내건조 초고농축\n섬유유연제 프레시 클린, 1.05L, 3개",
+      "benefit": "16,490원",
       "benefit_kind": "",
-      "glance": "25,900원 → 15,410원 (40%)",
-      "price_now": "15,410원",
-      "price_before": "25,900원",
+      "glance": "21,700원 → 16,490원 (24%)",
+      "price_now": "16,490원",
+      "price_before": "21,700원",
       "period": "12.27 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "코카콜라 오리지널 300ml를 24개 묶음으로 구성한 상품입니다. 한 병에 300ml인 코카콜라 오리지널을 24개 담아 집이나 사무실에 두고 마시기 좋은 넉넉한 구성입니다.",
+      "why": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품 1.05L를 3개 묶음으로 구성한 상품입니다. 실내건조용 초고농축 섬유유연제로 프레시 클린 향이 들어 있습니다.",
       "conditions": [
-        "300ml × 24개 · 코카콜라 오리지널",
+        "1.05L × 3개 · 다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품",
         "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jN99oDukJU",
+      "link": "https://link.coupang.com/a/jOaenAGHAW",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jN99oDukJU",
+        "url": "https://link.coupang.com/a/jOaenAGHAW",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jN99oDukJU",
+        "page": "https://link.coupang.com/a/jOaenAGHAW",
         "http": 200,
         "at": "2026-12-27 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/33597756644270-a896be4b-096d-4ab8-94c7-8d5adf8f1762.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jN99oDukJU 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8114968257, itemId 23870012336)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/42427186099296-e20d18be-a84f-42b3-aa8d-41350b70777f.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOaenAGHAW 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8938973449, itemId 26551281178)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     },
     {
@@ -121,41 +276,41 @@
       }
     },
     {
-      "id": "coupang-huggly-8in1-capsule-detergent-cotton-candy-100-2",
-      "image": "assets/images/library/coupang-huggly-8in1-capsule-detergent-cotton-candy-100-2.jpg",
-      "image_alt": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향 100개입 2개 제품 사진",
+      "id": "coupang-juil-wando-myeongpum-myeok-julgi-1kg",
+      "image": "assets/images/library/coupang-juil-wando-myeongpum-myeok-julgi-1kg.jpg",
+      "image_alt": "주일 완도 명품 미역줄기 1kg 포장과 접시에 담긴 미역줄기 제품 사진",
       "store": "쿠팡",
-      "brand_line": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
-      "title": "허글리 8IN1 딥 클린 초고농축\n캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
-      "benefit": "26,480원",
+      "brand_line": "주일 완도 명품 미역줄기, 1kg, 1개",
+      "title": "주일 완도 명품 미역줄기\n1kg, 1개",
+      "benefit": "4,580원",
       "benefit_kind": "",
-      "glance": "29,180원 → 26,480원 (9%)",
-      "price_now": "26,480원",
-      "price_before": "29,180원",
+      "glance": "6,800원 → 4,580원 (32%)",
+      "price_now": "4,580원",
+      "price_before": "6,800원",
       "period": "12.27 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향 100개입을 2개 묶음으로 구성한 상품입니다. 초고농축 캡슐형 세탁세제로 코튼캔디 향이 들어 있습니다.",
+      "why": "주일 완도 명품 미역줄기 1kg 1개 상품입니다. 한 봉지에 1kg을 담아 미역국·무침 등 요리에 넉넉하게 쓸 수 있는 미역줄기 구성입니다.",
       "conditions": [
-        "100개입 × 2개 · 허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향",
+        "1kg × 1개 · 주일 완도 명품 미역줄기",
         "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jOabLfi03U",
+      "link": "https://link.coupang.com/a/jOagRq5rIO",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jOabLfi03U",
+        "url": "https://link.coupang.com/a/jOagRq5rIO",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jOabLfi03U",
+        "page": "https://link.coupang.com/a/jOagRq5rIO",
         "http": 200,
         "at": "2026-12-27 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/images/8e4aa365-6a4a-436c-b469-0097319a7fe4344458701544552249.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOabLfi03U 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8687771994, itemId 25222807980)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1162860617211058-4623dab4-5dd0-4136-9a76-3a2d9da4c264.jpg)을 800x800ex 크기로 내려받아 확인했고, 회색 종이 질감 배경은 가장자리 여백 색을 이어 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOagRq5rIO 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 7279527060, itemId 18582380078)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     },
     {
@@ -199,41 +354,42 @@
       }
     },
     {
-      "id": "coupang-downy-indoor-dry-fabric-softener-fresh-clean-1-05l3",
-      "image": "assets/images/library/coupang-downy-indoor-dry-fabric-softener-fresh-clean-1-05l3.jpg",
-      "image_alt": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 1.05L 3개 제품 사진",
+      "id": "coupang-punkleen-ultragel-drain-cleaner-1-5l",
+      "image": "assets/images/library/coupang-punkleen-ultragel-drain-cleaner-1-5l.jpg",
+      "image_alt": "펑크린 울트라겔 배수관 세정제 1.5L 제품 사진",
       "store": "쿠팡",
-      "brand_line": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 1.05L, 3개",
-      "title": "다우니 실내건조 초고농축\n섬유유연제 프레시 클린, 1.05L, 3개",
-      "benefit": "16,490원",
+      "brand_line": "펑크린 울트라겔 배수관 세정제, 1.5L, 1개",
+      "title": "펑크린 울트라겔\n배수관 세정제, 1.5L, 1개",
+      "benefit": "8,940원",
       "benefit_kind": "",
-      "glance": "21,700원 → 16,490원 (24%)",
-      "price_now": "16,490원",
-      "price_before": "21,700원",
+      "glance": "15,270원 → 8,940원 (41%)",
+      "price_now": "8,940원",
+      "price_before": "15,270원",
       "period": "12.27 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품 1.05L를 3개 묶음으로 구성한 상품입니다. 실내건조용 초고농축 섬유유연제로 프레시 클린 향이 들어 있습니다.",
+      "why": "펑크린 울트라겔 배수관 세정제는 화장실·세면대·싱크대 배수관의 막힘과 악취를 케어하는 초밀착 겔타입 세정제입니다. '2배 강력한 막힘·악취해결'을 내세운 1.5L 1개 대용량 구성으로, 집 안 배수관 곳곳에 두고 쓰기 좋습니다.",
       "conditions": [
-        "1.05L × 3개 · 다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품",
+        "1.5L × 1개 · 초밀착 겔타입 · 화장실·배수관·세면대·싱크대용",
+        "제품 표기: 2배 강력한 막힘·악취해결 · DRAIN CLEANER",
         "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jOaenAGHAW",
+      "link": "https://link.coupang.com/a/jOaiDCLf1E",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jOaenAGHAW",
+        "url": "https://link.coupang.com/a/jOaiDCLf1E",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jOaenAGHAW",
-        "http": 200,
-        "at": "2026-12-27 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/42427186099296-e20d18be-a84f-42b3-aa8d-41350b70777f.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOaenAGHAW 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8938973449, itemId 26551281178)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+        "page": "https://link.coupang.com/a/jOaiDCLf1E",
+        "http": 302,
+        "at": "2026-12-27 11:02 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/61262965836808-8549fc1c-2c2f-409a-82ea-a4ed84110d78.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOaiDCLf1E 는 2026-12-27 11:01 KST HTTP 302로 상품 페이지(상품번호 7196702728, itemId 22833379568)로 리다이렉트되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     },
     {
@@ -273,83 +429,6 @@
         "http": 200,
         "at": "2026-12-27 06:12 KST",
         "evidence": "메가MGC커피 홈페이지 이벤트 공지 '[이벤트] 메가MGC커피 X 요기요 (ICE)아메리카노 1,900원 할인 EVENT'(작성일 2026-12-23)를 2026-12-27 05:57 KST web_fetch로 확인하고, 공지에 첨부된 공식 포스터 원본 이미지(img.mega-mgccoffee.com/.../20261223193338225277404.jpg)를 받아 육안 확인: '토스 미니앱 X 요기요 메가MGC커피 핫딜!', '선착순! 매일 오전 8시 OPEN', 모닝커피 추천 메뉴 메가MGC커피 (ICE)아메리카노 2,000원 → 100원(*쿠폰은 전 메뉴에 적용 가능합니다, *일부 매장의 경우 메뉴 가격이 상이할 수 있습니다), 혜택 내용 2,000원 이상 결제 시 1,900원 할인 쿠폰 제공, 행사 기간 12/21(월)~12/31(목), STEP 01 토스앱 > 전체탭 > 토스미니앱 선택 후 '요기요 포장' 검색 → STEP 02 시작하기 → STEP 03 쿠폰 다운로드 후 메가MGC커피 주문하러 가기 > 결제하기 > 토스페이 선택 > 쿠폰 적용 > 결제 완료. 공식 안내에 없는 하루 수량(100개설)과 중복 할인 조건은 쓰지 않았습니다. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
-      }
-    },
-    {
-      "id": "coupang-juil-wando-myeongpum-myeok-julgi-1kg",
-      "image": "assets/images/library/coupang-juil-wando-myeongpum-myeok-julgi-1kg.jpg",
-      "image_alt": "주일 완도 명품 미역줄기 1kg 포장과 접시에 담긴 미역줄기 제품 사진",
-      "store": "쿠팡",
-      "brand_line": "주일 완도 명품 미역줄기, 1kg, 1개",
-      "title": "주일 완도 명품 미역줄기\n1kg, 1개",
-      "benefit": "4,580원",
-      "benefit_kind": "",
-      "glance": "6,800원 → 4,580원 (32%)",
-      "price_now": "4,580원",
-      "price_before": "6,800원",
-      "period": "12.27 · 쿠팡 골드박스 특가",
-      "period_short": "오늘 자정까지",
-      "why": "주일 완도 명품 미역줄기 1kg 1개 상품입니다. 한 봉지에 1kg을 담아 미역국·무침 등 요리에 넉넉하게 쓸 수 있는 미역줄기 구성입니다.",
-      "conditions": [
-        "1kg × 1개 · 주일 완도 명품 미역줄기",
-        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-      ],
-      "link": "https://link.coupang.com/a/jOagRq5rIO",
-      "link_label": "쿠팡에서 보기",
-      "link_note": "쿠팡파트너스 제휴 링크로 이동",
-      "affiliate": {
-        "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jOagRq5rIO",
-        "cta_label": "쿠팡에서 보기",
-        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
-      },
-      "accent": "#1F6FD0",
-      "verified": {
-        "page": "https://link.coupang.com/a/jOagRq5rIO",
-        "http": 200,
-        "at": "2026-12-27 07:30 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1162860617211058-4623dab4-5dd0-4136-9a76-3a2d9da4c264.jpg)을 800x800ex 크기로 내려받아 확인했고, 회색 종이 질감 배경은 가장자리 여백 색을 이어 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOagRq5rIO 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 7279527060, itemId 18582380078)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
-      }
-    },
-    {
-      "id": "coupang-punkleen-ultragel-drain-cleaner-1-5l",
-      "image": "assets/images/library/coupang-punkleen-ultragel-drain-cleaner-1-5l.jpg",
-      "image_alt": "펑크린 울트라겔 배수관 세정제 1.5L 제품 사진",
-      "store": "쿠팡",
-      "brand_line": "펑크린 울트라겔 배수관 세정제, 1.5L, 1개",
-      "title": "펑크린 울트라겔\n배수관 세정제, 1.5L, 1개",
-      "benefit": "8,940원",
-      "benefit_kind": "",
-      "glance": "15,270원 → 8,940원 (41%)",
-      "price_now": "8,940원",
-      "price_before": "15,270원",
-      "period": "12.27 · 쿠팡 골드박스 특가",
-      "period_short": "오늘 자정까지",
-      "why": "펑크린 울트라겔 배수관 세정제는 화장실·세면대·싱크대 배수관의 막힘과 악취를 케어하는 초밀착 겔타입 세정제입니다. '2배 강력한 막힘·악취해결'을 내세운 1.5L 1개 대용량 구성으로, 집 안 배수관 곳곳에 두고 쓰기 좋습니다.",
-      "conditions": [
-        "1.5L × 1개 · 초밀착 겔타입 · 화장실·배수관·세면대·싱크대용",
-        "제품 표기: 2배 강력한 막힘·악취해결 · DRAIN CLEANER",
-        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-      ],
-      "link": "https://link.coupang.com/a/jOaiDCLf1E",
-      "link_label": "쿠팡에서 보기",
-      "link_note": "쿠팡파트너스 제휴 링크로 이동",
-      "affiliate": {
-        "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jOaiDCLf1E",
-        "cta_label": "쿠팡에서 보기",
-        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
-      },
-      "accent": "#1F6FD0",
-      "verified": {
-        "page": "https://link.coupang.com/a/jOaiDCLf1E",
-        "http": 302,
-        "at": "2026-12-27 11:02 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/61262965836808-8549fc1c-2c2f-409a-82ea-a4ed84110d78.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOaiDCLf1E 는 2026-12-27 11:01 KST HTTP 302로 상품 페이지(상품번호 7196702728, itemId 22833379568)로 리다이렉트되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     },
     {
