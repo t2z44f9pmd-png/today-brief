@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-28 06:21 KST",
+  "updated_at": "2026-12-28 07:28 KST",
   "days": [
     {
       "date": "2026-12-28",
       "date_label": "2026년 12월 28일 월요일",
       "reference_time": "2026-12-28 05:55 KST",
-      "checked_at": "2026-12-28 06:21 KST",
+      "checked_at": "2026-12-28 07:28 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -181,6 +181,41 @@
           }
         },
         {
+          "id": "coupang-clean-nara-pure-signature-roll-toilet-paper-27m30",
+          "image": "assets/images/library/coupang-clean-nara-pure-signature-roll-toilet-paper-27m30.jpg",
+          "image_alt": "깨끗한나라 순수 시그니처 3겹 롤화장지 27m 30롤 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "깨끗한나라 순수 시그니처 천연펄프 3겹 롤화장지, 27m, 30개입, 1개",
+          "title": "깨끗한나라 순수 시그니처\n3겹 롤화장지, 27m, 30개입",
+          "benefit": "13,100원",
+          "benefit_kind": "",
+          "glance": "27,900원 → 13,100원 (53%)",
+          "price_now": "13,100원",
+          "price_before": "27,900원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "깨끗한나라 순수 시그니처 천연펄프 3겹 롤화장지 27m 30개입 1개 구성입니다. 무색·무향의 순수한 3겹 롤화장지로 한 팩에 30롤이 담겨 있어 집에서 넉넉하게 쓰기 좋습니다.",
+          "conditions": [
+            "27m × 30개입(30롤) × 1개 · 3겹 · 천연펄프 100%",
+            "무색·무향의 순수한 3겹 화장지 · 지관까지 무형광 · 피부자극 테스트 완료 표기",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPOWnWhfWK",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPOWnWhfWK",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 07:28 KST"
+          }
+        },
+        {
           "id": "mcdonalds-luckyburger-2026-12-28",
           "image": "assets/images/library/mcdonalds-luckyburger-2026-12-28.jpg",
           "image_alt": "햇살 드는 나무 테이블 위 접시에 놓인 버거와 해시브라운, 바구니에 담긴 컬리 후라이와 오렌지 탄산음료",
@@ -215,11 +250,115 @@
           "verified": {
             "at": "2026-12-28 06:10 KST"
           }
+        },
+        {
+          "id": "coupang-powerade-zero-600ml20",
+          "image": "assets/images/library/coupang-powerade-zero-600ml20.jpg",
+          "image_alt": "파워에이드 제로 600ml 페트병 20개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "파워에이드 제로, 600ml, 20개",
+          "title": "파워에이드 제로\n600ml, 20개",
+          "benefit": "14,890원",
+          "benefit_kind": "",
+          "glance": "29,400원 → 14,890원 (49%)",
+          "price_now": "14,890원",
+          "price_before": "29,400원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "파워에이드 제로는 600ml 페트병으로 구성된 제로 이온음료입니다. 체내 에너지 생성에 필요한 나이아신·비타민B6가 함유돼 있어 운동하거나 땀 흘린 뒤 수분을 챙겨 마시기 좋은 20개 묶음입니다.",
+          "conditions": [
+            "600ml × 20개 · 파워에이드 제로",
+            "체내 에너지 생성에 필요한 나이아신·비타민B6 함유 표기",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPOXy0nu4i",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPOXy0nu4i",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 07:28 KST"
+          }
+        },
+        {
+          "id": "coupang-duracell-alkaline-delivery-pack-aa-12",
+          "image": "assets/images/library/coupang-duracell-alkaline-delivery-pack-aa-12.jpg",
+          "image_alt": "듀라셀 알카라인 딜리버리팩 AA 건전지 12개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "듀라셀 알카라인 딜리버리팩 AA 건전지, 12개입, 1개",
+          "title": "듀라셀 알카라인 딜리버리팩\nAA 건전지, 12개입, 1개",
+          "benefit": "8,310원",
+          "benefit_kind": "",
+          "glance": "12,990원 → 8,310원 (36%)",
+          "price_now": "8,310원",
+          "price_before": "12,990원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "듀라셀 알카라인 딜리버리팩 AA 건전지 12개입 1개 구성입니다. 한 박스에 AA 알카라인 건전지 12개가 담겨 있어 리모컨·장난감·시계 등 집 안 곳곳에 들어가는 건전지를 한 번에 채우기 좋습니다.",
+          "conditions": [
+            "AA 건전지 × 12개입 × 1개 · 듀라셀 알카라인 딜리버리팩",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPOYBG92yH",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPOYBG92yH",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 07:28 KST"
+          }
+        },
+        {
+          "id": "coupang-snuggle-ultra-concentrate-fabric-softener-huggable-cotton-2l",
+          "image": "assets/images/library/coupang-snuggle-ultra-concentrate-fabric-softener-huggable-cotton-2l.jpg",
+          "image_alt": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 2L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품, 2L, 1개",
+          "title": "스너글 초고농축 섬유유연제\n오리지널 허거블 코튼, 2L, 1개",
+          "benefit": "8,320원",
+          "benefit_kind": "",
+          "glance": "18,900원 → 8,320원 (55%)",
+          "price_now": "8,320원",
+          "price_before": "18,900원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품 2L 1개 구성입니다. 100배 초고농축 제품으로 은은한 허거블 코튼 향을 빨래에 입혀 주는 섬유유연제입니다.",
+          "conditions": [
+            "2L × 1개 · 스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품",
+            "100배 초고농축 · 24시간 피부 자극 테스트 완료 표기",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPO0POIpI4",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPO0POIpI4",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 07:28 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-28 06:12 KST",
+        "checked_at": "2026-12-28 07:28 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
