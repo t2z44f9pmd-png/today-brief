@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
-  "checked_at": "2026-12-27 10:38 KST",
-  "checked_by": "2026-12-27 10:38 KST",
-  "policy": "2026-12-27 10:38 KST 점심 회차 일반 할인 2건(롯데하이마트 난방가전 기획전·bhc 2026 연말 감사제)을 추가했습니다. 기존 아침 회차의 일반 할인 2건(트립닷컴×대한항공 얼리버드·메가MGC커피 요기요 포장 1,900원 할인)과 쿠팡 골드박스 1~4번은 내용 그대로 보존하고, 롯데하이마트 → 쿠팡1 → bhc → 쿠팡2 → 트립닷컴×대한항공 → 쿠팡3 → 메가MGC커피 → 쿠팡4 순서로 교차 배치해 총 8건(일반 4 + 쿠팡 4)으로 구성했습니다. 공식 페이지·공식 보도자료 또는 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
+  "checked_at": "2026-12-27 11:02 KST",
+  "checked_by": "2026-12-27 07:03 KST 공유된 쿠팡 골드박스 5~8번(11:00 회차)을 2026-12-27 11:02 KST 반영",
+  "policy": "2026-12-27 11:02 KST 오전 회차에서 확인한 기존 8건(롯데하이마트 난방가전 기획전 · bhc 2026 연말 감사제 · 트립닷컴×대한항공 얼리버드 · 메가MGC커피 요기요 포장 할인 + 쿠팡 골드박스 1~4번)은 내용을 그대로 보존하고, 11:00 회차에 쿠팡 골드박스 5~8번 4건을 뒤에 덧붙여 롯데하이마트 → 쿠팡1 → bhc → 쿠팡2 → 트립닷컴×대한항공 → 쿠팡3 → 메가MGC커피 → 쿠팡4 → 쿠팡5 → 쿠팡6 → 쿠팡7 → 쿠팡8 순서로 총 12건(일반 4 + 쿠팡 8)으로 구성했습니다. 공식 페이지·공식 보도자료 또는 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
   "deals": [
     {
       "id": "lottehimart-heating-2026-12-27",
@@ -311,6 +311,162 @@
         "http": 200,
         "at": "2026-12-27 07:30 KST",
         "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1162860617211058-4623dab4-5dd0-4136-9a76-3a2d9da4c264.jpg)을 800x800ex 크기로 내려받아 확인했고, 회색 종이 질감 배경은 가장자리 여백 색을 이어 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOagRq5rIO 는 2026-12-27 07:28 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 7279527060, itemId 18582380078)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-punkleen-ultragel-drain-cleaner-1-5l",
+      "image": "assets/images/library/coupang-punkleen-ultragel-drain-cleaner-1-5l.jpg",
+      "image_alt": "펑크린 울트라겔 배수관 세정제 1.5L 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "펑크린 울트라겔 배수관 세정제, 1.5L, 1개",
+      "title": "펑크린 울트라겔\n배수관 세정제, 1.5L, 1개",
+      "benefit": "8,940원",
+      "benefit_kind": "",
+      "glance": "15,270원 → 8,940원 (41%)",
+      "price_now": "8,940원",
+      "price_before": "15,270원",
+      "period": "12.27 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "펑크린 울트라겔 배수관 세정제는 화장실·세면대·싱크대 배수관의 막힘과 악취를 케어하는 초밀착 겔타입 세정제입니다. '2배 강력한 막힘·악취해결'을 내세운 1.5L 1개 대용량 구성으로, 집 안 배수관 곳곳에 두고 쓰기 좋습니다.",
+      "conditions": [
+        "1.5L × 1개 · 초밀착 겔타입 · 화장실·배수관·세면대·싱크대용",
+        "제품 표기: 2배 강력한 막힘·악취해결 · DRAIN CLEANER",
+        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jOaiDCLf1E",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jOaiDCLf1E",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jOaiDCLf1E",
+        "http": 302,
+        "at": "2026-12-27 11:02 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/61262965836808-8549fc1c-2c2f-409a-82ea-a4ed84110d78.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOaiDCLf1E 는 2026-12-27 11:01 KST HTTP 302로 상품 페이지(상품번호 7196702728, itemId 22833379568)로 리다이렉트되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-yeongju-masil-ugly-apple-4-5kg",
+      "image": "assets/images/library/coupang-yeongju-masil-ugly-apple-4-5kg.jpg",
+      "image_alt": "영주마실 못난이 사과가 바구니에 담긴 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "영주마실 못난이 사과 소과 23~30개입, 4.5kg, 1박스",
+      "title": "영주마실 못난이 사과\n소과 23~30개입, 4.5kg, 1박스",
+      "benefit": "10,320원",
+      "benefit_kind": "",
+      "glance": "13,320원 → 10,320원 (22%)",
+      "price_now": "10,320원",
+      "price_before": "13,320원",
+      "period": "12.27 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "영주마실 못난이 사과는 모양은 고르지 않아도 사과 맛 그대로를 담은 소과 사과입니다. 4.5kg 1박스에 23~30개입으로 담아 온 가족이 두고 먹기 좋은 넉넉한 구성입니다.",
+      "conditions": [
+        "4.5kg × 1박스 · 소과 23~30개입 · 못난이 사과",
+        "영주마실",
+        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jOanB5FbFc",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jOanB5FbFc",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jOanB5FbFc",
+        "http": 302,
+        "at": "2026-12-27 11:02 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/spgntivu/a5fb005ae3cc44509c7c04384feaf098.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOanB5FbFc 는 2026-12-27 11:01 KST HTTP 302로 상품 페이지(상품번호 8274982913, itemId 23852024802)로 리다이렉트되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-toreta-ion-drink-500ml24",
+      "image": "assets/images/library/coupang-toreta-ion-drink-500ml24.jpg",
+      "image_alt": "토레타 이온음료 500ml 24개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "토레타 이온음료, 500ml, 24개",
+      "title": "토레타 이온음료\n500ml, 24개",
+      "benefit": "15,670원",
+      "benefit_kind": "",
+      "glance": "24,200원 → 15,670원 (35%)",
+      "price_now": "15,670원",
+      "price_before": "24,200원",
+      "period": "12.27 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "토레타는 수분과 이온 보충을 위한 이온음료로, 500ml 페트병 24개 묶음입니다. 1병당 83kcal의 저칼로리(Low) 제품이라 땀 흘린 뒤나 야외 활동 때 챙겨 마시기 좋습니다.",
+      "conditions": [
+        "500ml × 24개 · 이온보충 음료 · Low 저칼로리(1병당 83kcal)",
+        "토레타",
+        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jOapu0pAkK",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jOapu0pAkK",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jOapu0pAkK",
+        "http": 302,
+        "at": "2026-12-27 11:02 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/53158642294149-baf9d69b-61bb-40ce-a08d-49c2b34cd82b.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOapu0pAkK 는 2026-12-27 11:01 KST HTTP 302로 상품 페이지(상품번호 8157283424, itemId 19803778576)로 리다이렉트되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-animal-welfare-yujeong-bansukran-15",
+      "image": "assets/images/library/coupang-animal-welfare-yujeong-bansukran-15.jpg",
+      "image_alt": "동물복지 새하얀 유정 반숙란 15구 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "동물복지 새하얀 유정 반숙란 15구, 1개",
+      "title": "동물복지 새하얀 유정\n반숙란 15구, 1개",
+      "benefit": "8,010원",
+      "benefit_kind": "",
+      "glance": "9,510원 → 8,010원 (15%)",
+      "price_now": "8,010원",
+      "price_before": "9,510원",
+      "period": "12.27 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "동물복지 유정란으로 만든 새하얀 유정 반숙란 15구(750g, 50g×15개입)입니다. 국내산 계란을 99.5% 사용한 반숙란 간식으로, 껍질을 까서 바로 먹거나 간편한 한 끼·간식으로 챙기기 좋습니다.",
+      "conditions": [
+        "15구 × 1개(750g, 50g×15개입) · 동물복지 유정란 · 국내산 계란 99.5%",
+        "1개당 50g · 100g당 단백질 12g 표기 · 15구 기준 940kcal",
+        "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jOarpNoBjg",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jOarpNoBjg",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jOarpNoBjg",
+        "http": 302,
+        "at": "2026-12-27 11:02 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-27 07:03 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/154569719014506-35e8a689-6632-40df-a47f-39f3e9309f94.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jOarpNoBjg 는 2026-12-27 11:01 KST HTTP 302로 상품 페이지(상품번호 7038269029, itemId 17397039608)로 리다이렉트되는 것을 확인했고, 상품 상세 페이지는 서버에서 차단되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     }
   ]

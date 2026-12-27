@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-27 10:42 KST",
+  "updated_at": "2026-12-27 11:03 KST",
   "days": [
     {
       "date": "2026-12-27",
       "date_label": "2026년 12월 27일 일요일",
       "reference_time": "2026-12-27 10:25 KST",
-      "checked_at": "2026-12-27 10:42 KST",
+      "checked_at": "2026-12-27 11:03 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -522,11 +522,151 @@
           "verified": {
             "at": "2026-12-27 07:30 KST"
           }
+        },
+        {
+          "id": "coupang-punkleen-ultragel-drain-cleaner-1-5l",
+          "image": "assets/images/library/coupang-punkleen-ultragel-drain-cleaner-1-5l.jpg",
+          "image_alt": "펑크린 울트라겔 배수관 세정제 1.5L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "펑크린 울트라겔 배수관 세정제, 1.5L, 1개",
+          "title": "펑크린 울트라겔\n배수관 세정제, 1.5L, 1개",
+          "benefit": "8,940원",
+          "benefit_kind": "",
+          "glance": "15,270원 → 8,940원 (41%)",
+          "price_now": "8,940원",
+          "price_before": "15,270원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "펑크린 울트라겔 배수관 세정제는 화장실·세면대·싱크대 배수관의 막힘과 악취를 케어하는 초밀착 겔타입 세정제입니다. '2배 강력한 막힘·악취해결'을 내세운 1.5L 1개 대용량 구성으로, 집 안 배수관 곳곳에 두고 쓰기 좋습니다.",
+          "conditions": [
+            "1.5L × 1개 · 초밀착 겔타입 · 화장실·배수관·세면대·싱크대용",
+            "제품 표기: 2배 강력한 막힘·악취해결 · DRAIN CLEANER",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOaiDCLf1E",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOaiDCLf1E",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-yeongju-masil-ugly-apple-4-5kg",
+          "image": "assets/images/library/coupang-yeongju-masil-ugly-apple-4-5kg.jpg",
+          "image_alt": "영주마실 못난이 사과가 바구니에 담긴 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "영주마실 못난이 사과 소과 23~30개입, 4.5kg, 1박스",
+          "title": "영주마실 못난이 사과\n소과 23~30개입, 4.5kg, 1박스",
+          "benefit": "10,320원",
+          "benefit_kind": "",
+          "glance": "13,320원 → 10,320원 (22%)",
+          "price_now": "10,320원",
+          "price_before": "13,320원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "영주마실 못난이 사과는 모양은 고르지 않아도 사과 맛 그대로를 담은 소과 사과입니다. 4.5kg 1박스에 23~30개입으로 담아 온 가족이 두고 먹기 좋은 넉넉한 구성입니다.",
+          "conditions": [
+            "4.5kg × 1박스 · 소과 23~30개입 · 못난이 사과",
+            "영주마실",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOanB5FbFc",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOanB5FbFc",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-toreta-ion-drink-500ml24",
+          "image": "assets/images/library/coupang-toreta-ion-drink-500ml24.jpg",
+          "image_alt": "토레타 이온음료 500ml 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "토레타 이온음료, 500ml, 24개",
+          "title": "토레타 이온음료\n500ml, 24개",
+          "benefit": "15,670원",
+          "benefit_kind": "",
+          "glance": "24,200원 → 15,670원 (35%)",
+          "price_now": "15,670원",
+          "price_before": "24,200원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "토레타는 수분과 이온 보충을 위한 이온음료로, 500ml 페트병 24개 묶음입니다. 1병당 83kcal의 저칼로리(Low) 제품이라 땀 흘린 뒤나 야외 활동 때 챙겨 마시기 좋습니다.",
+          "conditions": [
+            "500ml × 24개 · 이온보충 음료 · Low 저칼로리(1병당 83kcal)",
+            "토레타",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOapu0pAkK",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOapu0pAkK",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-animal-welfare-yujeong-bansukran-15",
+          "image": "assets/images/library/coupang-animal-welfare-yujeong-bansukran-15.jpg",
+          "image_alt": "동물복지 새하얀 유정 반숙란 15구 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "동물복지 새하얀 유정 반숙란 15구, 1개",
+          "title": "동물복지 새하얀 유정\n반숙란 15구, 1개",
+          "benefit": "8,010원",
+          "benefit_kind": "",
+          "glance": "9,510원 → 8,010원 (15%)",
+          "price_now": "8,010원",
+          "price_before": "9,510원",
+          "period": "12.27 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "동물복지 유정란으로 만든 새하얀 유정 반숙란 15구(750g, 50g×15개입)입니다. 국내산 계란을 99.5% 사용한 반숙란 간식으로, 껍질을 까서 바로 먹거나 간편한 한 끼·간식으로 챙기기 좋습니다.",
+          "conditions": [
+            "15구 × 1개(750g, 50g×15개입) · 동물복지 유정란 · 국내산 계란 99.5%",
+            "1개당 50g · 100g당 단백질 12g 표기 · 15구 기준 940kcal",
+            "12월 27일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jOarpNoBjg",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jOarpNoBjg",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-27 11:02 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-27 10:38 KST",
+        "checked_at": "2026-12-27 11:02 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
