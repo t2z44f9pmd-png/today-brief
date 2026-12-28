@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-29 06:17 KST",
+  "updated_at": "2026-12-29 07:29 KST",
   "days": [
     {
       "date": "2026-12-29",
       "date_label": "2026년 12월 29일 화요일",
       "reference_time": "2026-12-29 05:55 KST",
-      "checked_at": "2026-12-29 06:17 KST",
+      "checked_at": "2026-12-29 07:29 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -181,6 +181,41 @@
           }
         },
         {
+          "id": "coupang-comet-roll-toilet-paper-lavender-vanilla-30m30",
+          "image": "assets/images/library/coupang-comet-roll-toilet-paper-lavender-vanilla-30m30.jpg",
+          "image_alt": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 1개",
+          "title": "코멧 순백 3겹 라벤더 바닐라\n롤화장지, 30m, 30롤",
+          "benefit": "10,990원",
+          "benefit_kind": "",
+          "glance": "19,900원 → 10,990원 (44%)",
+          "price_now": "10,990원",
+          "price_before": "19,900원",
+          "period": "12.29 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코멧 순백 3겹 라벤더 바닐라 롤화장지는 30m 길이의 3겹 롤화장지 30롤이 한 팩에 담긴 구성입니다. 은은한 라벤더·바닐라 향과 소프트 엠보싱 처리가 더해져 부드러운 사용감을 주며, 30롤 대용량이라 집에서 오래 두고 쓰기 좋습니다.",
+          "conditions": [
+            "30m × 30롤(30개입) × 1개 · 3겹 롤화장지",
+            "라벤더 바닐라 향 · 무인쇄 · 소프트 엠보싱",
+            "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jRtRzXGMa4",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jRtRzXGMa4",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-29 07:27 KST"
+          }
+        },
+        {
           "id": "airbusan-final-call-2026-12-29",
           "image": "assets/images/library/airbusan-finalcall-2026-12-29.jpg",
           "image_alt": "아침 햇살 아래 구름 위를 날아오르는 여객기",
@@ -214,11 +249,117 @@
           "verified": {
             "at": "2026-12-29 06:15 KST"
           }
+        },
+        {
+          "id": "coupang-pulmuwon-saemmul-unlabeled-2l24",
+          "image": "assets/images/library/coupang-pulmuwon-saemmul-unlabeled-2l24.jpg",
+          "image_alt": "풀무원샘물 무라벨 2L 페트병 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "풀무원샘물 무라벨, 2L, 24개",
+          "title": "풀무원샘물 무라벨\n2L, 24개",
+          "benefit": "12,150원",
+          "benefit_kind": "",
+          "glance": "13,500원 → 12,150원 (10%)",
+          "price_now": "12,150원",
+          "price_before": "13,500원",
+          "period": "12.29 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "풀무원샘물 무라벨은 경기도 포천시 이동면 수원지에서 취수한 먹는샘물을 2L 페트병 24개에 담은 구성입니다. 라벨을 뺀 무라벨 페트병이라 분리배출이 간편하고, 2L 24병(총 48L) 대용량이라 집에 두고 마시기 좋습니다.",
+          "conditions": [
+            "2L × 24개(총 48L) · 풀무원샘물 무라벨 먹는샘물",
+            "수원지: 경기도 포천시 이동면 · 무라벨 페트병으로 분리배출 간편",
+            "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jRtT2uCDYq",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jRtT2uCDYq",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-29 07:27 KST"
+          }
+        },
+        {
+          "id": "coupang-pyeongchangsu-unlabeled-2l30",
+          "image": "assets/images/library/coupang-pyeongchangsu-unlabeled-2l30.jpg",
+          "image_alt": "강원 평창수 무라벨 생수 2L 페트병 30개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "평창수 무라벨 생수, 2L, 30개",
+          "title": "평창수 무라벨 생수\n2L, 30개",
+          "benefit": "17,050원",
+          "benefit_kind": "",
+          "glance": "26,500원 → 17,050원 (35%)",
+          "price_now": "17,050원",
+          "price_before": "26,500원",
+          "period": "12.29 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "강원 평창수 무라벨 생수는 강원도 평창군 봉평면 수원지에서 취수한 먹는샘물을 2L 페트병 30개에 담은 구성입니다. 라벨 없는 무라벨 페트병이라 분리배출이 쉽고, 30병(총 60L) 대용량이라 물을 자주 마시는 집에 넉넉합니다.",
+          "conditions": [
+            "2L × 30개(총 60L) · 강원 평창수 무라벨 먹는샘물",
+            "수원지: 강원도 평창군 봉평면 진조리 · 무라벨 페트병으로 분리배출 간편",
+            "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jRtVHbeT2O",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jRtVHbeT2O",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-29 07:27 KST"
+          }
+        },
+        {
+          "id": "coupang-pigeon-drilpeng-drain-cleaner-2l3",
+          "image": "assets/images/library/coupang-pigeon-drilpeng-drain-cleaner-2l3.jpg",
+          "image_alt": "피죤 드릴펑 배수관 세정제 2L 3개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "피죤 드릴펑, 2L, 3개",
+          "title": "피죤 드릴펑\n2L, 3개",
+          "benefit": "10,400원",
+          "benefit_kind": "",
+          "glance": "44,400원 → 10,400원 (76%)",
+          "price_now": "10,400원",
+          "price_before": "44,400원",
+          "period": "12.29 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "피죤 드릴펑은 화장실 세면대·주방 싱크대·변기 등 막힌 배수관에 사용하는 배수관 세정제입니다. 단백질 분해 성분으로 머리카락·음식물 찌꺼기 등 막힘의 원인을 분해하고, 부식방지제가 들어 있어 배관을 보호합니다. 2L 3개 구성입니다.",
+          "conditions": [
+            "2L × 3개 · 피죤 드릴펑 배수관 세정제",
+            "단백질 분해 성분으로 머리카락·음식물 찌꺼기 등 배수관 막힘 분해 · 부식방지제 함유",
+            "욕실 세면대·주방 싱크대·화장실 배수관에 사용 · 사용법·주의사항은 제품 표시 확인",
+            "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jRtXTQXl0e",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jRtXTQXl0e",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-29 07:27 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-29 06:15 KST",
+        "checked_at": "2026-12-29 07:32 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
