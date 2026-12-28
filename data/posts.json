@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-28 10:47 KST",
+  "updated_at": "2026-12-28 11:03 KST",
   "days": [
     {
       "date": "2026-12-28",
       "date_label": "2026년 12월 28일 월요일",
       "reference_time": "2026-12-28 10:25 KST",
-      "checked_at": "2026-12-28 10:47 KST",
+      "checked_at": "2026-12-28 11:03 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -530,11 +530,151 @@
           "verified": {
             "at": "2026-12-28 07:28 KST"
           }
+        },
+        {
+          "id": "coupang-join-antibiotic-free-white-eggs-30",
+          "image": "assets/images/library/coupang-join-white-eggs-30.jpg",
+          "image_alt": "조인 무항생제 백색대란 30구 계란 판 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "조인 무항생제 백색대란, 30구, 1개",
+          "title": "조인 무항생제 백색대란\n30구, 1개",
+          "benefit": "7,690원",
+          "benefit_kind": "",
+          "glance": "8,690원 → 7,690원 (11%)",
+          "price_now": "7,690원",
+          "price_before": "8,690원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "조인 무항생제 백색대란은 항생제를 쓰지 않고 키운 국산 백색 계란 30알이 담긴 30구 한 판(1,560g) 구성입니다. 냉장 보관(0~10℃)해 두고 집에서 넉넉하게 쓰기 좋은 식용란입니다.",
+          "conditions": [
+            "30구 × 1개(1,560g) · 국산 · 냉장 식용란",
+            "무항생제 백색대란 · 냉장보관(0~10℃)",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPO3wAtBRI",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPO3wAtBRI",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-samlip-hobang-fermented-danpat-97g12",
+          "image": "assets/images/library/coupang-samlip-hobang-danpat-97g12.jpg",
+          "image_alt": "삼립 호빵 발효미종 단팥 12개입 박스 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "삼립 호빵 발효미종 단팥, 97g, 12개입, 1개",
+          "title": "삼립 호빵 발효미종 단팥\n97g, 12개입, 1개",
+          "benefit": "10,500원",
+          "benefit_kind": "",
+          "glance": "11,780원 → 10,500원 (10%)",
+          "price_now": "10,500원",
+          "price_before": "11,780원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "삼립 호빵 발효미종 단팥은 발효미종으로 반죽해 촉촉하고 부드러운 호빵 속에 달콤한 단팥 앙금을 채운 제품입니다. 97g 12개입 한 박스(총 1,164g) 구성으로, 겨울 간식이나 아침 대용으로 쪄서 따뜻하게 먹기 좋습니다.",
+          "conditions": [
+            "97g × 12개입 × 1개(총 1,164g) · 삼립 호빵 발효미종 단팥",
+            "발효미종 반죽 · 단팥 앙금",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPO4SNugs8",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPO4SNugs8",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-haneulbori-eco-unlabeled-1-5l12",
+          "image": "assets/images/library/coupang-haneulbori-eco-unlabeled-1-5l12.jpg",
+          "image_alt": "하늘보리 에코 무라벨 1.5L 페트병과 12개입 박스 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "하늘보리 에코 무라벨, 1.5L, 12개",
+          "title": "하늘보리 에코 무라벨\n1.5L, 12개",
+          "benefit": "11,950원",
+          "benefit_kind": "",
+          "glance": "14,760원 → 11,950원 (19%)",
+          "price_now": "11,950원",
+          "price_before": "14,760원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "웅진 하늘보리 에코 무라벨은 국산 보리 100%로 만든 보리차를 1.5L 페트병 12개에 담은 구성입니다. 라벨을 없앤 무라벨 페트병이라 분리배출이 간편하고, 12병 묶음으로 집에서 차처럼 두고 마시기 좋습니다.",
+          "conditions": [
+            "1.5L × 12개 · 웅진 하늘보리 ECO 무라벨",
+            "국산 보리 100% · 무라벨 페트병으로 분리배출 간편",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPO5MSuG1k",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPO5MSuG1k",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 11:03 KST"
+          }
+        },
+        {
+          "id": "coupang-bluna-bon-premium-embossed-wipes-70-10",
+          "image": "assets/images/library/coupang-bluna-bon-wipes-70-10.jpg",
+          "image_alt": "블루나 본 프리미엄 엠보싱 물티슈 캡형 70매 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "블루나 본 프리미엄 고평량 엠보싱 물티슈 캡형, 75g, 70매, 10개",
+          "title": "블루나 본 프리미엄 엠보싱 물티슈\n캡형, 70매, 10개",
+          "benefit": "12,400원",
+          "benefit_kind": "",
+          "glance": "22,500원 → 12,400원 (44%)",
+          "price_now": "12,400원",
+          "price_before": "22,500원",
+          "period": "12.28 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "블루나 본 프리미엄 고평량 엠보싱 물티슈 캡형은 75g 도톰한 원단에 엠보싱 처리를 더한 물티슈입니다. 70매 캡형 10개 구성으로, 뚜껑이 있어 한 장씩 뽑아 쓰고 보관하기 편해 집·차량에 두고 쓰기 좋습니다.",
+          "conditions": [
+            "70매 × 10개 · 캡형 · 고평량 75g 엠보싱 원단",
+            "블루나 본 프리미엄 물티슈 · 뚜껑 캡형",
+            "12월 28일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jPO6BICD2y",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jPO6BICD2y",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-28 11:03 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-28 10:45 KST",
+        "checked_at": "2026-12-28 11:03 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
