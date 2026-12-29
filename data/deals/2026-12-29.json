@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "checked_at": "2026-12-29 10:40 KST",
-  "checked_by": "2026-12-29 10:40 KST 점심 회차 할인 2건(KFC·코오롱몰) 추가",
-  "policy": "2026-12-29 10:40 KST 점심 회차 할인 2건(KFC 12월 멤버스 올데이 치킨위크 · 코오롱몰 2026 FINAL SALE)을 추가했습니다. 기존 일반 할인 2건(한섬 EQL 산타 커밍 위크 · 에어부산 2026 FINAL CALL!)과 쿠팡 골드박스 1~4번은 내용 그대로 보존하고, KFC → 쿠팡1 → 코오롱몰 → 쿠팡2 → 한섬 EQL → 쿠팡3 → 에어부산 → 쿠팡4 순서로 교차 배치해 총 8건(일반 4 + 쿠팡 4)으로 구성했습니다. 공식 페이지·공식 보도자료 또는 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
+  "checked_at": "2026-12-29 11:03 KST",
+  "checked_by": "2026-12-29 07:10 KST 공유된 쿠팡 골드박스 5~8번(11:00 회차)을 2026-12-29 11:03 KST 반영",
+  "policy": "2026-12-29 11:03 KST 5~8번 회차에서 기존 8건(KFC 12월 멤버스 올데이 치킨위크 · 한섬 EQL 산타 커밍 위크 · 코오롱몰 2026 FINAL SALE · 에어부산 2026 FINAL CALL! + 쿠팡 골드박스 1~4번)은 내용을 그대로 보존하고, 11:00 회차에 쿠팡 골드박스 5~8번 4건을 뒤에 덧붙여 KFC → 쿠팡1 → 코오롱몰 → 쿠팡2 → 한섬 EQL → 쿠팡3 → 에어부산 → 쿠팡4 → 쿠팡5 → 쿠팡6 → 쿠팡7 → 쿠팡8 순서로 총 12건(일반 4 + 쿠팡 8)으로 구성했습니다. 공식 페이지·공식 보도자료 또는 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
   "deals": [
     {
       "id": "kfc-allday-chicken-week-2026-12-29",
@@ -317,6 +317,163 @@
         "http": 200,
         "at": "2026-12-29 07:27 KST",
         "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-29 07:10 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1098307895853373-37394595-faf2-4e5f-9558-9f0409f918b4.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 확장해 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jRtXTQXl0e 는 2026-12-29 07:27 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8560881515, itemId 6714459680)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-hongyeong-red-snowcrab-baekganjang-1-5l",
+      "image": "assets/images/library/coupang-hongyeong-red-snowcrab-baekganjang-1-5l.jpg",
+      "image_alt": "홍영의 붉은대게 백간장 1.5L 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "홍영의 붉은대게 백간장, 1.5L, 1개",
+      "title": "홍영의 붉은대게 백간장\n1.5L, 1개",
+      "benefit": "15,230원",
+      "benefit_kind": "",
+      "glance": "27,000원 → 15,230원 (43%)",
+      "price_now": "15,230원",
+      "price_before": "27,000원",
+      "period": "12.29 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "홍영의 붉은대게 백간장은 붉은대게 농축액 70%를 담은 1.5L 살균 소스입니다. 맑은 백간장 베이스라 회·무침·찜 요리의 간장 양념으로 두고 쓰기 좋고, 1.5L 대용량이라 집에서 넉넉하게 사용할 수 있습니다.",
+      "conditions": [
+        "1.5L × 1개 · 홍영의 붉은대게 백간장 (살균제품)",
+        "붉은대게 농축액 70% 함유(고형분 4.4% 이상)",
+        "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jRt0kP6ePc",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jRt0kP6ePc",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jRt0kP6ePc",
+        "http": 200,
+        "at": "2026-12-29 11:03 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-29 07:10 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/172812595128413-f1dc48cb-af14-4c59-a372-38f31a3dee9e.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백 확장 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jRt0kP6ePc 는 2026-12-29 11:01 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 1852130626, itemId 18852758938)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-us-sliced-beef-woosamgyeop-frozen-1kg",
+      "image": "assets/images/library/coupang-us-sliced-beef-woosamgyeop-frozen-1kg.jpg",
+      "image_alt": "미국산 대패 우삼겹 냉동 1kg 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "미국산 대패 우삼겹 (냉동), 1개, 1kg",
+      "title": "미국산 대패 우삼겹 (냉동)\n1kg, 1개",
+      "benefit": "15,700원",
+      "benefit_kind": "",
+      "glance": "23,800원 → 15,700원 (34%)",
+      "price_now": "15,700원",
+      "price_before": "23,800원",
+      "period": "12.29 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "미국산 대패 우삼겹은 미국산 우삼겹을 얇게 썰어 냉동한 1kg 제품입니다. 얇은 대패 형태라 해동 후 샤브샤브·구이·볶음·국물 요리 등 다양한 조리에 바로 쓰기 좋습니다.",
+      "conditions": [
+        "1kg × 1개 · 미국산 우삼겹(냉동) · 얇게 썬 대패 형태",
+        "냉동 보관 · 해동·조리 방법은 제품 포장 표시 확인",
+        "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jRt1TwoCwS",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jRt1TwoCwS",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jRt1TwoCwS",
+        "http": 200,
+        "at": "2026-12-29 11:03 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-29 07:10 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/eejexcwq/4a84e0dbe5e344b5a0b45b88210c1722.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 연회색 장면 배경 가장자리색 좌우 확장 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jRt1TwoCwS 는 2026-12-29 11:01 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8675617078, itemId 28187772404)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-tamsa-dishwash-refill-1-2l4",
+      "image": "assets/images/library/coupang-tamsa-dishwash-refill-1-2l4.jpg",
+      "image_alt": "탐사 주방세제 리필 1.2L 4개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "탐사 주방세제 리필, 1.2L, 4개",
+      "title": "탐사 주방세제 리필\n1.2L, 4개",
+      "benefit": "7,330원",
+      "benefit_kind": "",
+      "glance": "17,200원 → 7,330원 (57%)",
+      "price_now": "7,330원",
+      "price_before": "17,200원",
+      "period": "12.29 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "탐사 주방세제 리필은 레몬향 주방세제로, 식물유래 계면활성 성분과 베이킹소다를 함유했습니다. 과일·채소 세척에도 사용할 수 있으며, 1.2L 리필 4개(총 4.8L) 구성이라 집에서 오래 두고 쓰기 좋습니다.",
+      "conditions": [
+        "1.2L × 4개(총 4.8L) · 탐사 주방세제 리필",
+        "레몬향 · 식물유래 계면활성 성분·베이킹소다 함유 · 과일·채소 세척 가능",
+        "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jRt3mbrVG8",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jRt3mbrVG8",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jRt3mbrVG8",
+        "http": 200,
+        "at": "2026-12-29 11:03 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-29 07:10 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1836833097924-b3ed0bcf-62bd-4eec-b56c-b2aa1e0f7887.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백 확장 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jRt3mbrVG8 는 2026-12-29 11:01 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 6631315054, itemId 20408769642)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-jambaegi-just-creatine-300g",
+      "image": "assets/images/library/coupang-jambaegi-just-creatine-300g.jpg",
+      "image_alt": "잠백이 저스트 크레아틴 300g 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "잠백이 저스트 크레아틴, 300g, 1개",
+      "title": "잠백이 저스트 크레아틴\n300g, 1개",
+      "benefit": "8,900원",
+      "benefit_kind": "",
+      "glance": "12,900원 → 8,900원 (31%)",
+      "price_now": "8,900원",
+      "price_before": "12,900원",
+      "period": "12.29 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "잠백이 저스트 크레아틴은 크레아틴 모노하이드레이트를 담은 300g 건강기능식품입니다. 제품 표기 기준 크레아틴 3g이 함유돼 있고 GMP(우수건강기능식품제조기준) 마크가 표시된 제품입니다.",
+      "conditions": [
+        "300g × 1개 · 잠백이 저스트 크레아틴 모노하이드레이트",
+        "건강기능식품 · GMP 표시 · 크레아틴 3g 함유 표기",
+        "섭취량·섭취 방법·주의사항은 제품 표시 확인",
+        "12월 29일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jRt5W7nXzM",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jRt5W7nXzM",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jRt5W7nXzM",
+        "http": 200,
+        "at": "2026-12-29 11:03 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2026-12-29 07:10 KST 쿠팡 골드박스 목록으로 전달받은 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/11/28/12/7/d19f0c20-2c62-4fd0-ae5c-3a503b0da341.png)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백 확장(PNG 원본을 JPG로 변환) 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jRt5W7nXzM 는 2026-12-29 11:01 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8474008747, itemId 24520630242)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 쿠팡 표기 기준입니다."
       }
     }
   ]
