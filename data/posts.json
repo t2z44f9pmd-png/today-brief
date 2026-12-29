@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-30 06:03 KST",
+  "updated_at": "2026-12-30 07:29 KST",
   "days": [
     {
       "date": "2026-12-30",
       "date_label": "2026년 12월 30일 수요일",
       "reference_time": "2026-12-30 05:55 KST",
-      "checked_at": "2026-12-30 06:03 KST",
+      "checked_at": "2026-12-30 07:29 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -182,6 +182,41 @@
           }
         },
         {
+          "id": "coupang-coca-cola-zero-unlabeled-370ml24",
+          "image": "assets/images/library/coupang-coca-cola-zero-unlabeled-370ml24.jpg",
+          "image_alt": "코카콜라 제로 무라벨 370ml 페트병 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코카콜라 제로 무라벨, 370ml, 24개",
+          "title": "코카콜라 제로 무라벨\n370ml, 24개",
+          "benefit": "17,750원",
+          "benefit_kind": "",
+          "glance": "28,600원 → 17,750원 (37%)",
+          "price_now": "17,750원",
+          "price_before": "28,600원",
+          "period": "12.30 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코카콜라 제로 무라벨은 설탕 없이 만든 제로슈거 콜라를 370ml 페트병 24개에 담은 구성입니다. 코카콜라 특유의 짜릿한 탄산과 맛은 그대로면서 열량은 0kcal이고, 라벨을 뺀 무라벨 페트병이라 분리배출 때 라벨을 떼지 않아도 돼 간편합니다.",
+          "conditions": [
+            "370ml × 24개(페트) · 코카콜라 제로 무라벨",
+            "제로슈거 · 0kcal · 라벨 없는 무라벨 페트병",
+            "12월 30일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jS8DLx9RL2",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jS8DLx9RL2",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-30 07:29 KST"
+          }
+        },
+        {
           "id": "nike-yearend-promo-2026-12-30",
           "image": "assets/images/library/nike-yearend-20-2026-12-30.jpg",
           "image_alt": "햇살 드는 겨울 아침 공원 벤치에 놓인 운동화와 패딩 재킷",
@@ -216,11 +251,116 @@
           "verified": {
             "at": "2026-12-30 05:58 KST"
           }
+        },
+        {
+          "id": "coupang-narand-cider-zero-245ml30",
+          "image": "assets/images/library/coupang-narand-cider-zero-245ml30.jpg",
+          "image_alt": "나랑드사이다 제로 245ml 캔 30개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "나랑드사이다 제로, 245ml, 30개",
+          "title": "나랑드사이다 제로\n245ml, 30개",
+          "benefit": "10,960원",
+          "benefit_kind": "",
+          "glance": "15,000원 → 10,960원 (26%)",
+          "price_now": "10,960원",
+          "price_before": "15,000원",
+          "period": "12.30 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "나랑드사이다 제로는 동아오츠카의 제로슈거 사이다로, 설탕을 넣지 않고 사이다 본연의 청량함을 살린 탄산음료입니다. 245ml 캔 30개 구성이라 집이나 사무실에 두고 시원하게 마시기 좋습니다.",
+          "conditions": [
+            "245ml × 30개(캔) · 동아오츠카 나랑드사이다 제로",
+            "제로슈거 · 0kcal",
+            "12월 30일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jS8EW01AVE",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jS8EW01AVE",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-30 07:29 KST"
+          }
+        },
+        {
+          "id": "coupang-gomgom-fresh-wangran-30",
+          "image": "assets/images/library/coupang-gomgom-fresh-wangran-30.jpg",
+          "image_alt": "곰곰 신선한 왕란 30구 계란 한 판 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 신선한 왕란, 1개, 30구",
+          "title": "곰곰 신선한 왕란\n30구, 2.04kg",
+          "benefit": "9,390원",
+          "benefit_kind": "",
+          "glance": "9,990원 → 9,390원 (6%)",
+          "price_now": "9,390원",
+          "price_before": "9,990원",
+          "period": "12.30 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 신선한 왕란은 국내산 왕란을 30구(2.04kg) 한 판에 담은 계란입니다. 개당 약 68g으로 알이 큰 왕란 규격이며, 안전관리인증(HACCP) 제품이라 계란찜·프라이 등 집밥 요리에 넉넉하게 쓰기 좋습니다.",
+          "conditions": [
+            "30구(1판) · 2.04kg · 국산 왕란 (개당 약 68g)",
+            "안전관리인증(HACCP) · 냉장 보관(0~10℃)",
+            "12월 30일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "신선식품 특성상 수령 후 상태를 확인하고, 배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jS8Gq1cCIu",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jS8Gq1cCIu",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-30 07:29 KST"
+          }
+        },
+        {
+          "id": "coupang-tamsa-baking-soda-dishwash-lemon-780ml4",
+          "image": "assets/images/library/coupang-tamsa-baking-soda-dishwash-lemon-780ml4.jpg",
+          "image_alt": "탐사 베이킹소다 주방세제 레몬향 780ml 4개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "탐사 베이킹소다 주방세제 레몬향, 780ml, 4개",
+          "title": "탐사 베이킹소다 주방세제\n레몬향, 780ml, 4개",
+          "benefit": "8,990원",
+          "benefit_kind": "",
+          "glance": "14,990원 → 8,990원 (40%)",
+          "price_now": "8,990원",
+          "price_before": "14,990원",
+          "period": "12.30 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "탐사 베이킹소다 주방세제 레몬향은 베이킹소다의 세정력으로 기름때를 닦아내는 식기·조리기구용 세제입니다. 은은한 레몬향이 퍼지고, 780ml 펌프형 4개 구성이라 싱크대에 두고 오래 쓰기 좋습니다.",
+          "conditions": [
+            "780ml × 4개(펌프형) · 탐사 베이킹소다 주방세제 레몬향",
+            "베이킹소다 함유로 기름때 세정 · 은은한 레몬향",
+            "12월 30일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jS8HLfTte0",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jS8HLfTte0",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2026-12-30 07:29 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2026-12-30 05:58 KST",
+        "checked_at": "2026-12-30 07:29 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
