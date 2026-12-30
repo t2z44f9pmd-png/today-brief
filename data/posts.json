@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2026-12-30 10:35 KST",
+  "updated_at": "2026-12-30 10:39 KST",
   "days": [
     {
       "date": "2026-12-30",
       "date_label": "2026년 12월 30일 수요일",
       "reference_time": "2026-12-30 10:25 KST",
-      "checked_at": "2026-12-30 10:35 KST",
+      "checked_at": "2026-12-30 10:39 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -258,7 +258,7 @@
           "title": "제이에스티나 새해 카운트다운\n더블 쿠폰팩 최대 3만원",
           "benefit": "더블 쿠폰팩\n5천원~3만원 할인",
           "benefit_kind": "",
-          "glance": "더블 쿠폰팩 5천원~3만원 할인",
+          "glance": "더블 쿠폰팩 5천원⁠~3만원 할인",
           "price_now": "",
           "price_before": "",
           "price_note": "",
