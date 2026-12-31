@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2027-01-01 06:07 KST",
+  "updated_at": "2027-01-01 07:28 KST",
   "days": [
     {
       "date": "2027-01-01",
       "date_label": "2027년 1월 1일 금요일",
       "reference_time": "2027-01-01 05:55 KST",
-      "checked_at": "2027-01-01 06:07 KST",
+      "checked_at": "2027-01-01 07:28 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -185,6 +185,41 @@
           }
         },
         {
+          "id": "coupang-clean-nara-daily-natural-pulp-kitchen-towel-8roll",
+          "image": "assets/images/library/coupang-clean-nara-daily-natural-pulp-kitchen-towel-8roll.jpg",
+          "image_alt": "깨끗한나라 데일리 천연펄프 키친타월 8롤 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "깨끗한나라 데일리 천연펄프 키친타월, 8롤, 1개",
+          "title": "깨끗한나라 데일리\n천연펄프 키친타월 8롤",
+          "benefit": "6,060원",
+          "benefit_kind": "",
+          "glance": "8,500원 → 6,060원 (28%)",
+          "price_now": "6,060원",
+          "price_before": "8,500원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "깨끗한나라 데일리 천연펄프 키친타월은 천연펄프를 사용한 주방용 키친타월로, 150매씩 8롤이 들어 있는 1개 구성입니다. 물기와 기름기를 닦아내는 데 쓰는 일회용 타월이라 조리 중 손·식기·조리대를 간편하게 닦기 좋습니다.",
+          "conditions": [
+            "150매 × 8롤(1개) · 천연펄프 키친타월",
+            "주방 물기·기름기 닦기용",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsshZaBSC",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsshZaBSC",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 07:28 KST"
+          }
+        },
+        {
           "id": "seveneleven-strawberry-smoothie-2027-01-01",
           "image": "assets/images/library/seveneleven-strawberry-smoothie-2027-01-01.jpg",
           "image_alt": "햇살 드는 밝은 테이블 위 딸기 과육이 가득한 핑크빛 딸기 스무디와 생딸기 한 그릇",
@@ -218,11 +253,116 @@
           "verified": {
             "at": "2027-01-01 05:55 KST"
           }
+        },
+        {
+          "id": "coupang-coca-cola-original-190ml30",
+          "image": "assets/images/library/coupang-coca-cola-original-190ml30.jpg",
+          "image_alt": "코카콜라 오리지널 190ml 30개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "코카콜라 오리지널, 190ml, 30개",
+          "title": "코카콜라 오리지널\n190ml, 30개",
+          "benefit": "13,440원",
+          "benefit_kind": "",
+          "glance": "21,900원 → 13,440원 (38%)",
+          "price_now": "13,440원",
+          "price_before": "21,900원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "코카콜라 오리지널 190ml 미니 캔 30개 구성입니다. 190ml 한 캔에 80kcal로 부담 없이 마시기 좋은 소용량이라 집들이·간식·나들이용으로 두고 마시기 좋습니다.",
+          "conditions": [
+            "190ml × 30개(캔) · 코카콜라 오리지널",
+            "190ml당 80kcal",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWstvE4nNA",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWstvE4nNA",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 07:28 KST"
+          }
+        },
+        {
+          "id": "coupang-persil-deep-clean-lavender-gel-drum-2-5l",
+          "image": "assets/images/library/coupang-persil-deep-clean-lavender-gel-drum-2-5l.jpg",
+          "image_alt": "퍼실 딥클린 라벤더젤 드럼용 액체세제 2.5L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
+          "title": "퍼실 딥클린 라벤더젤\n드럼용 2.5L",
+          "benefit": "12,240원",
+          "benefit_kind": "",
+          "glance": "31,900원 → 12,240원 (61%)",
+          "price_now": "12,240원",
+          "price_before": "31,900원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품 2.5L입니다. 미세한 거품이 옷감 깊숙이 스며들어 얼룩을 씻어내는 딥클린 세탁세제로, 은은한 라벤더 향이 남으며 드럼 세탁기 전용으로 쓸 수 있습니다.",
+          "conditions": [
+            "2.5L × 1개(본품) · 드럼 세탁기용 액체세제",
+            "퍼실 딥클린 라벤더젤 맥스",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsv4AzyJo",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsv4AzyJo",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 07:28 KST"
+          }
+        },
+        {
+          "id": "coupang-pulmuone-pure-unlabeled-water-500ml40",
+          "image": "assets/images/library/coupang-pulmuone-pure-unlabeled-water-500ml40.jpg",
+          "image_alt": "풀무원 퓨어 무라벨 생수 500ml 40개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "풀무원 퓨어 무라벨 생수, 500ml, 40개",
+          "title": "풀무원 퓨어 무라벨\n500ml, 40개",
+          "benefit": "8,160원",
+          "benefit_kind": "",
+          "glance": "10,200원 → 8,160원 (20%)",
+          "price_now": "8,160원",
+          "price_before": "10,200원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "풀무원 퓨어 무라벨 생수 500ml 40개 구성입니다. 라벨을 없앤 무라벨 제품이라 분리배출이 간편하고, 국내에서 생산한 먹는샘물을 500ml 소용량으로 담아 한 번에 마시거나 휴대하기 좋습니다.",
+          "conditions": [
+            "500ml × 40개 · 무라벨 생수",
+            "풀무원 퓨어 · 국내 생산 먹는샘물",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsysHyJbM",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsysHyJbM",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 07:28 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2027-01-01 05:55 KST",
+        "checked_at": "2027-01-01 07:28 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
