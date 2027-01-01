@@ -1,9 +1,171 @@
 {
   "date": "2027-01-01",
-  "checked_at": "2027-01-01 11:02 KST",
-  "checked_by": "2027-01-01 11:02 KST 쿠팡 정시 회차에서 보관해 둔 쿠팡 골드박스 5~8번 추가",
-  "policy": "2027-01-01 05:55 KST 아침 회차에서 일반 할인 2건(CU '치트키' 라면 4종 반값 · 세븐일레븐 '세븐셀렉트 딸기듬뿍스무디' 토스페이 40%)을 구성한 뒤, 07:25 회차에서 쿠팡 골드박스 1~4번을 더해 CU → 쿠팡1 → 세븐일레븐 → 쿠팡2 → 쿠팡3 → 쿠팡4 순서로 총 6건으로 배치했고, 10:25 회차에서 일반 할인 2건(새해 외식 '맛있는 할인' 6종 · 동국제약 DK SHOP 새해 첫 특가)을 교차 배치해 8건으로 구성했습니다. 11:00 회차에서 보관해 둔 쿠팡 골드박스 5~8번을 기존 8건 뒤에 그대로 덧붙여 총 12건(일반 4 + 쿠팡 8)으로 배치했습니다. 공식 보도자료·1차 보도와 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
+  "checked_at": "2027-01-01 17:25 KST",
+  "checked_by": "2027-01-01 17:25 KST 저녁 회차에서 일반 할인 2건(다이슨 공식몰 뉴이어 딜 · 2027 첫 한샘 쌤위크)을 맨 앞 교차 배치로 추가",
+  "policy": "2027-01-01 05:55 KST 아침 회차에서 일반 할인 2건(CU '치트키' 라면 4종 반값 · 세븐일레븐 '세븐셀렉트 딸기듬뿍스무디' 토스페이 40%)을 구성한 뒤, 07:25 회차에서 쿠팡 골드박스 1~4번을 더했고, 10:25 회차에서 일반 할인 2건(새해 외식 '맛있는 할인' 6종 · 동국제약 DK SHOP 새해 첫 특가)을 교차 배치했으며, 11:00 회차에서 쿠팡 골드박스 5~8번을 덧붙여 12건으로 구성했습니다. 17:25 저녁 회차에서 일반 할인 2건(다이슨 공식몰 뉴이어 딜 · 2027 첫 한샘 쌤위크)을 맨 앞 교차 배치로 넣어 총 14건(일반 6 + 쿠팡 8)으로 배치했습니다. 공식 보도자료·1차 보도와 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
   "deals": [
+    {
+      "id": "dyson-newyear-deal-2027-01-01",
+      "image": "assets/images/library/dyson-newyear-deal-2027-01-01.jpg",
+      "image_alt": "햇살 드는 거실 창가에 세워 둔 무선 청소기와 소파 위 선물 상자",
+      "store": "다이슨 공식몰",
+      "brand_line": "다이슨 공식몰 '뉴이어 딜' · 2026.12.31~2027.01.17 · 최대 53% 할인",
+      "title": "다이슨 뉴이어 딜\n최대 53% 할인",
+      "benefit": "디지털 슬림 서브마린 699,000원 → 329,000원",
+      "benefit_kind": "",
+      "glance": "디지털 슬림 서브마린 699,000원 → 329,000원 (53%)",
+      "price_now": "329,000원",
+      "price_before": "699,000원",
+      "price_note": "",
+      "period": "2026.12.31~2027.01.17 · 카드 프로모션·사은품 조건 확인",
+      "period_short": "01.17까지",
+      "why": "다이슨 공식몰이 새해를 맞아 1월 17일까지 '뉴이어 딜'을 진행합니다. 디지털 슬림 서브마린이 699,000원에서 370,000원 내려 329,000원으로 약 53% 할인되고, 디지털 슬림과 V16 피스톤 애니멀+오토 엠티 독, 슈퍼소닉 뉴럴 헤어드라이어 등 인기 제품도 함께 할인합니다.",
+      "conditions": [
+        "기간: 2026년 12월 31일~2027년 1월 17일",
+        "디지털 슬림 서브마린: 699,000원 → 329,000원(370,000원 할인, 약 53%)",
+        "디지털 슬림: 599,000원 → 363,000원(236,000원 할인) · 카드 프로모션 적용 시 최대 혜택가 308,550원",
+        "V16 피스톤 애니멀 + 오토 엠티 독: 1,490,000원 → 1,110,000원(380,000원 할인) · 최대 혜택가 999,000원",
+        "슈퍼소닉 뉴럴 헤어드라이어: 599,000원 → 479,000원(120,000원 할인) + 7만 원 상당 스탠드 증정 · 최대 혜택가 455,050원",
+        "r3 뉴로비 스팟앤스크럽 UV 로봇청소기: 1,790,000원 → 1,490,000원 + 4만 원 상당 교체용 롤러 증정 · 최대 혜택가 1,341,000원",
+        "허쉬젯 컴팩트 공기청정기: 499,000원 → 399,000원(100,000원 할인) + 5만 원 상당 증정품",
+        "카드 프로모션은 대상 카드로 결제해야 적용되며 간편결제 수단은 즉시할인·청구할인 불가",
+        "사은품 재고 소진 시 본품만 출고 · 일부 제품은 프로모션 대상 제외 · 세부 조건은 공식 페이지에서 확인"
+      ],
+      "link": "https://www.dyson.co.kr/promotions/new-year-deal",
+      "link_label": "다이슨 공식몰에서 보기",
+      "link_note": "다이슨 공식몰 뉴이어 딜 페이지로 이동",
+      "affiliate": {
+        "provider": null,
+        "url": null,
+        "note": "다이슨 공식몰의 공식 프로모션 페이지입니다."
+      },
+      "accent": "#2F6DB5",
+      "verified": {
+        "page": "https://www.dyson.co.kr/promotions/new-year-deal",
+        "http": 200,
+        "at": "2027-01-01 17:25 KST",
+        "evidence": "다이슨 공식몰 '뉴이어 딜' 페이지(이벤트 기간 2026.12.31~2027.01.17, '뉴이어 딜 최대 53% 할인 혜택')를 2027-01-01 17:25 KST web_fetch로 확인: 디지털 슬림 서브마린 699,000원→329,000원(-370,000원), 디지털 슬림 599,000원→363,000원(-236,000원·최대 혜택가 308,550원), V16 피스톤 애니멀+오토 엠티 독 1,490,000원→1,110,000원(-380,000원·최대 혜택가 999,000원), 슈퍼소닉 뉴럴 599,000원→479,000원(-120,000원·7만 원 상당 스탠드 증정·최대 혜택가 455,050원), r3 뉴로비 스팟앤스크럽 UV 1,790,000원→1,490,000원(최대 혜택가 1,341,000원·4만 원 상당 교체용 롤러 증정), 허쉬젯 컴팩트 공기청정기 499,000원→399,000원(5만 원 상당 증정품). 안내문에 간편결제 수단은 즉시할인 및 청구할인 불가, 사은품 재고 소진 시 본품만 출고, 일부 제품 제외 가능 명시. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-clean-nara-daily-natural-pulp-kitchen-towel-8roll",
+      "image": "assets/images/library/coupang-clean-nara-daily-natural-pulp-kitchen-towel-8roll.jpg",
+      "image_alt": "깨끗한나라 데일리 천연펄프 키친타월 8롤 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "깨끗한나라 데일리 천연펄프 키친타월, 8롤, 1개",
+      "title": "깨끗한나라 데일리\n천연펄프 키친타월 8롤",
+      "benefit": "6,060원",
+      "benefit_kind": "",
+      "glance": "8,500원 → 6,060원 (28%)",
+      "price_now": "6,060원",
+      "price_before": "8,500원",
+      "period": "01.01 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "깨끗한나라 데일리 천연펄프 키친타월은 천연펄프를 사용한 주방용 키친타월로, 150매씩 8롤이 들어 있는 1개 구성입니다. 물기와 기름기를 닦아내는 데 쓰는 일회용 타월이라 조리 중 손·식기·조리대를 간편하게 닦기 좋습니다.",
+      "conditions": [
+        "150매 × 8롤(1개) · 천연펄프 키친타월",
+        "주방 물기·기름기 닦기용",
+        "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jWsshZaBSC",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jWsshZaBSC",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jWsshZaBSC",
+        "http": 200,
+        "at": "2027-01-01 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/a95d/7f701514bb4ded3eb0e7816dec9fb89f006b8352db0e53bcfcb1c56e6383.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsshZaBSC 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 7660554607, itemId 24566083969)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+      }
+    },
+    {
+      "id": "hanssem-ssamweek-2027-01-01",
+      "image": "assets/images/library/hanssem-ssamweek-2027-01-01.jpg",
+      "image_alt": "햇살 드는 거실의 패브릭 소파와 원목 식탁, 창가 커튼",
+      "store": "한샘몰",
+      "brand_line": "한샘몰 '2027 첫 한샘 쌤위크' · 최대 50% 할인 + 3% 추가 쿠폰",
+      "title": "2027 첫 한샘 쌤위크\n최대 50% 할인 + 3% 쿠폰",
+      "benefit": "핫딜 최대 50% · 99딜 990원부터 · 3% 추가 쿠폰",
+      "benefit_kind": "",
+      "glance": "핫딜 최대 50% · 99딜 990원부터 · 3% 쿠폰",
+      "price_now": "",
+      "price_before": "",
+      "price_note": "",
+      "period": "1차 특가 D-9(01.10까지) · 새해맞이 2주 한정 특가",
+      "period_short": "01.10까지",
+      "why": "한샘몰이 '2027 첫 한샘 쌤위크'를 열고 생활용품 핫딜 최대 50% 할인, 990원부터 99만 원까지 새해 한정 '99딜', 장바구니에 2개 이상 담고 60만 원 이상 결제하면 추가 3% 쿠폰을 제공합니다. 신학기 학생방을 위한 책상 할인과 지원금 혜택도 함께 진행합니다.",
+      "conditions": [
+        "기간: 1차 특가 D-9(2027년 1월 10일까지) · 타임특가는 월요일 10시 오픈해 일주일간 진행",
+        "생활용품 핫딜 최대 50% · 새해 한정 99딜 990원~99만 원",
+        "새해 맞이 쿠폰: 2개 이상 장바구니에 담고 60만 원 이상 구매 시 추가 3% 할인(최대 10만 원)",
+        "티오 학생방 지원금: 60만 원 이상 2만 원 · 80만 원 이상 3만 원 할인",
+        "조이S 2 책상 최대 20% 할인(최대 32만 원) · 조이A 책상 최대 15% · 티오 책상 최대 28%",
+        "책상과 함께 구매 시 집중팩·책장·서랍장 등 단품 최대 20% · 책상+SS 매트리스 구매 시 매트리스 최대 35만 원 할인",
+        "쿠폰 중복·적용 조건과 대상 상품은 한샘몰 행사 페이지에서 확인"
+      ],
+      "link": "https://store.hanssem.com/plan/19646",
+      "link_label": "한샘몰 쌤위크 보기",
+      "link_note": "한샘몰 2027 첫 한샘 쌤위크 행사 페이지로 이동",
+      "affiliate": {
+        "provider": null,
+        "url": null,
+        "note": "한샘몰의 공식 행사 페이지입니다."
+      },
+      "accent": "#A45A2A",
+      "verified": {
+        "page": "https://store.hanssem.com/plan/19646",
+        "http": 200,
+        "at": "2027-01-01 17:25 KST",
+        "evidence": "한샘몰 '2027 첫 한샘 쌤위크 | 최대 50% 할인·인기 가구 특가 및 쿠폰 혜택' 행사 페이지를 2027-01-01 17:25 KST web_fetch로 확인: 핫딜 50%, 99딜 990원부터 99만원까지(1차 특가 종료까지 D-9), 새해 맞이 쿠폰 2개 이상 장바구니에 담고 60만원 이상 구매 시 3% 할인 최대 10만원, 티오 학생방 지원금 60만원 이상 2만원·80만원 이상 3만원 할인, 조이S 2 책상 최대 20% 할인(최대 32만원·조이 책상과 함께 구매 시 집중팩·책장·서랍장 등 단품 최대 20%·책상+SS 매트리스 구매 시 매트리스 최대 35만원 할인), 조이A 책상 최대 15%·티오 책상 최대 28% 할인, 거실·다이닝 가구 2주 한정 특가 명시. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-coca-cola-original-190ml30",
+      "image": "assets/images/library/coupang-coca-cola-original-190ml30.jpg",
+      "image_alt": "코카콜라 오리지널 190ml 30개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코카콜라 오리지널, 190ml, 30개",
+      "title": "코카콜라 오리지널\n190ml, 30개",
+      "benefit": "13,440원",
+      "benefit_kind": "",
+      "glance": "21,900원 → 13,440원 (38%)",
+      "price_now": "13,440원",
+      "price_before": "21,900원",
+      "period": "01.01 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코카콜라 오리지널 190ml 미니 캔 30개 구성입니다. 190ml 한 캔에 80kcal로 부담 없이 마시기 좋은 소용량이라 집들이·간식·나들이용으로 두고 마시기 좋습니다.",
+      "conditions": [
+        "190ml × 30개(캔) · 코카콜라 오리지널",
+        "190ml당 80kcal",
+        "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jWstvE4nNA",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jWstvE4nNA",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jWstvE4nNA",
+        "http": 200,
+        "at": "2027-01-01 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/89720961368927-a2bc7a57-cb63-4376-b222-56cce7c5c2fd.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWstvE4nNA 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 9371774, itemId 21184770164)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+      }
+    },
     {
       "id": "newyear-dining-deals-2027-01-01",
       "image": "assets/images/library/newyear-dining-deals-2027-01-01.jpg",
@@ -47,42 +209,42 @@
       }
     },
     {
-      "id": "coupang-clean-nara-daily-natural-pulp-kitchen-towel-8roll",
-      "image": "assets/images/library/coupang-clean-nara-daily-natural-pulp-kitchen-towel-8roll.jpg",
-      "image_alt": "깨끗한나라 데일리 천연펄프 키친타월 8롤 제품 사진",
+      "id": "coupang-persil-deep-clean-lavender-gel-drum-2-5l",
+      "image": "assets/images/library/coupang-persil-deep-clean-lavender-gel-drum-2-5l.jpg",
+      "image_alt": "퍼실 딥클린 라벤더젤 드럼용 액체세제 2.5L 제품 사진",
       "store": "쿠팡",
-      "brand_line": "깨끗한나라 데일리 천연펄프 키친타월, 8롤, 1개",
-      "title": "깨끗한나라 데일리\n천연펄프 키친타월 8롤",
-      "benefit": "6,060원",
+      "brand_line": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
+      "title": "퍼실 딥클린 라벤더젤\n드럼용 2.5L",
+      "benefit": "12,240원",
       "benefit_kind": "",
-      "glance": "8,500원 → 6,060원 (28%)",
-      "price_now": "6,060원",
-      "price_before": "8,500원",
+      "glance": "31,900원 → 12,240원 (61%)",
+      "price_now": "12,240원",
+      "price_before": "31,900원",
       "period": "01.01 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "깨끗한나라 데일리 천연펄프 키친타월은 천연펄프를 사용한 주방용 키친타월로, 150매씩 8롤이 들어 있는 1개 구성입니다. 물기와 기름기를 닦아내는 데 쓰는 일회용 타월이라 조리 중 손·식기·조리대를 간편하게 닦기 좋습니다.",
+      "why": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품 2.5L입니다. 미세한 거품이 옷감 깊숙이 스며들어 얼룩을 씻어내는 딥클린 세탁세제로, 은은한 라벤더 향이 남으며 드럼 세탁기 전용으로 쓸 수 있습니다.",
       "conditions": [
-        "150매 × 8롤(1개) · 천연펄프 키친타월",
-        "주방 물기·기름기 닦기용",
+        "2.5L × 1개(본품) · 드럼 세탁기용 액체세제",
+        "퍼실 딥클린 라벤더젤 맥스",
         "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jWsshZaBSC",
+      "link": "https://link.coupang.com/a/jWsv4AzyJo",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jWsshZaBSC",
+        "url": "https://link.coupang.com/a/jWsv4AzyJo",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jWsshZaBSC",
+        "page": "https://link.coupang.com/a/jWsv4AzyJo",
         "http": 200,
         "at": "2027-01-01 07:28 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/a95d/7f701514bb4ded3eb0e7816dec9fb89f006b8352db0e53bcfcb1c56e6383.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsshZaBSC 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 7660554607, itemId 24566083969)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/03/04/18/7/b9ee3a28-e1aa-40dd-8364-a50beb2bb1f8.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsv4AzyJo 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 9412210192, itemId 29495341464)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
       }
     },
     {
@@ -127,42 +289,42 @@
       }
     },
     {
-      "id": "coupang-coca-cola-original-190ml30",
-      "image": "assets/images/library/coupang-coca-cola-original-190ml30.jpg",
-      "image_alt": "코카콜라 오리지널 190ml 30개 제품 사진",
+      "id": "coupang-pulmuone-pure-unlabeled-water-500ml40",
+      "image": "assets/images/library/coupang-pulmuone-pure-unlabeled-water-500ml40.jpg",
+      "image_alt": "풀무원 퓨어 무라벨 생수 500ml 40개 제품 사진",
       "store": "쿠팡",
-      "brand_line": "코카콜라 오리지널, 190ml, 30개",
-      "title": "코카콜라 오리지널\n190ml, 30개",
-      "benefit": "13,440원",
+      "brand_line": "풀무원 퓨어 무라벨 생수, 500ml, 40개",
+      "title": "풀무원 퓨어 무라벨\n500ml, 40개",
+      "benefit": "8,160원",
       "benefit_kind": "",
-      "glance": "21,900원 → 13,440원 (38%)",
-      "price_now": "13,440원",
-      "price_before": "21,900원",
+      "glance": "10,200원 → 8,160원 (20%)",
+      "price_now": "8,160원",
+      "price_before": "10,200원",
       "period": "01.01 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "코카콜라 오리지널 190ml 미니 캔 30개 구성입니다. 190ml 한 캔에 80kcal로 부담 없이 마시기 좋은 소용량이라 집들이·간식·나들이용으로 두고 마시기 좋습니다.",
+      "why": "풀무원 퓨어 무라벨 생수 500ml 40개 구성입니다. 라벨을 없앤 무라벨 제품이라 분리배출이 간편하고, 국내에서 생산한 먹는샘물을 500ml 소용량으로 담아 한 번에 마시거나 휴대하기 좋습니다.",
       "conditions": [
-        "190ml × 30개(캔) · 코카콜라 오리지널",
-        "190ml당 80kcal",
+        "500ml × 40개 · 무라벨 생수",
+        "풀무원 퓨어 · 국내 생산 먹는샘물",
         "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jWstvE4nNA",
+      "link": "https://link.coupang.com/a/jWsysHyJbM",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jWstvE4nNA",
+        "url": "https://link.coupang.com/a/jWsysHyJbM",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jWstvE4nNA",
+        "page": "https://link.coupang.com/a/jWsysHyJbM",
         "http": 200,
         "at": "2027-01-01 07:28 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/89720961368927-a2bc7a57-cb63-4376-b222-56cce7c5c2fd.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWstvE4nNA 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 9371774, itemId 21184770164)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/275371538050635-af72da0e-528f-4fea-b7e1-3e817f941351.png)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsysHyJbM 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 6239512369, itemId 29611167244)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
       }
     },
     {
@@ -208,42 +370,42 @@
       }
     },
     {
-      "id": "coupang-persil-deep-clean-lavender-gel-drum-2-5l",
-      "image": "assets/images/library/coupang-persil-deep-clean-lavender-gel-drum-2-5l.jpg",
-      "image_alt": "퍼실 딥클린 라벤더젤 드럼용 액체세제 2.5L 제품 사진",
+      "id": "coupang-dove-beauty-bar-sensitive-106g12",
+      "image": "assets/images/library/coupang-dove-beauty-bar-sensitive-106g12.jpg",
+      "image_alt": "도브 뷰티 바 센서티브 106g 12개입 제품 사진",
       "store": "쿠팡",
-      "brand_line": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
-      "title": "퍼실 딥클린 라벤더젤\n드럼용 2.5L",
-      "benefit": "12,240원",
+      "brand_line": "도브 뷰티 바 센서티브, 106g, 12개입",
+      "title": "도브 뷰티 바 센서티브\n106g, 12개입",
+      "benefit": "17,240원",
       "benefit_kind": "",
-      "glance": "31,900원 → 12,240원 (61%)",
-      "price_now": "12,240원",
-      "price_before": "31,900원",
+      "glance": "23,100원 → 17,240원 (25%)",
+      "price_now": "17,240원",
+      "price_before": "23,100원",
       "period": "01.01 · 쿠팡 골드박스 특가",
       "period_short": "오늘 자정까지",
-      "why": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품 2.5L입니다. 미세한 거품이 옷감 깊숙이 스며들어 얼룩을 씻어내는 딥클린 세탁세제로, 은은한 라벤더 향이 남으며 드럼 세탁기 전용으로 쓸 수 있습니다.",
+      "why": "향료와 색소 등 자극 성분을 덜어낸 저자극 포뮬러에 모이스처라이징 크림 성분을 담은 '도브 뷰티 바 센서티브' 106g 12개입 구성입니다. 세안과 샤워 겸용 비누로, 건조하거나 예민한 피부도 부담 없이 매일 쓰기 좋습니다.",
       "conditions": [
-        "2.5L × 1개(본품) · 드럼 세탁기용 액체세제",
-        "퍼실 딥클린 라벤더젤 맥스",
+        "106g × 12개입(1개) · 도브 뷰티 바 센서티브",
+        "저자극 센서티브 포뮬러 · 모이스처라이징 크림 함유",
         "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
         "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
       ],
-      "link": "https://link.coupang.com/a/jWsv4AzyJo",
+      "link": "https://link.coupang.com/a/jWsB00eqU8",
       "link_label": "쿠팡에서 보기",
       "link_note": "쿠팡파트너스 제휴 링크로 이동",
       "affiliate": {
         "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jWsv4AzyJo",
+        "url": "https://link.coupang.com/a/jWsB00eqU8",
         "cta_label": "쿠팡에서 보기",
         "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
         "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
       },
       "accent": "#1F6FD0",
       "verified": {
-        "page": "https://link.coupang.com/a/jWsv4AzyJo",
+        "page": "https://link.coupang.com/a/jWsB00eqU8",
         "http": 200,
-        "at": "2027-01-01 07:28 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/03/04/18/7/b9ee3a28-e1aa-40dd-8364-a50beb2bb1f8.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsv4AzyJo 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 9412210192, itemId 29495341464)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+        "at": "2027-01-01 11:02 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 11:00 KST 기준 쿠팡 골드박스 5~8번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/1888/5b3ba8a20b96eae9727a10b80a9f398ab49c6bae959bcc98de910cd95117.png)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsB00eqU8 는 2027-01-01 11:01 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8207856682, itemId 12327554993)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
       }
     },
     {
@@ -283,84 +445,6 @@
         "http": 200,
         "at": "2027-01-01 05:55 KST",
         "evidence": "아시아경제 2026.12.28 08:05 보도('겨울에도 얼죽스…세븐일레븐, 딸기 스무디 출시')와 와우투데이 2026.12.29 00:05 보도('세븐일레븐, 딸기 과육 73.3% 딸기듬뿍스무디 출시…토스페이 결제 시 40% 할인')를 2027-01-01 05:55 KST web_fetch로 확인: 한 컵(150g)에 딸기 과육 110g(73.3%), 가격 3,000원·열량 77kcal, 2027년 1월 말까지 토스페이 머니 또는 계좌로 결제하면 40% 할인한 1,800원, 월간 스무디 구독권(30% 할인) 별도 운영. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
-      }
-    },
-    {
-      "id": "coupang-pulmuone-pure-unlabeled-water-500ml40",
-      "image": "assets/images/library/coupang-pulmuone-pure-unlabeled-water-500ml40.jpg",
-      "image_alt": "풀무원 퓨어 무라벨 생수 500ml 40개 제품 사진",
-      "store": "쿠팡",
-      "brand_line": "풀무원 퓨어 무라벨 생수, 500ml, 40개",
-      "title": "풀무원 퓨어 무라벨\n500ml, 40개",
-      "benefit": "8,160원",
-      "benefit_kind": "",
-      "glance": "10,200원 → 8,160원 (20%)",
-      "price_now": "8,160원",
-      "price_before": "10,200원",
-      "period": "01.01 · 쿠팡 골드박스 특가",
-      "period_short": "오늘 자정까지",
-      "why": "풀무원 퓨어 무라벨 생수 500ml 40개 구성입니다. 라벨을 없앤 무라벨 제품이라 분리배출이 간편하고, 국내에서 생산한 먹는샘물을 500ml 소용량으로 담아 한 번에 마시거나 휴대하기 좋습니다.",
-      "conditions": [
-        "500ml × 40개 · 무라벨 생수",
-        "풀무원 퓨어 · 국내 생산 먹는샘물",
-        "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-      ],
-      "link": "https://link.coupang.com/a/jWsysHyJbM",
-      "link_label": "쿠팡에서 보기",
-      "link_note": "쿠팡파트너스 제휴 링크로 이동",
-      "affiliate": {
-        "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jWsysHyJbM",
-        "cta_label": "쿠팡에서 보기",
-        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
-      },
-      "accent": "#1F6FD0",
-      "verified": {
-        "page": "https://link.coupang.com/a/jWsysHyJbM",
-        "http": 200,
-        "at": "2027-01-01 07:28 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/275371538050635-af72da0e-528f-4fea-b7e1-3e817f941351.png)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsysHyJbM 는 2027-01-01 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 6239512369, itemId 29611167244)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
-      }
-    },
-    {
-      "id": "coupang-dove-beauty-bar-sensitive-106g12",
-      "image": "assets/images/library/coupang-dove-beauty-bar-sensitive-106g12.jpg",
-      "image_alt": "도브 뷰티 바 센서티브 106g 12개입 제품 사진",
-      "store": "쿠팡",
-      "brand_line": "도브 뷰티 바 센서티브, 106g, 12개입",
-      "title": "도브 뷰티 바 센서티브\n106g, 12개입",
-      "benefit": "17,240원",
-      "benefit_kind": "",
-      "glance": "23,100원 → 17,240원 (25%)",
-      "price_now": "17,240원",
-      "price_before": "23,100원",
-      "period": "01.01 · 쿠팡 골드박스 특가",
-      "period_short": "오늘 자정까지",
-      "why": "향료와 색소 등 자극 성분을 덜어낸 저자극 포뮬러에 모이스처라이징 크림 성분을 담은 '도브 뷰티 바 센서티브' 106g 12개입 구성입니다. 세안과 샤워 겸용 비누로, 건조하거나 예민한 피부도 부담 없이 매일 쓰기 좋습니다.",
-      "conditions": [
-        "106g × 12개입(1개) · 도브 뷰티 바 센서티브",
-        "저자극 센서티브 포뮬러 · 모이스처라이징 크림 함유",
-        "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
-        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
-      ],
-      "link": "https://link.coupang.com/a/jWsB00eqU8",
-      "link_label": "쿠팡에서 보기",
-      "link_note": "쿠팡파트너스 제휴 링크로 이동",
-      "affiliate": {
-        "provider": "쿠팡파트너스",
-        "url": "https://link.coupang.com/a/jWsB00eqU8",
-        "cta_label": "쿠팡에서 보기",
-        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
-      },
-      "accent": "#1F6FD0",
-      "verified": {
-        "page": "https://link.coupang.com/a/jWsB00eqU8",
-        "http": 200,
-        "at": "2027-01-01 11:02 KST",
-        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-01 11:00 KST 기준 쿠팡 골드박스 5~8번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/1888/5b3ba8a20b96eae9727a10b80a9f398ab49c6bae959bcc98de910cd95117.png)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jWsB00eqU8 는 2027-01-01 11:01 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8207856682, itemId 12327554993)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
       }
     },
     {
