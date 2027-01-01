@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2027-01-01 10:38 KST",
+  "updated_at": "2027-01-01 11:02 KST",
   "days": [
     {
       "date": "2027-01-01",
       "date_label": "2027년 1월 1일 금요일",
       "reference_time": "2027-01-01 05:55 KST",
-      "checked_at": "2027-01-01 10:38 KST",
+      "checked_at": "2027-01-01 11:02 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -541,11 +541,151 @@
           "verified": {
             "at": "2027-01-01 07:28 KST"
           }
+        },
+        {
+          "id": "coupang-dove-beauty-bar-sensitive-106g12",
+          "image": "assets/images/library/coupang-dove-beauty-bar-sensitive-106g12.jpg",
+          "image_alt": "도브 뷰티 바 센서티브 106g 12개입 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "도브 뷰티 바 센서티브, 106g, 12개입",
+          "title": "도브 뷰티 바 센서티브\n106g, 12개입",
+          "benefit": "17,240원",
+          "benefit_kind": "",
+          "glance": "23,100원 → 17,240원 (25%)",
+          "price_now": "17,240원",
+          "price_before": "23,100원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "향료와 색소 등 자극 성분을 덜어낸 저자극 포뮬러에 모이스처라이징 크림 성분을 담은 '도브 뷰티 바 센서티브' 106g 12개입 구성입니다. 세안과 샤워 겸용 비누로, 건조하거나 예민한 피부도 부담 없이 매일 쓰기 좋습니다.",
+          "conditions": [
+            "106g × 12개입(1개) · 도브 뷰티 바 센서티브",
+            "저자극 센서티브 포뮬러 · 모이스처라이징 크림 함유",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsB00eqU8",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsB00eqU8",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-kerasys-keramide-damage-clinic-treatment-1l",
+          "image": "assets/images/library/coupang-kerasys-keramide-damage-clinic-treatment-1l.jpg",
+          "image_alt": "케라시스 케라마이드 극손상 헤어트리트먼트 1L 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "케라시스 케라마이드 극손상 헤어트리트먼트, 1L, 1개",
+          "title": "케라시스 케라마이드\n헤어트리트먼트 1L",
+          "benefit": "6,460원",
+          "benefit_kind": "",
+          "glance": "14,800원 → 6,460원 (56%)",
+          "price_now": "6,460원",
+          "price_before": "14,800원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "케라시스 '케라마이드 앰플' 극손상 헤어 트리트먼트 1L 대용량 펌프형입니다. 케라틴과 세라마이드 성분을 담아 손상된 모발을 부드럽고 윤기 있게 가꾸는 데 쓰는 데일리 트리트먼트입니다.",
+          "conditions": [
+            "1L × 1개(펌프형) · 케라시스 케라마이드 앰플",
+            "케라틴+세라마이드 함유 · 극손상 모발용 헤어트리트먼트",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsDh95l7I",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsDh95l7I",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-paldo-bajirak-jjamppong-120g12",
+          "image": "assets/images/library/coupang-paldo-bajirak-jjamppong-120g12.jpg",
+          "image_alt": "팔도 바지락 짬뽕 120g 12개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "팔도 바지락 짬뽕 120g, 12개",
+          "title": "팔도 바지락 짬뽕\n120g, 12개",
+          "benefit": "11,220원",
+          "benefit_kind": "",
+          "glance": "18,600원 → 11,220원 (39%)",
+          "price_now": "11,220원",
+          "price_before": "18,600원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "얼큰한 짬뽕 국물에 바지락 조개살을 넣어 시원하고 진한 맛을 낸 팔도 '바지락 짬뽕' 120g, 12개 구성입니다. 한 봉지에 505kcal로 든든해 간단한 한 끼나 야식으로 끓여 먹기 좋은 봉지 라면입니다.",
+          "conditions": [
+            "120g × 12개(봉지) · 팔도 바지락 짬뽕",
+            "1봉지(120g) 505kcal · 바지락 조개살 함유",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsEDfWPts",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsEDfWPts",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 11:02 KST"
+          }
+        },
+        {
+          "id": "coupang-seonjin-pork-handon-loin-curry-300g",
+          "image": "assets/images/library/coupang-seonjin-pork-handon-loin-curry-300g.jpg",
+          "image_alt": "선진포크한돈 등심 카레용 냉장 300g 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "선진포크한돈 등심 카레용 (냉장), 1개, 300g",
+          "title": "선진포크한돈 등심\n카레용 300g (냉장)",
+          "benefit": "5,660원",
+          "benefit_kind": "",
+          "glance": "6,860원 → 5,660원 (17%)",
+          "price_now": "5,660원",
+          "price_before": "6,860원",
+          "period": "01.01 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "선진포크한돈 등심을 카레·스튜에 바로 넣을 수 있도록 한입 크기로 썰어 담은 냉장 제품, 300g입니다. 손질 없이 꺼내 쓰는 등심 부위라 카레·짜장·볶음밥 등 집밥 재료로 쓰기 좋습니다.",
+          "conditions": [
+            "300g × 1개(냉장) · 선진포크한돈 등심 카레용",
+            "한입 크기로 썰어 담은 등심 부위 · 카레·스튜용",
+            "1월 1일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jWsFFdm4AK",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jWsFFdm4AK",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-01 11:02 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2027-01-01 10:25 KST",
+        "checked_at": "2027-01-01 11:02 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
