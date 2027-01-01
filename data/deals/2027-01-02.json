@@ -1,8 +1,8 @@
 {
   "date": "2027-01-02",
-  "checked_at": "2027-01-02 05:55 KST",
-  "checked_by": "2027-01-02 05:55 KST 아침 회차에서 일반 할인 2건(11번가 새해 첫 '월간 십일절' · 무신사 새해 첫 오프라인 멤버스데이)을 구성(토스 선착순 특가·쿠팡 골드박스 미도착 0건)",
-  "policy": "2027-01-02 05:55 KST 아침 회차에서 일반 할인 2건(11번가 새해 첫 '월간 십일절' · 무신사 새해 첫 오프라인 멤버스데이)을 배치해 총 2건으로 구성했습니다. 토스 선착순 특가와 쿠팡 골드박스는 05:55 기준 도착한 항목이 없어 넣지 않았습니다. 공식 보도·공식 안내 페이지에서 확인한 값만 게시합니다.",
+  "checked_at": "2027-01-02 07:28 KST",
+  "checked_by": "2027-01-02 07:25 KST 아침 회차에서 쿠팡 골드박스 1~4번을 일반 할인 2건(11번가·무신사)과 교차 배치로 추가",
+  "policy": "2027-01-02 05:55 KST 아침 회차에서 일반 할인 2건(11번가 새해 첫 '월간 십일절' · 무신사 새해 첫 오프라인 멤버스데이)을 구성한 뒤, 07:25 회차에서 쿠팡 골드박스 1~4번을 더해 11번가 → 쿠팡1 → 무신사 → 쿠팡2 → 쿠팡3 → 쿠팡4 순서로 총 6건(일반 2 + 쿠팡 4)으로 배치했습니다. 공식 보도자료·1차 보도와 쿠팡 골드박스 목록에서 확인한 값만 게시합니다.",
   "deals": [
     {
       "id": "11st-monthly-11day-2027-01-02",
@@ -46,6 +46,45 @@
       }
     },
     {
+      "id": "coupang-fiji-moracella-odor-remover-detergent-cotton-2-1l",
+      "image": "assets/images/library/coupang-fiji-moracella-odor-remover-laundry-detergent-cotton-2-1l.jpg",
+      "image_alt": "피지 모락셀라 냄새제거 세탁세제 코튼향 2.1L 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
+      "title": "피지 모락셀라 냄새제거\n세탁세제 코튼향 2.1L",
+      "benefit": "12,300원",
+      "benefit_kind": "",
+      "glance": "30,900원 → 12,300원 (60%)",
+      "price_now": "12,300원",
+      "price_before": "30,900원",
+      "period": "01.02 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "피지(FiJi) 모락셀라 냄새제거 세탁세제 코튼향 2.1L입니다. 제품 라벨에 모락셀라균에 의한 손냄새 99.9% 제거를 표기한 세탁세제로, 일반 세탁기와 드럼 세탁기 모두에 쓸 수 있습니다.",
+      "conditions": [
+        "2.1L × 1개 · 일반·드럼 겸용 액체 세탁세제",
+        "코튼향 · 모락셀라균 냄새 제거 표기 제품",
+        "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jX7o797HXg",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jX7o797HXg",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jX7o797HXg",
+        "http": 200,
+        "at": "2027-01-02 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-02 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/04/06/16/1/1b23d043-ce1e-46e9-b7af-f803a16c6132.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jX7o797HXg 는 2027-01-02 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 8527004003, itemId 24689455523)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+      }
+    },
+    {
       "id": "musinsa-membersday-2027-01-02",
       "image": "assets/images/library/musinsa-membersday-2027-01-02.jpg",
       "image_alt": "눈 쌓인 겨울 거리, 쇼핑백을 든 사람들이 지나가는 유리 외벽 패션 매장 앞",
@@ -84,6 +123,123 @@
         "http": 200,
         "at": "2027-01-02 05:55 KST",
         "evidence": "무신사 공식 콘텐츠 '새해 첫 멤버스데이, 오프라인 혜택 총정리'(2026.12.29)를 2027-01-02 05:55 KST web_fetch로 확인: 오프라인 멤버스데이 2027.01.01~01.07(온라인은 1/3 종료), 10만 원 이상 구매 시 결제액 최대 10% 적립(한도 5만 원·1/25부터 순차 지급·2/10까지 사용), 무신사머니 가입 회원 10만 원 이상 결제 시 1만 원 포인트 추가(1인 1회·1/25부터 순차 지급·2/28까지 사용·스탠다드 단독 매장 제외), 43개 브랜드 오프라인 최대 15% 추가 할인, 성수·홍대·명동 스토어 겨울 아이템 최대 50% 단독 할인(챔피온·디키즈 10만 원 미만), 아울렛·유즈드 제외·메가스토어와 타 매장 합산 불가·교환 및 환불 건 제외 안내 확인. 이미지는 로고·글자·인물 얼굴 없는 AI 생성 이미지를 사용했습니다."
+      }
+    },
+    {
+      "id": "coupang-snuggle-fabric-softener-original-huggable-cotton-4l",
+      "image": "assets/images/library/coupang-snuggle-fabric-softener-original-huggable-cotton-4l.jpg",
+      "image_alt": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 4L 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품, 4L, 1개",
+      "title": "스너글 초고농축 섬유유연제\n오리지널 허거블 코튼 4L",
+      "benefit": "12,890원",
+      "benefit_kind": "",
+      "glance": "24,900원 → 12,890원 (48%)",
+      "price_now": "12,890원",
+      "price_before": "24,900원",
+      "period": "01.02 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품 4L입니다. 초고농축 제형을 4L 대용량으로 담은 섬유유연제로, 세탁할 때마다 부드러운 코튼 향을 옷과 침구에 입히기 좋습니다.",
+      "conditions": [
+        "4L × 1개(본품) · 초고농축 섬유유연제",
+        "오리지널 허거블 코튼 향",
+        "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jX7rPvh8IC",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jX7rPvh8IC",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jX7rPvh8IC",
+        "http": 200,
+        "at": "2027-01-02 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-02 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2880720212916693-651639b0-11c5-4c0d-9de4-42b19ad80ecc.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jX7rPvh8IC 는 2027-01-02 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 1703093047, itemId 19447429883)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-coca-cola-original-490ml24",
+      "image": "assets/images/library/coupang-coca-cola-original-490ml24.jpg",
+      "image_alt": "코카콜라 오리지널 490ml 24개 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "코카콜라 오리지널, 490ml, 24개",
+      "title": "코카콜라 오리지널\n490ml, 24개",
+      "benefit": "21,990원",
+      "benefit_kind": "",
+      "glance": "37,200원 → 21,990원 (40%)",
+      "price_now": "21,990원",
+      "price_before": "37,200원",
+      "period": "01.02 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "코카콜라 오리지널 490ml 캔 24개 구성입니다. 490ml 한 캔에 208kcal인 오리지널 코카콜라로, 넉넉한 용량의 24개 묶음이라 집들이·모임·상비용으로 두고 마시기 좋습니다.",
+      "conditions": [
+        "490ml × 24개(캔) · 코카콜라 오리지널",
+        "490ml 1캔 208kcal",
+        "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jX7tMZZqpg",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jX7tMZZqpg",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jX7tMZZqpg",
+        "http": 200,
+        "at": "2027-01-02 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-02 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2918734753703087-096f0cda-b353-4cae-b267-5146a90df5ba.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jX7tMZZqpg 는 2027-01-02 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 9371774, itemId 23358340863)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
+      }
+    },
+    {
+      "id": "coupang-sajo-tuna-sauce-2-1kg",
+      "image": "assets/images/library/coupang-sajo-tuna-sauce-2-1kg.jpg",
+      "image_alt": "사조 참치액 2.1kg 제품 사진",
+      "store": "쿠팡",
+      "brand_line": "사조 참치액, 2.1kg, 1개",
+      "title": "사조 참치액\n2.1kg, 1개",
+      "benefit": "9,010원",
+      "benefit_kind": "",
+      "glance": "18,500원 → 9,010원 (51%)",
+      "price_now": "9,010원",
+      "price_before": "18,500원",
+      "period": "01.02 · 쿠팡 골드박스 특가",
+      "period_short": "오늘 자정까지",
+      "why": "사조 참치액 2.1kg입니다. 참치자숙농축액과 가쓰오부시를 베이스로 한 깊고 풍부한 감칠맛의 액상 조미료로, 국·무침·볶음 요리에 한 스푼씩 넣어 간을 맞추기 좋습니다.",
+      "conditions": [
+        "2.1kg × 1개 · 참치액 액상 조미료",
+        "참치자숙농축액·가쓰오부시 베이스 · 2.1kg(672kcal)",
+        "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+        "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+      ],
+      "link": "https://link.coupang.com/a/jX7uOTrhHE",
+      "link_label": "쿠팡에서 보기",
+      "link_note": "쿠팡파트너스 제휴 링크로 이동",
+      "affiliate": {
+        "provider": "쿠팡파트너스",
+        "url": "https://link.coupang.com/a/jX7uOTrhHE",
+        "cta_label": "쿠팡에서 보기",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "note": "쿠팡파트너스 필수 제휴 문구를 카드의 전용 영역에 표시합니다."
+      },
+      "accent": "#1F6FD0",
+      "verified": {
+        "page": "https://link.coupang.com/a/jX7uOTrhHE",
+        "http": 200,
+        "at": "2027-01-02 07:28 KST",
+        "evidence": "상품명·원래가격·할인가·할인율·상품 사진 URL은 2027-01-02 07:03 KST 공유된 쿠팡 골드박스 1~4번 목록 값 기준입니다. 상품 사진은 전달된 실제 상품 사진 URL(https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/428628870750950-e5202f75-3767-43bb-a9ab-8d4204bdc58c.jpg)을 800x800ex 크기로 내려받아 확인했고, 1400×612 카드 비율로 흰 배경 좌우 여백을 늘려 저장했습니다. 쿠팡파트너스 링크 https://link.coupang.com/a/jX7uOTrhHE 는 2027-01-02 07:26 KST HTTP 200(딥링크 리다이렉트 안내 페이지)으로 열리며 상품 페이지(상품번호 1463018080, itemId 17474619515)로 연결되는 것을 확인했습니다. 상품 상세 페이지는 서버에서 차단(HTTP 403)되어 배송·품절 여부는 직접 확인하지 못했습니다. 금액은 전달값 그대로이며 할인율은 내린 값 기준입니다."
       }
     }
   ]
