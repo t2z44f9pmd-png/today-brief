@@ -28,13 +28,13 @@
       }
     }
   },
-  "updated_at": "2027-01-02 10:41 KST",
+  "updated_at": "2027-01-02 11:03 KST",
   "days": [
     {
       "date": "2027-01-02",
       "date_label": "2027년 1월 2일 토요일",
       "reference_time": "2027-01-02 10:25 KST",
-      "checked_at": "2027-01-02 10:41 KST",
+      "checked_at": "2027-01-02 11:03 KST",
       "intro": "오늘 원문으로 확인한 소식을 간결하게 정리했습니다.",
       "news": [
         {
@@ -540,11 +540,151 @@
           "verified": {
             "at": "2027-01-02 07:28 KST"
           }
+        },
+        {
+          "id": "coupang-pril-secrets-of-baking-soda-plus-pure-lemon-700ml2",
+          "image": "assets/images/library/coupang-pril-secrets-of-baking-soda-plus-pure-lemon-700ml2.jpg",
+          "image_alt": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 700ml 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향, 700ml, 2개",
+          "title": "프릴 시크릿 오브 베이킹소다\n플러스 퓨어레몬향 700ml, 2개",
+          "benefit": "8,420원",
+          "benefit_kind": "",
+          "glance": "21,800원 → 8,420원 (61%)",
+          "price_now": "8,420원",
+          "price_before": "21,800원",
+          "period": "01.02 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 700ml 2개 구성입니다. 베이킹소다와 퓨어레몬향을 더한 주방세제로, 라벨에 찬물 세정과 불림 효과, 찌든 기름때 제거를 표기해 찬물 설거지에도 쓰기 좋습니다.",
+          "conditions": [
+            "700ml × 2개 · 프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 주방세제",
+            "베이킹소다·퓨어레몬향 · 라벨에 찬물 세정·불림 효과·찌든 기름때 제거 표기 제품",
+            "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jX7wvLwc5Q",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jX7wvLwc5Q",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-02 11:05 KST"
+          }
+        },
+        {
+          "id": "coupang-gomgom-antibiotic-free-fresh-wangran-30",
+          "image": "assets/images/library/coupang-gomgom-antibiotic-free-fresh-wangran-30.jpg",
+          "image_alt": "곰곰 무항생제 신선한 왕란 30구 팩 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "곰곰 무항생제 신선한 왕란, 30구, 1팩",
+          "title": "곰곰 무항생제 신선한 왕란\n30구, 1팩",
+          "benefit": "12,400원",
+          "benefit_kind": "",
+          "glance": "13,200원 → 12,400원 (6%)",
+          "price_now": "12,400원",
+          "price_before": "13,200원",
+          "period": "01.02 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "곰곰 무항생제 신선한 왕란 30구 1팩입니다. 무항생제로 키운 닭의 알을 HACCP 인증 30구 팩(1,604g)에 담은 왕란으로, 계란찜·후라이·반숙 등 온 가족 반찬과 식재료로 부담 없이 쓰기 좋습니다.",
+          "conditions": [
+            "30구 × 1팩(1,604g) · 곰곰 무항생제 신선한 왕란",
+            "무항생제 · HACCP 인증 표기 제품",
+            "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jX7xn4PZU4",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jX7xn4PZU4",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-02 11:05 KST"
+          }
+        },
+        {
+          "id": "coupang-seoksu-unlabeled-water-2l24",
+          "image": "assets/images/library/coupang-seoksu-unlabeled-water-2l24.jpg",
+          "image_alt": "석수 무라벨 생수 2L 24개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "석수 무라벨 생수, 2L, 24개",
+          "title": "석수 무라벨 생수\n2L, 24개",
+          "benefit": "12,570원",
+          "benefit_kind": "",
+          "glance": "13,520원 → 12,570원 (7%)",
+          "price_now": "12,570원",
+          "price_before": "13,520원",
+          "period": "01.02 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "석수 무라벨 생수 2L 24개 구성입니다. 라벨을 없앤 투명 페트병에 담은 생수로, 2L 대용량 24병을 묶음으로 챙겨 집이나 사무실에 두고 마시기 좋습니다.",
+          "conditions": [
+            "2L × 24병 · 석수 무라벨 생수",
+            "라벨 없는 투명 페트병 포장",
+            "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jX7yji3XiK",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jX7yji3XiK",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-02 11:05 KST"
+          }
+        },
+        {
+          "id": "coupang-jayeonpong-steamwash-dishwasher-detergent-baking-soda-55-550g2",
+          "image": "assets/images/library/coupang-jayeonpong-steamwash-dishwasher-detergent-baking-soda-55-550g2.jpg",
+          "image_alt": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 550g 2개 제품 사진",
+          "store": "쿠팡",
+          "brand_line": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입, 550g, 2개",
+          "title": "자연퐁 스팀워시 식기세척기용\n세제 베이킹소다 55입, 2개",
+          "benefit": "18,760원",
+          "benefit_kind": "",
+          "glance": "38,200원 → 18,760원 (50%)",
+          "price_now": "18,760원",
+          "price_before": "38,200원",
+          "period": "01.02 · 쿠팡 골드박스 특가",
+          "period_short": "오늘 자정까지",
+          "why": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입, 550g 2개 구성입니다. 베이킹소다를 더한 식기세척기 전용 세제로, 1회 1알씩 꺼내 쓰는 10g 낱개 포장이라 식기세척기를 돌릴 때마다 간편하게 넣을 수 있습니다.",
+          "conditions": [
+            "550g × 2개(55입 × 2팩) · 자연퐁 스팀워시 식기세척기용 세제 베이킹소다",
+            "1회 1알씩 쓰는 10g 낱개 · 베이킹소다 함유 식기세척기 전용 세제",
+            "1월 2일 쿠팡 골드박스 특가로, 수량 소진 시 조기 종료되거나 가격이 바뀔 수 있습니다",
+            "배송·품절 여부는 쿠팡 상품 페이지에서 최종 확인해 주세요"
+          ],
+          "link": "https://link.coupang.com/a/jX7zheNcTQ",
+          "link_label": "쿠팡에서 보기",
+          "link_note": "쿠팡파트너스 제휴 링크로 이동",
+          "affiliate": {
+            "provider": "쿠팡파트너스",
+            "url": "https://link.coupang.com/a/jX7zheNcTQ",
+            "cta_label": "쿠팡에서 보기",
+            "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+          },
+          "accent": "#1F6FD0",
+          "verified": {
+            "at": "2027-01-02 11:05 KST"
+          }
         }
       ],
       "deal_meta": {
         "status": "ok",
-        "checked_at": "2027-01-02 10:40 KST",
+        "checked_at": "2027-01-02 11:05 KST",
         "policy": "공식 페이지·공식 보도자료에서 기간·혜택·조건을 직접 확인한 건만 게시합니다.",
         "message": ""
       }
